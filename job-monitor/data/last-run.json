@@ -1,31 +1,42 @@
 {
- "at": "2026-11-28T17:02:33+00:00",
+ "at": "2026-11-28T19:00:47+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 10건 · 점검 1건). 11-30 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 10건 · 점검 2건). 11-30 08:00 에 보냅니다."
  },
- "alerts": [],
+ "alerts": [
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "kind": "errors",
+   "label": "여러 번 연속으로 접속에 실패했습니다",
+   "detail": "다시 정상으로 확인됐습니다.",
+   "recovered": true
+  }
+ ],
  "pending": {
   "items": 10,
-  "alerts": 1,
+  "alerts": 2,
   "since": "2026-11-27T01:00:47+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46168153987",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46178872457",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "error",
-   "item_count": 0,
-   "method": "",
+   "status": "ok",
+   "item_count": 86,
+   "method": "json",
    "note": "",
-   "error": "HTTP 500  (3회 시도)",
+   "error": "",
    "new_items": []
   },
   {
