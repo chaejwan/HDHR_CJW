@@ -1,7 +1,7 @@
 {
- "at": "2026-11-29T07:00:46+00:00",
+ "at": "2026-11-29T09:00:49+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,25 +14,19 @@
   "since": "2026-11-27T01:00:47+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46236002673",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46245259494",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 87,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[한화생명] 제34회 KEYSS 리서치 대회",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
-     "date": "2026.11.29 19:00"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
