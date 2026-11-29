@@ -2794,8 +2794,8 @@
      "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-29T19:00:37+00:00",
-   "last_success": "2026-11-29T19:00:37+00:00",
+   "last_check": "2026-11-29T21:00:45+00:00",
+   "last_success": "2026-11-29T21:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2803,6 +2803,16 @@
    "fingerprint": "1a94e9b802eb768b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T21:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 61,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T19:00:37+00:00",
      "status": "ok",
@@ -3098,22 +3108,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T09:00:43+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 87,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
-       "date": "2026.12.07 12:00"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7329,8 +7323,8 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-29T19:00:38+00:00",
-   "last_success": "2026-11-29T19:00:38+00:00",
+   "last_check": "2026-11-29T21:00:45+00:00",
+   "last_success": "2026-11-29T21:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7338,6 +7332,16 @@
    "fingerprint": "177af728dc5b5831",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T21:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T19:00:38+00:00",
      "status": "ok",
@@ -7620,16 +7624,6 @@
     },
     {
      "at": "2026-11-27T11:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T09:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11654,8 +11648,8 @@
      "first_seen": "2026-11-27T07:00:44+00:00"
     }
    },
-   "last_check": "2026-11-29T19:00:41+00:00",
-   "last_success": "2026-11-29T19:00:41+00:00",
+   "last_check": "2026-11-29T21:00:47+00:00",
+   "last_success": "2026-11-29T21:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11663,6 +11657,16 @@
    "fingerprint": "bb25487d61c6fcde",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T21:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 122,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T19:00:41+00:00",
      "status": "ok",
@@ -11945,16 +11949,6 @@
     },
     {
      "at": "2026-11-27T11:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 156,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T09:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14263,15 +14257,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-29T19:00:42+00:00",
-   "last_success": "2026-11-29T19:00:42+00:00",
+   "last_check": "2026-11-29T21:00:47+00:00",
+   "last_success": "2026-11-29T21:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 103,
-   "fingerprint": "f6a2c923051a0a08",
+   "fingerprint": "d25866b6df4c21e3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T21:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 103,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T19:00:42+00:00",
      "status": "ok",
@@ -14554,16 +14558,6 @@
     },
     {
      "at": "2026-11-27T11:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 106,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T09:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15336,8 +15330,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-29T19:00:45+00:00",
-   "last_success": "2026-11-29T19:00:45+00:00",
+   "last_check": "2026-11-29T21:00:50+00:00",
+   "last_success": "2026-11-29T21:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15345,6 +15339,16 @@
    "fingerprint": "a14fa8f2fd4268f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T21:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T19:00:45+00:00",
      "status": "ok",
@@ -15627,16 +15631,6 @@
     },
     {
      "at": "2026-11-27T11:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T09:00:54+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
