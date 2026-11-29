@@ -2794,8 +2794,8 @@
      "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-29T11:00:38+00:00",
-   "last_success": "2026-11-29T11:00:38+00:00",
+   "last_check": "2026-11-29T13:00:43+00:00",
+   "last_success": "2026-11-29T13:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2803,6 +2803,16 @@
    "fingerprint": "aae32de410d04ee6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T13:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 86,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T11:00:38+00:00",
      "status": "ok",
@@ -3108,16 +3118,6 @@
     },
     {
      "at": "2026-11-27T03:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T01:00:37+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7340,8 +7340,8 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-29T11:00:39+00:00",
-   "last_success": "2026-11-29T11:00:39+00:00",
+   "last_check": "2026-11-29T13:00:44+00:00",
+   "last_success": "2026-11-29T13:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7349,6 +7349,16 @@
    "fingerprint": "e3808c1feeb334b1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T13:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T11:00:39+00:00",
      "status": "ok",
@@ -7631,16 +7641,6 @@
     },
     {
      "at": "2026-11-27T03:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T01:00:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11665,8 +11665,8 @@
      "first_seen": "2026-11-27T07:00:44+00:00"
     }
    },
-   "last_check": "2026-11-29T11:00:42+00:00",
-   "last_success": "2026-11-29T11:00:42+00:00",
+   "last_check": "2026-11-29T13:00:46+00:00",
+   "last_success": "2026-11-29T13:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11674,6 +11674,16 @@
    "fingerprint": "feba3e2a24aa1be8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T13:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 147,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T11:00:42+00:00",
      "status": "ok",
@@ -11980,16 +11990,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-11-27T01:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 152,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -14291,15 +14291,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-29T11:00:43+00:00",
-   "last_success": "2026-11-29T11:00:43+00:00",
+   "last_check": "2026-11-29T13:00:47+00:00",
+   "last_success": "2026-11-29T13:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 105,
-   "fingerprint": "b9342065eb18386f",
+   "fingerprint": "d71d77a2a456c279",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T13:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 105,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T11:00:43+00:00",
      "status": "ok",
@@ -14605,22 +14615,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T01:00:42+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 103,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[ICT] Backend Developer - 아키텍트",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=415",
-       "date": "20261214"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15386,8 +15380,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-29T11:00:47+00:00",
-   "last_success": "2026-11-29T11:00:47+00:00",
+   "last_check": "2026-11-29T13:00:51+00:00",
+   "last_success": "2026-11-29T13:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15395,6 +15389,16 @@
    "fingerprint": "f148f850d56056db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T13:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T11:00:47+00:00",
      "status": "ok",
@@ -15677,16 +15681,6 @@
     },
     {
      "at": "2026-11-27T03:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T01:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
