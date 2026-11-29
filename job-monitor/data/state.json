@@ -2794,15 +2794,25 @@
      "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-29T13:00:43+00:00",
-   "last_success": "2026-11-29T13:00:43+00:00",
+   "last_check": "2026-11-29T15:00:48+00:00",
+   "last_success": "2026-11-29T15:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 86,
-   "fingerprint": "aae32de410d04ee6",
+   "item_count": 62,
+   "fingerprint": "bea57b2ffe0b48eb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T15:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 62,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T13:00:43+00:00",
      "status": "ok",
@@ -3115,26 +3125,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T03:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "RX(Robot Transformation) 경력사원 채용",
-    "제조 대외영업 경력사원 채용",
-    "구매포털(SRM) 시스템 운영 담당자 경력사원 채용",
-    "영업지원 담당자 경력사원 채용 (계약직)",
-    "제조서비스 인프라 운영 경력사원 채용"
+    "[EPC] Solar EPC Field Team 경력직 채용",
+    "2026년 하반기 채용전제형 신입사원(인턴) 채용",
+    "경력직 채용_펀드회계팀",
+    "[한화투자증권] FICC파생운용팀 경력직채용",
+    "[한화생명] 법인사업부 '퇴직연금 사업기획 및 운영' 전문인력 경력채용(과장~차장급)"
    ],
    "health": {
     "issue": "",
@@ -7340,15 +7340,25 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-29T13:00:44+00:00",
-   "last_success": "2026-11-29T13:00:44+00:00",
+   "last_check": "2026-11-29T15:00:49+00:00",
+   "last_success": "2026-11-29T15:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 18,
-   "fingerprint": "e3808c1feeb334b1",
+   "fingerprint": "177af728dc5b5831",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T15:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T13:00:44+00:00",
      "status": "ok",
@@ -7631,16 +7641,6 @@
     },
     {
      "at": "2026-11-27T05:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T03:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11665,15 +11665,25 @@
      "first_seen": "2026-11-27T07:00:44+00:00"
     }
    },
-   "last_check": "2026-11-29T13:00:46+00:00",
-   "last_success": "2026-11-29T13:00:46+00:00",
+   "last_check": "2026-11-29T15:00:50+00:00",
+   "last_success": "2026-11-29T15:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 147,
-   "fingerprint": "feba3e2a24aa1be8",
+   "item_count": 122,
+   "fingerprint": "bb25487d61c6fcde",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T15:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 122,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T13:00:46+00:00",
      "status": "ok",
@@ -11974,32 +11984,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T03:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 154,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[SK디앤디] 건축설계 담당 경력직 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262601",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[SK오션플랜트] 해양플랜트 설계 공정관리 구성원 모집(경력/신입)",
-    "'26년 11월 건축사업 설계(건축), 공사(건축/전기/설비) 경력직(촉탁직) 채용",
-    "[SK에어코어] 기계배관 설계/시공감독",
-    "[SK에어코어] 프로젝트 관리 (계약직)",
-    "[SK에어코어] C3 PJT 전기/계장 엔지니어"
+    "2026년 SK에코플랜트 보건관리자 경력직(촉탁직) 채용",
+    "2026년 SK에코플랜트 안전관리자 경력직(촉탁직) 채용",
+    "2026년 SK에코플랜트 안전관리자 경력직(계약직) 채용",
+    "2026년 SK에코플랜트 보건관리자 경력직(계약직) 채용",
+    "반도체 Cloud/AI Platform 개발/운영 전문가 영입"
    ],
    "health": {
     "issue": "",
@@ -14291,15 +14285,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-29T13:00:47+00:00",
-   "last_success": "2026-11-29T13:00:47+00:00",
+   "last_check": "2026-11-29T15:00:51+00:00",
+   "last_success": "2026-11-29T15:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 105,
-   "fingerprint": "d71d77a2a456c279",
+   "item_count": 103,
+   "fingerprint": "771f3c2dbe6e504b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T15:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 103,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T13:00:47+00:00",
      "status": "ok",
@@ -14605,26 +14609,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T03:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 103,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 대전하이테크센터 파츠딜리버리",
-    "[계약직] 광주하이테크센터 고객응대 및 수납",
     "회계관리",
     "자금 기획/운영/조달",
-    "외환(FX) 관리"
+    "외환(FX) 관리",
+    "로보틱스 및 AI 기술 전략",
+    "글로벌 인재 채용"
    ],
    "health": {
     "issue": "",
@@ -15380,15 +15374,25 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-29T13:00:51+00:00",
-   "last_success": "2026-11-29T13:00:51+00:00",
+   "last_check": "2026-11-29T15:00:54+00:00",
+   "last_success": "2026-11-29T15:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 8,
-   "fingerprint": "f148f850d56056db",
+   "fingerprint": "a14fa8f2fd4268f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T15:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T13:00:51+00:00",
      "status": "ok",
@@ -15671,16 +15675,6 @@
     },
     {
      "at": "2026-11-27T05:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T03:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
