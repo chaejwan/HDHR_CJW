@@ -2786,17 +2786,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
      "date": "2026.12.07 12:00",
      "first_seen": "2026-11-27T09:00:43+00:00"
+    },
+    "c654b5e200169214": {
+     "title": "[한화생명] 제34회 KEYSS 리서치 대회",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
+     "date": "2026.11.29 19:00",
+     "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-29T05:00:47+00:00",
-   "last_success": "2026-11-29T05:00:47+00:00",
-   "last_status": "ok",
+   "last_check": "2026-11-29T07:00:36+00:00",
+   "last_success": "2026-11-29T07:00:36+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 86,
-   "fingerprint": "aae32de410d04ee6",
+   "item_count": 87,
+   "fingerprint": "0336e70bb2f40359",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T07:00:36+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 87,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화생명] 제34회 KEYSS 리서치 대회",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
+       "date": "2026.11.29 19:00"
+      }
+     ]
+    },
     {
      "at": "2026-11-29T05:00:47+00:00",
      "status": "ok",
@@ -3103,33 +3125,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-26T19:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "[한화생명] 제34회 KEYSS 리서치 대회",
     "RX(Robot Transformation) 경력사원 채용",
     "제조 대외영업 경력사원 채용",
     "구매포털(SRM) 시스템 운영 담당자 경력사원 채용",
-    "영업지원 담당자 경력사원 채용 (계약직)",
-    "제조서비스 인프라 운영 경력사원 채용"
+    "영업지원 담당자 경력사원 채용 (계약직)"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-27T09:00:43+00:00"
+   "last_new_at": "2026-11-29T07:00:36+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7328,8 +7340,8 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-29T05:00:47+00:00",
-   "last_success": "2026-11-29T05:00:47+00:00",
+   "last_check": "2026-11-29T07:00:38+00:00",
+   "last_success": "2026-11-29T07:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7337,6 +7349,16 @@
    "fingerprint": "e3808c1feeb334b1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T07:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T05:00:47+00:00",
      "status": "ok",
@@ -7619,16 +7641,6 @@
     },
     {
      "at": "2026-11-26T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-26T19:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11653,8 +11665,8 @@
      "first_seen": "2026-11-27T07:00:44+00:00"
     }
    },
-   "last_check": "2026-11-29T05:00:49+00:00",
-   "last_success": "2026-11-29T05:00:49+00:00",
+   "last_check": "2026-11-29T07:00:40+00:00",
+   "last_success": "2026-11-29T07:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11662,6 +11674,16 @@
    "fingerprint": "feba3e2a24aa1be8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T07:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 147,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T05:00:49+00:00",
      "status": "ok",
@@ -11961,16 +11983,6 @@
     },
     {
      "at": "2026-11-26T21:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 152,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-26T19:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14279,15 +14291,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-29T05:00:50+00:00",
-   "last_success": "2026-11-29T05:00:50+00:00",
+   "last_check": "2026-11-29T07:00:42+00:00",
+   "last_success": "2026-11-29T07:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 105,
-   "fingerprint": "8ed3722d90595190",
+   "fingerprint": "f7cc60292d1a0bd0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T07:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 105,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T05:00:50+00:00",
      "status": "ok",
@@ -14592,16 +14614,6 @@
     },
     {
      "at": "2026-11-26T21:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 103,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-26T19:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15374,8 +15386,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-29T05:00:52+00:00",
-   "last_success": "2026-11-29T05:00:52+00:00",
+   "last_check": "2026-11-29T07:00:45+00:00",
+   "last_success": "2026-11-29T07:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15383,6 +15395,16 @@
    "fingerprint": "f148f850d56056db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T07:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T05:00:52+00:00",
      "status": "ok",
@@ -15672,16 +15694,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-26T19:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15792,6 +15804,15 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
     "date": "2026.12.07 12:00",
     "found_at": "2026-11-27T09:00:55+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화생명] 제34회 KEYSS 리서치 대회",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
+    "date": "2026.11.29 19:00",
+    "found_at": "2026-11-29T07:00:46+00:00"
    }
   ],
   "alerts": [
@@ -15820,15 +15841,6 @@
   "last_sent": "2026-11-26T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "디앤디프라퍼티솔루션 부동산 임대행정 인턴모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262314",
-   "date": "",
-   "found_at": "2026-10-22T03:00:47+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20319,6 +20331,15 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
    "date": "2026.12.07 12:00",
    "found_at": "2026-11-27T09:00:55+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화생명] 제34회 KEYSS 리서치 대회",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
+   "date": "2026.11.29 19:00",
+   "found_at": "2026-11-29T07:00:46+00:00"
   }
  ]
 }
