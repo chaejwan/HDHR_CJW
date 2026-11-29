@@ -2794,8 +2794,8 @@
      "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-29T21:00:45+00:00",
-   "last_success": "2026-11-29T21:00:45+00:00",
+   "last_check": "2026-11-29T23:00:42+00:00",
+   "last_success": "2026-11-29T23:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2803,6 +2803,16 @@
    "fingerprint": "1a94e9b802eb768b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T23:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 61,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T21:00:45+00:00",
      "status": "ok",
@@ -3091,16 +3101,6 @@
     },
     {
      "at": "2026-11-27T13:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 87,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T11:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7323,8 +7323,8 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-29T21:00:45+00:00",
-   "last_success": "2026-11-29T21:00:45+00:00",
+   "last_check": "2026-11-29T23:00:43+00:00",
+   "last_success": "2026-11-29T23:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7332,6 +7332,16 @@
    "fingerprint": "177af728dc5b5831",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T23:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T21:00:45+00:00",
      "status": "ok",
@@ -7614,16 +7624,6 @@
     },
     {
      "at": "2026-11-27T13:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T11:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11648,8 +11648,8 @@
      "first_seen": "2026-11-27T07:00:44+00:00"
     }
    },
-   "last_check": "2026-11-29T21:00:47+00:00",
-   "last_success": "2026-11-29T21:00:47+00:00",
+   "last_check": "2026-11-29T23:00:48+00:00",
+   "last_success": "2026-11-29T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11657,6 +11657,16 @@
    "fingerprint": "bb25487d61c6fcde",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 122,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T21:00:47+00:00",
      "status": "ok",
@@ -11939,16 +11949,6 @@
     },
     {
      "at": "2026-11-27T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 156,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T11:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14257,8 +14257,8 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-29T21:00:47+00:00",
-   "last_success": "2026-11-29T21:00:47+00:00",
+   "last_check": "2026-11-29T23:00:49+00:00",
+   "last_success": "2026-11-29T23:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -14266,6 +14266,16 @@
    "fingerprint": "d25866b6df4c21e3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T23:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 103,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T21:00:47+00:00",
      "status": "ok",
@@ -14548,16 +14558,6 @@
     },
     {
      "at": "2026-11-27T13:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 106,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T11:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15330,8 +15330,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-29T21:00:50+00:00",
-   "last_success": "2026-11-29T21:00:50+00:00",
+   "last_check": "2026-11-29T23:00:53+00:00",
+   "last_success": "2026-11-29T23:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15339,6 +15339,16 @@
    "fingerprint": "a14fa8f2fd4268f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-29T23:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T21:00:50+00:00",
      "status": "ok",
@@ -15628,16 +15638,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T11:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15658,131 +15658,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[ICT] Backend Developer - 아키텍트",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=415",
-    "date": "20261214",
-    "found_at": "2026-11-27T01:00:47+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK디앤디] 건축설계 담당 경력직 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262601",
-    "date": "",
-    "found_at": "2026-11-27T03:00:50+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20256",
-    "date": "2026.12.07 23:59",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화생명] Media&Marketing실 '디지털 채널 및 콘텐츠 담당' 경력채용(대리~과장급)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20255",
-    "date": "2026.12.11 15:00",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "2027 Junior Talent 채용 (반도체 PJT 촉탁)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262600",
-    "date": "",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "보안 위협분석 및 침해사고 대응(CERT) 분야 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262593",
-    "date": "",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 전주하이테크센터 고객응대 및 수납",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=288",
-    "date": "20261209",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 북부하이테크센터 고객응대 및 수납",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=289",
-    "date": "20261209",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 군산하이테크센터 고객응대 및 수납",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=290",
-    "date": "20261213",
-    "found_at": "2026-11-27T07:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
-    "date": "2026.12.07 12:00",
-    "found_at": "2026-11-27T09:00:55+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화생명] 제34회 KEYSS 리서치 대회",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
-    "date": "2026.11.29 19:00",
-    "found_at": "2026-11-29T07:00:46+00:00"
-   }
-  ],
-  "alerts": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "kind": "errors",
-    "label": "여러 번 연속으로 접속에 실패했습니다",
-    "detail": "3번 연속 실패 · 마지막 오류: HTTP 500  (3회 시도)",
-    "recovered": false
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "kind": "errors",
-    "label": "여러 번 연속으로 접속에 실패했습니다",
-    "detail": "다시 정상으로 확인됐습니다.",
-    "recovered": true
-   }
-  ],
-  "since": "2026-11-27T01:00:47+00:00",
-  "last_sent": "2026-11-26T23:00:55+00:00"
+  "items": [],
+  "alerts": [],
+  "since": "",
+  "last_sent": "2026-11-29T23:00:58+00:00"
  },
  "archive": [
   {
