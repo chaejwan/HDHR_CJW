@@ -2794,15 +2794,25 @@
      "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-30T01:00:37+00:00",
+   "last_check": "2026-11-30T03:00:42+00:00",
    "last_success": "2026-11-30T01:00:37+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 60,
    "fingerprint": "4899f99e4d6d62a7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T03:00:42+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T01:00:37+00:00",
      "status": "ok",
@@ -3098,20 +3108,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T15:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "경력직 채용_펀드회계팀",
     "[한화투자증권] FICC파생운용팀 경력직채용",
@@ -7323,8 +7323,8 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-30T01:00:38+00:00",
-   "last_success": "2026-11-30T01:00:38+00:00",
+   "last_check": "2026-11-30T03:03:10+00:00",
+   "last_success": "2026-11-30T03:03:10+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7332,6 +7332,16 @@
    "fingerprint": "177af728dc5b5831",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T03:03:10+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T01:00:38+00:00",
      "status": "ok",
@@ -7614,16 +7624,6 @@
     },
     {
      "at": "2026-11-27T17:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T15:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11646,17 +11646,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262593",
      "date": "",
      "first_seen": "2026-11-27T07:00:44+00:00"
+    },
+    "897a5f61459d4c2d": {
+     "title": "SK플라즈마 Global PJT 담당 기술지원 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262609",
+     "date": "",
+     "first_seen": "2026-11-30T03:03:15+00:00"
     }
    },
-   "last_check": "2026-11-30T01:00:42+00:00",
-   "last_success": "2026-11-30T01:00:42+00:00",
-   "last_status": "ok",
+   "last_check": "2026-11-30T03:03:15+00:00",
+   "last_success": "2026-11-30T03:03:15+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
    "item_count": 122,
-   "fingerprint": "bb25487d61c6fcde",
+   "fingerprint": "73600679727cdc85",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T03:03:15+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 122,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 Global PJT 담당 기술지원 경력사원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262609",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-11-30T01:00:42+00:00",
      "status": "ok",
@@ -11946,16 +11968,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T15:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -11972,7 +11984,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-27T07:00:44+00:00"
+   "last_new_at": "2026-11-30T03:03:15+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14257,15 +14269,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-30T01:00:43+00:00",
-   "last_success": "2026-11-30T01:00:43+00:00",
+   "last_check": "2026-11-30T03:03:16+00:00",
+   "last_success": "2026-11-30T03:03:16+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 102,
-   "fingerprint": "862015d2e8bf7438",
+   "fingerprint": "f0ef14263bbc0681",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T03:03:16+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 102,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T01:00:43+00:00",
      "status": "ok",
@@ -14548,16 +14570,6 @@
     },
     {
      "at": "2026-11-27T17:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T15:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15330,8 +15342,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-30T01:00:46+00:00",
-   "last_success": "2026-11-30T01:00:46+00:00",
+   "last_check": "2026-11-30T03:03:19+00:00",
+   "last_success": "2026-11-30T03:03:19+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15339,6 +15351,16 @@
    "fingerprint": "a14fa8f2fd4268f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T03:03:19+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T01:00:46+00:00",
      "status": "ok",
@@ -15628,16 +15650,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T15:00:57+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15658,21 +15670,22 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 Global PJT 담당 기술지원 경력사원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262609",
+    "date": "",
+    "found_at": "2026-11-30T03:03:21+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-11-30T03:03:21+00:00",
   "last_sent": "2026-11-29T23:00:58+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "디앤디프라퍼티솔루션 로컬스티치 크리에이터 타운 서교 프론트 매니저 모집의 건",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262317",
-   "date": "",
-   "found_at": "2026-10-22T03:00:47+00:00"
-  },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
@@ -20163,6 +20176,15 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261",
    "date": "2026.11.29 19:00",
    "found_at": "2026-11-29T07:00:46+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 Global PJT 담당 기술지원 경력사원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262609",
+   "date": "",
+   "found_at": "2026-11-30T03:03:21+00:00"
   }
  ]
 }
