@@ -2794,15 +2794,25 @@
      "first_seen": "2026-11-29T07:00:36+00:00"
     }
    },
-   "last_check": "2026-11-29T23:00:42+00:00",
-   "last_success": "2026-11-29T23:00:42+00:00",
+   "last_check": "2026-11-30T01:00:37+00:00",
+   "last_success": "2026-11-30T01:00:37+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 61,
-   "fingerprint": "1a94e9b802eb768b",
+   "item_count": 60,
+   "fingerprint": "4899f99e4d6d62a7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T01:00:37+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 60,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T23:00:42+00:00",
      "status": "ok",
@@ -3098,26 +3108,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T13:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 87,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "2026년 하반기 채용전제형 신입사원(인턴) 채용",
     "경력직 채용_펀드회계팀",
     "[한화투자증권] FICC파생운용팀 경력직채용",
     "[한화생명] 법인사업부 '퇴직연금 사업기획 및 운영' 전문인력 경력채용(과장~차장급)",
-    "[한화생명] 법인사업부 '퇴직연금 DC/IRP 영업 담당' 전문인력 경력채용(대리~과장급)"
+    "[한화생명] 법인사업부 '퇴직연금 DC/IRP 영업 담당' 전문인력 경력채용(대리~과장급)",
+    "(주)한화 글로벌부문 바이오소재 경력/신입사원 채용 (생산/품질)"
    ],
    "health": {
     "issue": "",
@@ -7323,8 +7323,8 @@
      "first_seen": "2026-11-25T09:00:40+00:00"
     }
    },
-   "last_check": "2026-11-29T23:00:43+00:00",
-   "last_success": "2026-11-29T23:00:43+00:00",
+   "last_check": "2026-11-30T01:00:38+00:00",
+   "last_success": "2026-11-30T01:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7332,6 +7332,16 @@
    "fingerprint": "177af728dc5b5831",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T01:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T23:00:43+00:00",
      "status": "ok",
@@ -7614,16 +7624,6 @@
     },
     {
      "at": "2026-11-27T15:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T13:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11648,8 +11648,8 @@
      "first_seen": "2026-11-27T07:00:44+00:00"
     }
    },
-   "last_check": "2026-11-29T23:00:48+00:00",
-   "last_success": "2026-11-29T23:00:48+00:00",
+   "last_check": "2026-11-30T01:00:42+00:00",
+   "last_success": "2026-11-30T01:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11657,6 +11657,16 @@
    "fingerprint": "bb25487d61c6fcde",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T01:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 122,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T23:00:48+00:00",
      "status": "ok",
@@ -11943,16 +11953,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 156,
      "error": "",
      "note": "",
      "new": []
@@ -14257,15 +14257,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-29T23:00:49+00:00",
-   "last_success": "2026-11-29T23:00:49+00:00",
+   "last_check": "2026-11-30T01:00:43+00:00",
+   "last_success": "2026-11-30T01:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 103,
-   "fingerprint": "d25866b6df4c21e3",
+   "item_count": 102,
+   "fingerprint": "862015d2e8bf7438",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T01:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 102,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T23:00:49+00:00",
      "status": "ok",
@@ -14552,16 +14562,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T13:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 106,
      "error": "",
      "note": "",
      "new": []
@@ -15330,8 +15330,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-29T23:00:53+00:00",
-   "last_success": "2026-11-29T23:00:53+00:00",
+   "last_check": "2026-11-30T01:00:46+00:00",
+   "last_success": "2026-11-30T01:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15339,6 +15339,16 @@
    "fingerprint": "a14fa8f2fd4268f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T01:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-29T23:00:53+00:00",
      "status": "ok",
@@ -15621,16 +15631,6 @@
     },
     {
      "at": "2026-11-27T15:00:57+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T13:00:51+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
