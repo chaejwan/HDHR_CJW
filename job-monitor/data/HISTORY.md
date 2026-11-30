@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-11-30 12:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-11-30 13:19** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 230 · 한화 174 · 현대자동차 70 · 삼성 22 · 한화오션 4
+SK 230 · 한화 175 · 현대자동차 69 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화생명\]Media\&Marketing실 'PLUS 미디어 콘텐츠 마케터' 경력채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20263) | 2026-12-11 15:00 | 2026-11-30 13:19 |
 | SK | [SK플라즈마 Global PJT 담당 기술지원 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262609) | — | 2026-11-30 12:03 |
 | 한화 | [\[한화생명\] 제34회 KEYSS 리서치 대회](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20261) | 2026-11-29 19:00 | 2026-11-29 16:00 |
 | 한화 | [\[한화63시티\] 기술지원팀 전기부문 경력 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260) | 2026-12-07 12:00 | 2026-11-27 18:00 |
@@ -509,4 +510,3 @@ SK 230 · 한화 174 · 현대자동차 70 · 삼성 22 · 한화오션 4
 | SK | [SK플라즈마 Global PJT 담당 생산 DS 부문 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262327) | — | 2026-10-22 16:00 |
 | 현대자동차 | [\[아르바이트\] 채용지원\(남양, 판교\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=92) | 2026-11-02 | 2026-10-22 16:00 |
 | SK | [SK온 대전 총무운영원 채용](https://www.skcareers.com/Recruit/Detail/R262312) | — | 2026-10-22 14:00 |
-| 현대자동차 | [\[계약직\] 제네시스 사업 운영 지원 \(장애인 제한경쟁\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=246) | 2026-10-26 | 2026-10-22 12:00 |
