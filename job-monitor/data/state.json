@@ -2798,17 +2798,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20263",
      "date": "2026.12.11 15:00",
      "first_seen": "2026-11-30T04:18:53+00:00"
+    },
+    "c11c3027cf844d13": {
+     "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264",
+     "date": "2026.12.13 23:59",
+     "first_seen": "2026-11-30T07:00:40+00:00"
     }
    },
-   "last_check": "2026-11-30T04:18:53+00:00",
-   "last_success": "2026-11-30T04:18:53+00:00",
+   "last_check": "2026-11-30T07:00:40+00:00",
+   "last_success": "2026-11-30T07:00:40+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 61,
-   "fingerprint": "e8eb62eaabd43b17",
+   "item_count": 57,
+   "fingerprint": "59d7dcbbe07f1a4b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T07:00:40+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264",
+       "date": "2026.12.13 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-11-30T04:18:53+00:00",
      "status": "new",
@@ -3110,33 +3132,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T19:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "경력직 채용_펀드회계팀",
-    "[한화투자증권] FICC파생운용팀 경력직채용",
-    "[한화생명] 법인사업부 '퇴직연금 사업기획 및 운영' 전문인력 경력채용(과장~차장급)",
-    "[한화생명] 법인사업부 '퇴직연금 DC/IRP 영업 담당' 전문인력 경력채용(대리~과장급)",
-    "(주)한화 글로벌부문 바이오소재 경력/신입사원 채용 (생산/품질)"
+    "(주)한화보은사업장 전문직(생산) 계약직 채용",
+    "[한화솔루션 큐셀부문] 제조HR실 HR Mgmt.팀 인사운영 담당자",
+    "한화시스템 Global HR Manager 경력채용",
+    "한화시스템 Recruiter 경력채용",
+    "[해양솔루션부문] LNG, 해양사업 사업/전략 경력사원 채용"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-30T04:18:53+00:00"
+   "last_new_at": "2026-11-30T07:00:40+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7333,17 +7345,39 @@
      "url": "https://recruit-hanwhaocean.com/ko/o/246248",
      "date": "",
      "first_seen": "2026-11-25T09:00:40+00:00"
+    },
+    "230ed03509016911": {
+     "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+     "url": "https://recruit-hanwhaocean.com/ko/o/246677",
+     "date": "",
+     "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-11-30T04:18:54+00:00",
-   "last_success": "2026-11-30T04:18:54+00:00",
-   "last_status": "ok",
+   "last_check": "2026-11-30T07:00:41+00:00",
+   "last_success": "2026-11-30T07:00:41+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 18,
-   "fingerprint": "177af728dc5b5831",
+   "item_count": 19,
+   "fingerprint": "b71980b87db20fe4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T07:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+       "url": "https://recruit-hanwhaocean.com/ko/o/246677",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-11-30T04:18:54+00:00",
      "status": "ok",
@@ -7633,33 +7667,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T19:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "[특수선사업부] 안전관리 분야 계약직 채용",
     "[경영지원] 인사노무 관리(공인노무사) 경력사원 채용",
     "[경영지원] 외국인 근로자 정착 지원(계약직) 채용",
     "[경영지원] 근무/근태관리 (계약직) 채용",
-    "[경영지원] 회계결산 경력사원 채용",
-    "[경영지원] 인사행정 지원 사무직 채용"
+    "[경영지원] 회계결산 경력사원 채용"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-25T09:00:40+00:00"
+   "last_new_at": "2026-11-30T07:00:41+00:00"
   },
   "sk-sk-careers": {
    "seen": {
@@ -11666,15 +11690,25 @@
      "first_seen": "2026-11-30T03:03:15+00:00"
     }
    },
-   "last_check": "2026-11-30T04:18:58+00:00",
-   "last_success": "2026-11-30T04:18:58+00:00",
+   "last_check": "2026-11-30T07:00:44+00:00",
+   "last_success": "2026-11-30T07:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 122,
-   "fingerprint": "73600679727cdc85",
+   "item_count": 121,
+   "fingerprint": "473b94b81fcaadb5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T07:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 121,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T04:18:58+00:00",
      "status": "ok",
@@ -11963,16 +11997,6 @@
     },
     {
      "at": "2026-11-27T21:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T19:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14281,15 +14305,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-30T04:18:59+00:00",
-   "last_success": "2026-11-30T04:18:59+00:00",
+   "last_check": "2026-11-30T07:00:45+00:00",
+   "last_success": "2026-11-30T07:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 102,
-   "fingerprint": "006489ec4a191894",
+   "fingerprint": "b742180a07566a21",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T07:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 102,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T04:18:59+00:00",
      "status": "ok",
@@ -14572,16 +14606,6 @@
     },
     {
      "at": "2026-11-27T21:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T19:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15354,8 +15378,8 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-30T04:19:03+00:00",
-   "last_success": "2026-11-30T04:19:03+00:00",
+   "last_check": "2026-11-30T07:00:49+00:00",
+   "last_success": "2026-11-30T07:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15363,6 +15387,16 @@
    "fingerprint": "a14fa8f2fd4268f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T07:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T04:19:03+00:00",
      "status": "ok",
@@ -15652,16 +15686,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T19:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15700,6 +15724,24 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20263",
     "date": "2026.12.11 15:00",
     "found_at": "2026-11-30T04:19:04+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264",
+    "date": "2026.12.13 23:59",
+    "found_at": "2026-11-30T07:00:50+00:00"
+   },
+   {
+    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
+    "site_name": "한화오션",
+    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
+    "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+    "url": "https://recruit-hanwhaocean.com/ko/o/246677",
+    "date": "",
+    "found_at": "2026-11-30T07:00:50+00:00"
    }
   ],
   "alerts": [],
@@ -15707,24 +15749,6 @@
   "last_sent": "2026-11-29T23:00:58+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK온 대전 총무운영원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262312",
-   "date": "",
-   "found_at": "2026-10-22T05:00:43+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화생명] 경영기획팀 '국내외 CSR 기획 및 운영' 경력채용(대리~과장급)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20014",
-   "date": "2026.11.04 15:00",
-   "found_at": "2026-10-22T07:00:51+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20206,6 +20230,24 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20263",
    "date": "2026.12.11 15:00",
    "found_at": "2026-11-30T04:19:04+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264",
+   "date": "2026.12.13 23:59",
+   "found_at": "2026-11-30T07:00:50+00:00"
+  },
+  {
+   "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
+   "site_name": "한화오션",
+   "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
+   "title": "[특수선사업부] 안전관리 분야 계약직 채용",
+   "url": "https://recruit-hanwhaocean.com/ko/o/246677",
+   "date": "",
+   "found_at": "2026-11-30T07:00:50+00:00"
   }
  ]
 }
