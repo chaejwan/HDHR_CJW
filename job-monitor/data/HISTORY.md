@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-11-30 22:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-01 00:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 230 · 한화 174 · 현대자동차 69 · 삼성 22 · 한화오션 5
+SK 232 · 한화 173 · 현대자동차 68 · 삼성 22 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [2026년 12월 SK핀크스 시설관리 채용공고](https://www.skcareers.com/Recruit/Detail/R262604) | — | 2026-12-01 00:00 |
+| SK | [2026년 12월 SK핀크스 개발사업 채용공고](https://www.skcareers.com/Recruit/Detail/R262605) | — | 2026-12-01 00:00 |
 | SK | [구매 시스템 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262610) | — | 2026-11-30 18:00 |
 | SK | [전기차 충전기 소프트웨어\(SW\) 개발 및 보안 담당 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262613) | — | 2026-11-30 18:00 |
 | 한화 | [\[특수선사업부\] 안전관리 분야 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264) | 2026-12-13 23:59 | 2026-11-30 16:00 |
@@ -503,10 +505,8 @@ SK 230 · 한화 174 · 현대자동차 69 · 삼성 22 · 한화오션 5
 | SK | [\[SK멀티유틸리티\] 기계기술 담당 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262325) | — | 2026-10-23 10:00 |
 | 삼성 | [삼성문화재단 경력사원 채용\(대외협력, 홍보\)](https://www.samsungcareers.com/hr/?no=23384) | 2026-10-23 \~ 2026-11-05 | 2026-10-23 10:00 |
 | SK | [SK플라즈마 GMP Utility 시설 관리 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262333) | — | 2026-10-23 02:00 |
-| 한화 | [한화솔루션 정보보호사무국 경력채용 - 보안 컴플라이언스 관리](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20019) | 2026-11-02 10:00 | 2026-10-22 18:00 |
 | 한화 | [한화솔루션 정보보호사무국 경력채용 - 정보보호 컴플라이언스 진단](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20018) | 2026-11-02 10:00 | 2026-10-22 18:00 |
 | SK | [\[SK에어코어\] ASU Operator 경력직](https://www.skcareers.com/Recruit/Detail/R262330) | — | 2026-10-22 18:00 |
 | SK | [\[SK에어플러스\] M17 전기/계장 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262328) | — | 2026-10-22 18:00 |
 | SK | [\[SK에어플러스\] M17 기계/배관 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262329) | — | 2026-10-22 18:00 |
 | SK | [\[SK에어코어\] C3 PJT 전기/계장 엔지니어](https://www.skcareers.com/Recruit/Detail/R262331) | — | 2026-10-22 18:00 |
-| 현대자동차 | [\[아르바이트\] 채용지원\(남양, 판교\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=92) | 2026-11-02 | 2026-10-22 16:00 |

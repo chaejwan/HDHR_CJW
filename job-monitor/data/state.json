@@ -2806,15 +2806,25 @@
      "first_seen": "2026-11-30T07:00:40+00:00"
     }
    },
-   "last_check": "2026-11-30T13:00:43+00:00",
-   "last_success": "2026-11-30T13:00:43+00:00",
+   "last_check": "2026-11-30T15:00:51+00:00",
+   "last_success": "2026-11-30T15:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 57,
-   "fingerprint": "59d7dcbbe07f1a4b",
+   "item_count": 52,
+   "fingerprint": "d57b2c1c78872bb3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T15:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 52,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T13:00:43+00:00",
      "status": "ok",
@@ -3122,26 +3132,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T03:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "(주)한화보은사업장 전문직(생산) 계약직 채용",
-    "[한화솔루션 큐셀부문] 제조HR실 HR Mgmt.팀 인사운영 담당자",
-    "한화시스템 Global HR Manager 경력채용",
-    "한화시스템 Recruiter 경력채용",
-    "[해양솔루션부문] LNG, 해양사업 사업/전략 경력사원 채용"
+    "[한화투자증권] 상품운용팀 재산신탁 경력 채용",
+    "[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)",
+    "[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용",
+    "[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용",
+    "[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용"
    ],
    "health": {
     "issue": "",
@@ -7353,15 +7353,25 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-11-30T13:00:44+00:00",
-   "last_success": "2026-11-30T13:00:44+00:00",
+   "last_check": "2026-11-30T15:00:52+00:00",
+   "last_success": "2026-11-30T15:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 19,
-   "fingerprint": "b71980b87db20fe4",
+   "fingerprint": "a3949e2a4f051605",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T15:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T13:00:44+00:00",
      "status": "ok",
@@ -7650,16 +7660,6 @@
     },
     {
      "at": "2026-11-28T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T03:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11700,17 +11700,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262613",
      "date": "",
      "first_seen": "2026-11-30T09:00:45+00:00"
+    },
+    "f962b5cce79326c5": {
+     "title": "2026년 12월 SK핀크스 시설관리 채용공고",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262604",
+     "date": "",
+     "first_seen": "2026-11-30T15:00:53+00:00"
+    },
+    "46f6df5ebd5bb184": {
+     "title": "2026년 12월 SK핀크스 개발사업 채용공고",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262605",
+     "date": "",
+     "first_seen": "2026-11-30T15:00:53+00:00"
     }
    },
-   "last_check": "2026-11-30T13:00:48+00:00",
-   "last_success": "2026-11-30T13:00:48+00:00",
-   "last_status": "ok",
+   "last_check": "2026-11-30T15:00:53+00:00",
+   "last_success": "2026-11-30T15:00:53+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 123,
-   "fingerprint": "90ef7198d1ceb34a",
+   "item_count": 113,
+   "fingerprint": "9a522287aee4e4a5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T15:00:53+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 113,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "2026년 12월 SK핀크스 시설관리 채용공고",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262604",
+       "date": ""
+      },
+      {
+       "title": "2026년 12월 SK핀크스 개발사업 채용공고",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262605",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-11-30T13:00:48+00:00",
      "status": "ok",
@@ -12017,33 +12050,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T03:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "2026년 SK에코플랜트 보건관리자 경력직(촉탁직) 채용",
-    "2026년 SK에코플랜트 안전관리자 경력직(촉탁직) 채용",
-    "2026년 SK에코플랜트 안전관리자 경력직(계약직) 채용",
-    "2026년 SK에코플랜트 보건관리자 경력직(계약직) 채용",
-    "반도체 Cloud/AI Platform 개발/운영 전문가 영입"
+    "Application 구축/운영 전문가 영입 (계약직)",
+    "AX/AI 프로젝트 PM/PL 영입 (계약직)",
+    "Application 구축/운영 전문가 영입",
+    "AX/AI 프로젝트 PM/PL 영입",
+    "[신입] SK바이오텍 구매 물품 검수 및 관리 보조원 계약사원 모집"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-30T09:00:45+00:00"
+   "last_new_at": "2026-11-30T15:00:53+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14328,15 +14351,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-30T13:00:50+00:00",
-   "last_success": "2026-11-30T13:00:50+00:00",
+   "last_check": "2026-11-30T15:00:54+00:00",
+   "last_success": "2026-11-30T15:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 87,
-   "fingerprint": "183e92beb69ed972",
+   "item_count": 83,
+   "fingerprint": "74395ee20382d8eb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T15:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 83,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T13:00:50+00:00",
      "status": "ok",
@@ -14626,26 +14659,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T03:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 행정지원",
-    "[계약직] 연료교환",
-    "[계약직] 시화하이테크센터 고객응대 및 수납",
-    "[계약직] 남양연구소 소내 물류 운송(부품 운송)",
-    "[계약직] 행정지원 (장애인 제한경쟁)"
+    "[계약직] 행정지원 (장애인 제한경쟁)",
+    "[계약직] 제네시스 사업 운영 지원 (장애인 제한경쟁)",
+    "[아르바이트] 건강검진 업무 보조(울산공장)",
+    "[아르바이트] 사무보조 (아산공장)",
+    "[계약직] 창원하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -15401,15 +15424,25 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-30T13:00:52+00:00",
-   "last_success": "2026-11-30T13:00:52+00:00",
+   "last_check": "2026-11-30T15:00:56+00:00",
+   "last_success": "2026-11-30T15:00:56+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 5,
-   "fingerprint": "cfcaf7f00561cda4",
+   "fingerprint": "d884acf15ecae1c8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T15:00:56+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 5,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T13:00:52+00:00",
      "status": "ok",
@@ -15699,16 +15732,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T03:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15783,6 +15806,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262613",
     "date": "",
     "found_at": "2026-11-30T09:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "2026년 12월 SK핀크스 시설관리 채용공고",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262604",
+    "date": "",
+    "found_at": "2026-11-30T15:00:59+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "2026년 12월 SK핀크스 개발사업 채용공고",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262605",
+    "date": "",
+    "found_at": "2026-11-30T15:00:59+00:00"
    }
   ],
   "alerts": [],
@@ -15790,24 +15831,6 @@
   "last_sent": "2026-11-29T23:00:58+00:00"
  },
  "archive": [
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[아르바이트] 채용지원(남양, 판교)",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=92",
-   "date": "20261102",
-   "found_at": "2026-10-22T07:00:51+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화솔루션 정보보호사무국 경력채용 - 보안 컴플라이언스 관리",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20019",
-   "date": "2026.11.02 10:00",
-   "found_at": "2026-10-22T09:00:50+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20289,6 +20312,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262613",
    "date": "",
    "found_at": "2026-11-30T09:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "2026년 12월 SK핀크스 시설관리 채용공고",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262604",
+   "date": "",
+   "found_at": "2026-11-30T15:00:59+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "2026년 12월 SK핀크스 개발사업 채용공고",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262605",
+   "date": "",
+   "found_at": "2026-11-30T15:00:59+00:00"
   }
  ]
 }
