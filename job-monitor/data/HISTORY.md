@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-11-30 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-11-30 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 229 · 한화 175 · 현대자동차 69 · 삼성 22 · 한화오션 5
+SK 230 · 한화 174 · 현대자동차 69 · 삼성 22 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [구매 시스템 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262610) | — | 2026-11-30 18:00 |
+| SK | [전기차 충전기 소프트웨어\(SW\) 개발 및 보안 담당 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262613) | — | 2026-11-30 18:00 |
 | 한화 | [\[특수선사업부\] 안전관리 분야 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264) | 2026-12-13 23:59 | 2026-11-30 16:00 |
 | 한화오션 | [\[특수선사업부\] 안전관리 분야 계약직 채용](https://recruit-hanwhaocean.com/ko/o/246677) | — | 2026-11-30 16:00 |
 | 한화 | [\[한화생명\]Media\&Marketing실 'PLUS 미디어 콘텐츠 마케터' 경력채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20263) | 2026-12-11 15:00 | 2026-11-30 13:19 |
@@ -507,6 +509,4 @@ SK 229 · 한화 175 · 현대자동차 69 · 삼성 22 · 한화오션 5
 | SK | [\[SK에어플러스\] M17 전기/계장 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262328) | — | 2026-10-22 18:00 |
 | SK | [\[SK에어플러스\] M17 기계/배관 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262329) | — | 2026-10-22 18:00 |
 | SK | [\[SK에어코어\] C3 PJT 전기/계장 엔지니어](https://www.skcareers.com/Recruit/Detail/R262331) | — | 2026-10-22 18:00 |
-| 한화 | [\[한화생명\] Media\&Marketing실 '스포츠 유망주 육성' 경력채용\(대리\~차장급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19997) | 2026-11-06 15:00 | 2026-10-22 16:00 |
-| SK | [SK플라즈마 Global PJT 담당 생산 DS 부문 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262327) | — | 2026-10-22 16:00 |
 | 현대자동차 | [\[아르바이트\] 채용지원\(남양, 판교\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=92) | 2026-11-02 | 2026-10-22 16:00 |

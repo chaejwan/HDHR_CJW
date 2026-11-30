@@ -2806,15 +2806,25 @@
      "first_seen": "2026-11-30T07:00:40+00:00"
     }
    },
-   "last_check": "2026-11-30T07:00:40+00:00",
-   "last_success": "2026-11-30T07:00:40+00:00",
-   "last_status": "new",
+   "last_check": "2026-11-30T09:00:42+00:00",
+   "last_success": "2026-11-30T09:00:42+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
    "fingerprint": "59d7dcbbe07f1a4b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T09:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T07:00:40+00:00",
      "status": "new",
@@ -3115,16 +3125,6 @@
     },
     {
      "at": "2026-11-27T23:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T21:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7353,15 +7353,25 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-11-30T07:00:41+00:00",
-   "last_success": "2026-11-30T07:00:41+00:00",
-   "last_status": "new",
+   "last_check": "2026-11-30T09:00:43+00:00",
+   "last_success": "2026-11-30T09:00:43+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 19,
    "fingerprint": "b71980b87db20fe4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T09:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T07:00:41+00:00",
      "status": "new",
@@ -7650,16 +7660,6 @@
     },
     {
      "at": "2026-11-27T23:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-27T21:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11688,17 +11688,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262609",
      "date": "",
      "first_seen": "2026-11-30T03:03:15+00:00"
+    },
+    "e72498240ab73715": {
+     "title": "구매 시스템 운영 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262610",
+     "date": "",
+     "first_seen": "2026-11-30T09:00:45+00:00"
+    },
+    "df65029b5765b68c": {
+     "title": "전기차 충전기 소프트웨어(SW) 개발 및 보안 담당 (경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262613",
+     "date": "",
+     "first_seen": "2026-11-30T09:00:45+00:00"
     }
    },
-   "last_check": "2026-11-30T07:00:44+00:00",
-   "last_success": "2026-11-30T07:00:44+00:00",
-   "last_status": "ok",
+   "last_check": "2026-11-30T09:00:45+00:00",
+   "last_success": "2026-11-30T09:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 121,
-   "fingerprint": "473b94b81fcaadb5",
+   "item_count": 123,
+   "fingerprint": "90ef7198d1ceb34a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T09:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 123,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "구매 시스템 운영 지원 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262610",
+       "date": ""
+      },
+      {
+       "title": "전기차 충전기 소프트웨어(SW) 개발 및 보안 담당 (경력)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262613",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-11-30T07:00:44+00:00",
      "status": "ok",
@@ -11994,16 +12027,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T21:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12020,7 +12043,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-30T03:03:15+00:00"
+   "last_new_at": "2026-11-30T09:00:45+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14305,15 +14328,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-11-30T07:00:45+00:00",
-   "last_success": "2026-11-30T07:00:45+00:00",
+   "last_check": "2026-11-30T09:00:46+00:00",
+   "last_success": "2026-11-30T09:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 102,
-   "fingerprint": "b742180a07566a21",
+   "item_count": 87,
+   "fingerprint": "825bd4e873c30189",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T09:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 87,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T07:00:45+00:00",
      "status": "ok",
@@ -14603,26 +14636,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T21:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "회계관리",
-    "자금 기획/운영/조달",
-    "외환(FX) 관리",
-    "로보틱스 및 AI 기술 전략",
-    "글로벌 인재 채용"
+    "[계약직] 행정지원",
+    "[계약직] 연료교환",
+    "[계약직] 시화하이테크센터 고객응대 및 수납",
+    "[계약직] 남양연구소 소내 물류 운송(부품 운송)",
+    "[계약직] 행정지원 (장애인 제한경쟁)"
    ],
    "health": {
     "issue": "",
@@ -15378,15 +15401,25 @@
      "first_seen": "2026-11-25T01:00:48+00:00"
     }
    },
-   "last_check": "2026-11-30T07:00:49+00:00",
-   "last_success": "2026-11-30T07:00:49+00:00",
+   "last_check": "2026-11-30T09:00:48+00:00",
+   "last_success": "2026-11-30T09:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 8,
-   "fingerprint": "a14fa8f2fd4268f0",
+   "item_count": 5,
+   "fingerprint": "cfcaf7f00561cda4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-11-30T09:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 5,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-11-30T07:00:49+00:00",
      "status": "ok",
@@ -15676,16 +15709,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-27T21:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15695,7 +15718,7 @@
     "삼성중공업 경력사원 채용(보건관리, 외국인 안전관리)",
     "삼성문화재단 경력사원 채용(개인정보보호, AI·IT보안)",
     "삼성물산 패션부문 경력사원 채용(브랜드마케팅, 퍼포먼스마케팅, 패션디자이너, Buying MD, 홀서비스)",
-    "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)"
+    "삼성디스플레이 경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)"
    ],
    "health": {
     "issue": "",
@@ -15742,6 +15765,24 @@
     "url": "https://recruit-hanwhaocean.com/ko/o/246677",
     "date": "",
     "found_at": "2026-11-30T07:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "구매 시스템 운영 지원 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262610",
+    "date": "",
+    "found_at": "2026-11-30T09:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "전기차 충전기 소프트웨어(SW) 개발 및 보안 담당 (경력)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262613",
+    "date": "",
+    "found_at": "2026-11-30T09:00:49+00:00"
    }
   ],
   "alerts": [],
@@ -15749,24 +15790,6 @@
   "last_sent": "2026-11-29T23:00:58+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화생명] Media&Marketing실 '스포츠 유망주 육성' 경력채용(대리~차장급)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19997",
-   "date": "2026.11.06 15:00",
-   "found_at": "2026-10-22T07:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 Global PJT 담당 생산 DS 부문 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262327",
-   "date": "",
-   "found_at": "2026-10-22T07:00:51+00:00"
-  },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
@@ -20248,6 +20271,24 @@
    "url": "https://recruit-hanwhaocean.com/ko/o/246677",
    "date": "",
    "found_at": "2026-11-30T07:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "구매 시스템 운영 지원 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262610",
+   "date": "",
+   "found_at": "2026-11-30T09:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "전기차 충전기 소프트웨어(SW) 개발 및 보안 담당 (경력)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262613",
+   "date": "",
+   "found_at": "2026-11-30T09:00:49+00:00"
   }
  ]
 }
