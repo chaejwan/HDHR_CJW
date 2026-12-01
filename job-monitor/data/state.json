@@ -2806,8 +2806,8 @@
      "first_seen": "2026-11-30T07:00:40+00:00"
     }
    },
-   "last_check": "2026-12-01T03:00:41+00:00",
-   "last_success": "2026-12-01T03:00:41+00:00",
+   "last_check": "2026-12-01T05:00:45+00:00",
+   "last_success": "2026-12-01T05:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2815,6 +2815,16 @@
    "fingerprint": "d57b2c1c78872bb3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T05:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 52,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T03:00:41+00:00",
      "status": "ok",
@@ -3120,16 +3130,6 @@
      "new_count": 0,
      "item_count": 86,
      "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T17:00:41+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "HTTP 500  (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7353,8 +7353,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-01T03:00:43+00:00",
-   "last_success": "2026-12-01T03:00:43+00:00",
+   "last_check": "2026-12-01T05:00:46+00:00",
+   "last_success": "2026-12-01T05:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7362,6 +7362,16 @@
    "fingerprint": "a3949e2a4f051605",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T05:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T03:00:43+00:00",
      "status": "ok",
@@ -7650,16 +7660,6 @@
     },
     {
      "at": "2026-11-28T19:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T17:02:24+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11754,17 +11754,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262618",
      "date": "",
      "first_seen": "2026-12-01T03:00:48+00:00"
+    },
+    "deee66fb895bd07c": {
+     "title": "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262620",
+     "date": "",
+     "first_seen": "2026-12-01T05:00:47+00:00"
+    },
+    "70999cb72a63f6ad": {
+     "title": "SK온 서산 사업장 SHE 안전관리 운영원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262615",
+     "date": "",
+     "first_seen": "2026-12-01T05:00:47+00:00"
     }
    },
-   "last_check": "2026-12-01T03:00:48+00:00",
-   "last_success": "2026-12-01T03:00:48+00:00",
+   "last_check": "2026-12-01T05:00:47+00:00",
+   "last_success": "2026-12-01T05:00:47+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 120,
-   "fingerprint": "393a86eb7f76cb6f",
+   "item_count": 122,
+   "fingerprint": "7bae7c6795a1ff58",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T05:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 122,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262620",
+       "date": ""
+      },
+      {
+       "title": "SK온 서산 사업장 SHE 안전관리 운영원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262615",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-01T03:00:48+00:00",
      "status": "new",
@@ -12119,16 +12152,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T17:02:28+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12145,7 +12168,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-01T03:00:48+00:00"
+   "last_new_at": "2026-12-01T05:00:47+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14430,8 +14453,8 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-01T03:00:49+00:00",
-   "last_success": "2026-12-01T03:00:49+00:00",
+   "last_check": "2026-12-01T05:00:49+00:00",
+   "last_success": "2026-12-01T05:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -14439,6 +14462,16 @@
    "fingerprint": "8fc8ae46a7412af4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T05:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 84,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T03:00:49+00:00",
      "status": "ok",
@@ -14721,16 +14754,6 @@
     },
     {
      "at": "2026-11-28T19:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T17:02:29+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15509,8 +15532,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-01T03:00:52+00:00",
-   "last_success": "2026-12-01T03:00:52+00:00",
+   "last_check": "2026-12-01T05:00:51+00:00",
+   "last_success": "2026-12-01T05:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15518,6 +15541,16 @@
    "fingerprint": "d8d9e4dac4f660ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T05:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T03:00:52+00:00",
      "status": "ok",
@@ -15813,16 +15846,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T17:02:31+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15915,6 +15938,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262618",
     "date": "",
     "found_at": "2026-12-01T03:00:54+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262620",
+    "date": "",
+    "found_at": "2026-12-01T05:00:58+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 서산 사업장 SHE 안전관리 운영원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262615",
+    "date": "",
+    "found_at": "2026-12-01T05:00:58+00:00"
    }
   ],
   "alerts": [],
@@ -15922,24 +15963,6 @@
   "last_sent": "2026-11-30T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK멀티유틸리티] 기계기술 담당 경력 구성원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262325",
-   "date": "",
-   "found_at": "2026-10-23T01:00:49+00:00"
-  },
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성문화재단 경력사원 채용(대외협력, 홍보)",
-   "url": "https://www.samsungcareers.com/hr/?no=23384",
-   "date": "2026.10.23 ~ 2026.11.05",
-   "found_at": "2026-10-23T01:00:49+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20421,6 +20444,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262618",
    "date": "",
    "found_at": "2026-12-01T03:00:54+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262620",
+   "date": "",
+   "found_at": "2026-12-01T05:00:58+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 서산 사업장 SHE 안전관리 운영원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262615",
+   "date": "",
+   "found_at": "2026-12-01T05:00:58+00:00"
   }
  ]
 }

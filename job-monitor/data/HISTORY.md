@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-01 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-01 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 234 · 한화 170 · 현대자동차 68 · 삼성 23 · 한화오션 5
+SK 235 · 한화 170 · 현대자동차 68 · 삼성 22 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[SK오션플랜트/삼강에스앤씨\] 장애인 구성원 모집\(재택근무\)](https://www.skcareers.com/Recruit/Detail/R262620) | — | 2026-12-01 14:00 |
+| SK | [SK온 서산 사업장 SHE 안전관리 운영원 채용](https://www.skcareers.com/Recruit/Detail/R262615) | — | 2026-12-01 14:00 |
 | SK | [임상운영 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262616) | — | 2026-12-01 12:00 |
 | SK | [R\&D Contract Management 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262618) | — | 2026-12-01 12:00 |
 | SK | [L HOUSE 완제생산실\(완제 의약품 생산\) 신입/경력 계약직 사원 3차 채용 공고](https://www.skcareers.com/Recruit/Detail/R262614) | — | 2026-12-01 10:03 |
@@ -508,5 +510,3 @@ SK 234 · 한화 170 · 현대자동차 68 · 삼성 23 · 한화오션 5
 | 한화 | [\(주\)한화보은사업장 전문직\(생산\) 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20023) | 2026-11-15 23:59 | 2026-10-23 16:00 |
 | 한화 | [\(주\)한화 글로벌부문 바이오소재 공무\(전기/계장\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20034) | 2026-11-22 15:00 | 2026-10-23 16:00 |
 | SK | [SK가스 사회공헌사업 업무지원 계약직 모집 \(울산\)](https://www.skcareers.com/Recruit/Detail/R262334) | — | 2026-10-23 16:00 |
-| SK | [\[SK멀티유틸리티\] 기계기술 담당 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262325) | — | 2026-10-23 10:00 |
-| 삼성 | [삼성문화재단 경력사원 채용\(대외협력, 홍보\)](https://www.samsungcareers.com/hr/?no=23384) | 2026-10-23 \~ 2026-11-05 | 2026-10-23 10:00 |
