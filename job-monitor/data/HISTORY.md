@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-01 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-01 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 235 · 한화 170 · 현대자동차 68 · 삼성 22 · 한화오션 5
+SK 236 · 한화 168 · 현대자동차 69 · 삼성 22 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [SCM 컨설턴트 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262621) | — | 2026-12-01 16:00 |
+| 현대자동차 | [\[계약직\] 행정지원 서무 \(장애인 제한경쟁\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292) | 2026-12-15 | 2026-12-01 16:00 |
 | SK | [\[SK오션플랜트/삼강에스앤씨\] 장애인 구성원 모집\(재택근무\)](https://www.skcareers.com/Recruit/Detail/R262620) | — | 2026-12-01 14:00 |
 | SK | [SK온 서산 사업장 SHE 안전관리 운영원 채용](https://www.skcareers.com/Recruit/Detail/R262615) | — | 2026-12-01 14:00 |
 | SK | [임상운영 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262616) | — | 2026-12-01 12:00 |
@@ -492,8 +494,6 @@ SK 235 · 한화 170 · 현대자동차 68 · 삼성 22 · 한화오션 5
 | 한화 | [한화시스템 사내변호사 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20040) | 2026-11-09 23:59 | 2026-10-24 00:00 |
 | 한화 | [\[한화솔루션 큐셀\] ESG 환경 담당 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20041) | 2026-11-12 23:59 | 2026-10-23 18:00 |
 | SK | [컨설팅 프로젝트 PMO \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262336) | — | 2026-10-23 18:00 |
-| 한화 | [수학적 최적화 전문가\(Math Optimization\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20038) | 2026-11-01 23:59 | 2026-10-23 16:00 |
-| 한화 | [Private 클라우드 기획 및 운영 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20037) | 2026-11-01 23:59 | 2026-10-23 16:00 |
 | 한화 | [Data Scientist 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20036) | 2026-11-01 23:59 | 2026-10-23 16:00 |
 | 한화 | [MSSQL/Oracle DBA 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20035) | 2026-11-01 23:59 | 2026-10-23 16:00 |
 | 한화 | [제조서비스 인프라 운영 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20033) | 2026-11-01 23:59 | 2026-10-23 16:00 |

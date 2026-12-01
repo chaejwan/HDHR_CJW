@@ -2806,15 +2806,25 @@
      "first_seen": "2026-11-30T07:00:40+00:00"
     }
    },
-   "last_check": "2026-12-01T05:00:45+00:00",
-   "last_success": "2026-12-01T05:00:45+00:00",
+   "last_check": "2026-12-01T07:00:40+00:00",
+   "last_success": "2026-12-01T07:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 52,
-   "fingerprint": "d57b2c1c78872bb3",
+   "item_count": 53,
+   "fingerprint": "74a1aef990e1a759",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T07:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 53,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T05:00:45+00:00",
      "status": "ok",
@@ -3122,26 +3132,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T19:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "[한화생명] 제34회 KEYSS 리서치 대회",
     "[한화투자증권] 상품운용팀 재산신탁 경력 채용",
     "[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)",
     "[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용",
-    "[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용",
-    "[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용"
+    "[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용"
    ],
    "health": {
     "issue": "",
@@ -7353,8 +7353,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-01T05:00:46+00:00",
-   "last_success": "2026-12-01T05:00:46+00:00",
+   "last_check": "2026-12-01T07:00:41+00:00",
+   "last_success": "2026-12-01T07:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7362,6 +7362,16 @@
    "fingerprint": "a3949e2a4f051605",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T07:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T05:00:46+00:00",
      "status": "ok",
@@ -7650,16 +7660,6 @@
     },
     {
      "at": "2026-11-28T21:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T19:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11766,17 +11766,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262615",
      "date": "",
      "first_seen": "2026-12-01T05:00:47+00:00"
+    },
+    "3909755fbe032b9e": {
+     "title": "SCM 컨설턴트 (경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262621",
+     "date": "",
+     "first_seen": "2026-12-01T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-01T05:00:47+00:00",
-   "last_success": "2026-12-01T05:00:47+00:00",
+   "last_check": "2026-12-01T07:00:47+00:00",
+   "last_success": "2026-12-01T07:00:47+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 122,
-   "fingerprint": "7bae7c6795a1ff58",
+   "item_count": 123,
+   "fingerprint": "a5f145a165b93f6e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T07:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 123,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SCM 컨설턴트 (경력)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262621",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-01T05:00:47+00:00",
      "status": "new",
@@ -12142,16 +12164,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T19:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12161,14 +12173,14 @@
     "AX/AI 프로젝트 PM/PL 영입 (계약직)",
     "Application 구축/운영 전문가 영입",
     "AX/AI 프로젝트 PM/PL 영입",
-    "[신입] SK바이오텍 구매 물품 검수 및 관리 보조원 계약사원 모집"
+    "산업에너지사업부 환경관리원 채용"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-01T05:00:47+00:00"
+   "last_new_at": "2026-12-01T07:00:47+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14451,17 +14463,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=290",
      "date": "20261213",
      "first_seen": "2026-11-27T07:00:46+00:00"
+    },
+    "05a1380e5a1bdf2e": {
+     "title": "[계약직] 행정지원 서무 (장애인 제한경쟁)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
+     "date": "20261215",
+     "first_seen": "2026-12-01T07:00:48+00:00"
     }
    },
-   "last_check": "2026-12-01T05:00:49+00:00",
-   "last_success": "2026-12-01T05:00:49+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-01T07:00:48+00:00",
+   "last_success": "2026-12-01T07:00:48+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 84,
-   "fingerprint": "8fc8ae46a7412af4",
+   "item_count": 85,
+   "fingerprint": "0ac2584024ef0254",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T07:00:48+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 85,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] 행정지원 서무 (장애인 제한경쟁)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
+       "date": "20261215"
+      }
+     ]
+    },
     {
      "at": "2026-12-01T05:00:49+00:00",
      "status": "ok",
@@ -14751,33 +14785,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T19:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
     "[계약직] 행정지원 (장애인 제한경쟁)",
-    "[계약직] 제네시스 사업 운영 지원 (장애인 제한경쟁)",
     "[아르바이트] 건강검진 업무 보조(울산공장)",
     "[아르바이트] 사무보조 (아산공장)",
-    "[계약직] 창원하이테크센터 고객응대 및 수납"
+    "[계약직] 창원하이테크센터 고객응대 및 수납",
+    "[계약직] 울산하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-27T07:00:46+00:00"
+   "last_new_at": "2026-12-01T07:00:48+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -15532,8 +15556,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-01T05:00:51+00:00",
-   "last_success": "2026-12-01T05:00:51+00:00",
+   "last_check": "2026-12-01T07:00:50+00:00",
+   "last_success": "2026-12-01T07:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15541,6 +15565,16 @@
    "fingerprint": "d8d9e4dac4f660ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T07:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T05:00:51+00:00",
      "status": "ok",
@@ -15836,16 +15870,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T19:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15956,6 +15980,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262615",
     "date": "",
     "found_at": "2026-12-01T05:00:58+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SCM 컨설턴트 (경력)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262621",
+    "date": "",
+    "found_at": "2026-12-01T07:00:52+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 행정지원 서무 (장애인 제한경쟁)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
+    "date": "20261215",
+    "found_at": "2026-12-01T07:00:52+00:00"
    }
   ],
   "alerts": [],
@@ -15963,24 +16005,6 @@
   "last_sent": "2026-11-30T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "수학적 최적화 전문가(Math Optimization) 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20038",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "Private 클라우드 기획 및 운영 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20037",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20462,6 +20486,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262615",
    "date": "",
    "found_at": "2026-12-01T05:00:58+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SCM 컨설턴트 (경력)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262621",
+   "date": "",
+   "found_at": "2026-12-01T07:00:52+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 행정지원 서무 (장애인 제한경쟁)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
+   "date": "20261215",
+   "found_at": "2026-12-01T07:00:52+00:00"
   }
  ]
 }
