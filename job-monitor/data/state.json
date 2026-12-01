@@ -2806,8 +2806,8 @@
      "first_seen": "2026-11-30T07:00:40+00:00"
     }
    },
-   "last_check": "2026-12-01T01:00:38+00:00",
-   "last_success": "2026-12-01T01:00:38+00:00",
+   "last_check": "2026-12-01T03:00:41+00:00",
+   "last_success": "2026-12-01T03:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2815,6 +2815,16 @@
    "fingerprint": "d57b2c1c78872bb3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T03:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 52,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T01:00:38+00:00",
      "status": "ok",
@@ -3120,16 +3130,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "HTTP 500  (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T15:00:40+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7353,15 +7353,25 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-01T01:00:39+00:00",
-   "last_success": "2026-11-30T23:00:42+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-01T03:00:43+00:00",
+   "last_success": "2026-12-01T03:00:43+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "pattern",
    "item_count": 19,
    "fingerprint": "a3949e2a4f051605",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T03:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T01:00:39+00:00",
      "status": "error",
@@ -7657,20 +7667,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T15:03:08+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "[특수선사업부] 안전관리 분야 계약직 채용",
     "[경영지원] 인사노무 관리(공인노무사) 경력사원 채용",
@@ -11742,17 +11742,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262607",
      "date": "",
      "first_seen": "2026-12-01T01:03:27+00:00"
+    },
+    "7a289c0e999d72c2": {
+     "title": "임상운영 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262616",
+     "date": "",
+     "first_seen": "2026-12-01T03:00:48+00:00"
+    },
+    "46401fde713d4f78": {
+     "title": "R&D Contract Management 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262618",
+     "date": "",
+     "first_seen": "2026-12-01T03:00:48+00:00"
     }
    },
-   "last_check": "2026-12-01T01:03:27+00:00",
-   "last_success": "2026-12-01T01:03:27+00:00",
+   "last_check": "2026-12-01T03:00:48+00:00",
+   "last_success": "2026-12-01T03:00:48+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 118,
-   "fingerprint": "25331d057b2a5880",
+   "item_count": 120,
+   "fingerprint": "393a86eb7f76cb6f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T03:00:48+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 120,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "임상운영 경력사원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262616",
+       "date": ""
+      },
+      {
+       "title": "R&D Contract Management 경력사원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262618",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-01T01:03:27+00:00",
      "status": "new",
@@ -12096,16 +12129,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T15:03:15+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12122,7 +12145,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-01T01:03:27+00:00"
+   "last_new_at": "2026-12-01T03:00:48+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14407,15 +14430,25 @@
      "first_seen": "2026-11-27T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-01T01:03:29+00:00",
-   "last_success": "2026-12-01T01:03:29+00:00",
+   "last_check": "2026-12-01T03:00:49+00:00",
+   "last_success": "2026-12-01T03:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 84,
-   "fingerprint": "d0625c090c273837",
+   "fingerprint": "8fc8ae46a7412af4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T03:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 84,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T01:03:29+00:00",
      "status": "ok",
@@ -14698,16 +14731,6 @@
     },
     {
      "at": "2026-11-28T17:02:29+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T15:03:16+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15486,15 +15509,25 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-01T01:03:31+00:00",
-   "last_success": "2026-12-01T01:03:31+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-01T03:00:52+00:00",
+   "last_success": "2026-12-01T03:00:52+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 6,
    "fingerprint": "d8d9e4dac4f660ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T03:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T01:03:31+00:00",
      "status": "new",
@@ -15790,16 +15823,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T15:03:20+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15874,6 +15897,24 @@
     "url": "https://www.samsungcareers.com/hr/?no=23603",
     "date": "2026.12.01 ~ 2026.12.07",
     "found_at": "2026-12-01T01:03:33+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "임상운영 경력사원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262616",
+    "date": "",
+    "found_at": "2026-12-01T03:00:54+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "R&D Contract Management 경력사원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262618",
+    "date": "",
+    "found_at": "2026-12-01T03:00:54+00:00"
    }
   ],
   "alerts": [],
@@ -15881,24 +15922,6 @@
   "last_sent": "2026-11-30T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화솔루션 정보보호사무국 채용 - 보안 컴플라이언스 관리",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20019",
-   "date": "2026.11.02 10:00",
-   "found_at": "2026-10-23T01:00:49+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화솔루션 정보보호사무국 채용 - 정보보호 컴플라이언스 진단",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20018",
-   "date": "2026.11.02 10:00",
-   "found_at": "2026-10-23T01:00:49+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20380,6 +20403,24 @@
    "url": "https://www.samsungcareers.com/hr/?no=23603",
    "date": "2026.12.01 ~ 2026.12.07",
    "found_at": "2026-12-01T01:03:33+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "임상운영 경력사원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262616",
+   "date": "",
+   "found_at": "2026-12-01T03:00:54+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "R&D Contract Management 경력사원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262618",
+   "date": "",
+   "found_at": "2026-12-01T03:00:54+00:00"
   }
  ]
 }

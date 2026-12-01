@@ -1,20 +1,20 @@
 {
- "at": "2026-12-01T01:03:33+00:00",
+ "at": "2026-12-01T03:00:54+00:00",
  "checked": 5,
- "new_total": 6,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 6건 · 점검 0건). 12-02 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 8건 · 점검 0건). 12-02 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 6,
+  "items": 8,
   "alerts": 0,
   "since": "2026-12-01T01:03:33+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46549852257",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46565338490",
  "results": [
   {
    "site_id": "hanwhain",
@@ -33,11 +33,11 @@
    "site_name": "한화오션",
    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
-   "status": "error",
-   "item_count": 0,
-   "method": "",
+   "status": "ok",
+   "item_count": 19,
+   "method": "pattern",
    "note": "",
-   "error": "응답 시간 초과 (45초) (3회 시도)",
+   "error": "",
    "new_items": []
   },
   {
@@ -46,34 +46,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 118,
+   "item_count": 120,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262614",
+     "title": "임상운영 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262616",
      "date": ""
     },
     {
-     "title": "SK온 Knowledge Graph Engineer 채용 (제조 Ontology)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262539",
-     "date": ""
-    },
-    {
-     "title": "SK온 제조장비 제어/지능화 Engineer 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262543",
-     "date": ""
-    },
-    {
-     "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262606",
-     "date": ""
-    },
-    {
-     "title": "SK온 Vision 검사/측정 장비개발 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262607",
+     "title": "R&D Contract Management 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262618",
      "date": ""
     }
    ]
@@ -95,18 +80,12 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "new",
+   "status": "ok",
    "item_count": 6,
    "method": "pattern",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "삼성문화재단 경력사원 채용(소장품관리 및 전시행정)",
-     "url": "https://www.samsungcareers.com/hr/?no=23603",
-     "date": "2026.12.01 ~ 2026.12.07"
-    }
-   ]
+   "new_items": []
   }
  ]
 }
