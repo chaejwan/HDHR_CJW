@@ -1,32 +1,38 @@
 {
- "at": "2026-12-01T07:00:52+00:00",
+ "at": "2026-12-01T09:00:55+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 12건 · 점검 0건). 12-02 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-02 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 12,
+  "items": 15,
   "alerts": 0,
   "since": "2026-12-01T01:03:33+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46594887007",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46612240825",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 53,
+   "status": "new",
+   "item_count": 54,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
+     "date": "2026.12.16 23:59"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -46,14 +52,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 123,
+   "item_count": 129,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "SCM 컨설턴트 (경력)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262621",
+     "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262624",
+     "date": ""
+    },
+    {
+     "title": "SK온 시스템 보안 경력 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262619",
      "date": ""
     }
    ]
@@ -63,18 +74,12 @@
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "new",
+   "status": "ok",
    "item_count": 85,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[계약직] 행정지원 서무 (장애인 제한경쟁)",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
-     "date": "20261215"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "samsungcareers-com-hr",

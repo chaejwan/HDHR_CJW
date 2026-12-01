@@ -2804,17 +2804,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264",
      "date": "2026.12.13 23:59",
      "first_seen": "2026-11-30T07:00:40+00:00"
+    },
+    "506f6aad3f3d38ef": {
+     "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
+     "date": "2026.12.16 23:59",
+     "first_seen": "2026-12-01T09:00:40+00:00"
     }
    },
-   "last_check": "2026-12-01T07:00:40+00:00",
-   "last_success": "2026-12-01T07:00:40+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-01T09:00:40+00:00",
+   "last_success": "2026-12-01T09:00:40+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 53,
-   "fingerprint": "74a1aef990e1a759",
+   "item_count": 54,
+   "fingerprint": "31f539f33e706cf7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T09:00:40+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 54,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
+       "date": "2026.12.16 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-01T07:00:40+00:00",
      "status": "ok",
@@ -3122,16 +3144,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T21:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3148,7 +3160,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-11-30T07:00:40+00:00"
+   "last_new_at": "2026-12-01T09:00:40+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7353,8 +7365,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-01T07:00:41+00:00",
-   "last_success": "2026-12-01T07:00:41+00:00",
+   "last_check": "2026-12-01T09:00:41+00:00",
+   "last_success": "2026-12-01T09:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7362,6 +7374,16 @@
    "fingerprint": "a3949e2a4f051605",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T09:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T07:00:41+00:00",
      "status": "ok",
@@ -7650,16 +7672,6 @@
     },
     {
      "at": "2026-11-28T23:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-28T21:00:39+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11772,17 +11784,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262621",
      "date": "",
      "first_seen": "2026-12-01T07:00:47+00:00"
+    },
+    "cebc2776a25b298e": {
+     "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262624",
+     "date": "",
+     "first_seen": "2026-12-01T09:00:50+00:00"
+    },
+    "4c807ae26fbdf782": {
+     "title": "SK온 시스템 보안 경력 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262619",
+     "date": "",
+     "first_seen": "2026-12-01T09:00:50+00:00"
     }
    },
-   "last_check": "2026-12-01T07:00:47+00:00",
-   "last_success": "2026-12-01T07:00:47+00:00",
+   "last_check": "2026-12-01T09:00:50+00:00",
+   "last_success": "2026-12-01T09:00:50+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 123,
-   "fingerprint": "a5f145a165b93f6e",
+   "item_count": 129,
+   "fingerprint": "27120e2a811e52cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T09:00:50+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 129,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262624",
+       "date": ""
+      },
+      {
+       "title": "SK온 시스템 보안 경력 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262619",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-01T07:00:47+00:00",
      "status": "new",
@@ -12154,16 +12199,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T21:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 148,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12180,7 +12215,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-01T07:00:47+00:00"
+   "last_new_at": "2026-12-01T09:00:50+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14471,15 +14506,25 @@
      "first_seen": "2026-12-01T07:00:48+00:00"
     }
    },
-   "last_check": "2026-12-01T07:00:48+00:00",
-   "last_success": "2026-12-01T07:00:48+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-01T09:00:51+00:00",
+   "last_success": "2026-12-01T09:00:51+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 85,
-   "fingerprint": "0ac2584024ef0254",
+   "fingerprint": "07cc4bd2891a64f6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T09:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 85,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T07:00:48+00:00",
      "status": "new",
@@ -14775,26 +14820,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T21:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 행정지원 (장애인 제한경쟁)",
     "[아르바이트] 건강검진 업무 보조(울산공장)",
     "[아르바이트] 사무보조 (아산공장)",
     "[계약직] 창원하이테크센터 고객응대 및 수납",
-    "[계약직] 울산하이테크센터 고객응대 및 수납"
+    "[계약직] 울산하이테크센터 고객응대 및 수납",
+    "[계약직] 수원하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -15556,8 +15591,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-01T07:00:50+00:00",
-   "last_success": "2026-12-01T07:00:50+00:00",
+   "last_check": "2026-12-01T09:00:54+00:00",
+   "last_success": "2026-12-01T09:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15565,6 +15600,16 @@
    "fingerprint": "d8d9e4dac4f660ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T09:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T07:00:50+00:00",
      "status": "ok",
@@ -15860,16 +15905,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-28T21:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15998,6 +16033,33 @@
     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
     "date": "20261215",
     "found_at": "2026-12-01T07:00:52+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
+    "date": "2026.12.16 23:59",
+    "found_at": "2026-12-01T09:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262624",
+    "date": "",
+    "found_at": "2026-12-01T09:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 시스템 보안 경력 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262619",
+    "date": "",
+    "found_at": "2026-12-01T09:00:55+00:00"
    }
   ],
   "alerts": [],
@@ -16005,33 +16067,6 @@
   "last_sent": "2026-11-30T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "Data Scientist 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20036",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "MSSQL/Oracle DBA 경력사원 채용 (계약직)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20035",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "제조서비스 인프라 운영 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20033",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20504,6 +20539,33 @@
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
    "date": "20261215",
    "found_at": "2026-12-01T07:00:52+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
+   "date": "2026.12.16 23:59",
+   "found_at": "2026-12-01T09:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262624",
+   "date": "",
+   "found_at": "2026-12-01T09:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 시스템 보안 경력 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262619",
+   "date": "",
+   "found_at": "2026-12-01T09:00:55+00:00"
   }
  ]
 }
