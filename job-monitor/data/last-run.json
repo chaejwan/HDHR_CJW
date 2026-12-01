@@ -1,20 +1,20 @@
 {
- "at": "2026-12-01T13:00:57+00:00",
+ "at": "2026-12-01T15:01:01+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-02 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 16건 · 점검 0건). 12-02 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 15,
+  "items": 16,
   "alerts": 0,
   "since": "2026-12-01T01:03:33+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46651884207",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46673977300",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +22,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 54,
+   "item_count": 53,
    "method": "json",
    "note": "",
    "error": "",
@@ -45,12 +45,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 129,
+   "status": "new",
+   "item_count": 127,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "SK플라즈마 임상개발 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262625",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
@@ -58,7 +64,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 85,
+   "item_count": 83,
    "method": "json",
    "note": "",
    "error": "",
