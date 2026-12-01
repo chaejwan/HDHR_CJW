@@ -2812,8 +2812,8 @@
      "first_seen": "2026-12-01T09:00:40+00:00"
     }
    },
-   "last_check": "2026-12-01T21:00:41+00:00",
-   "last_success": "2026-12-01T21:00:41+00:00",
+   "last_check": "2026-12-01T23:00:41+00:00",
+   "last_success": "2026-12-01T23:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2821,6 +2821,16 @@
    "fingerprint": "91ef5c43ea2ab3bf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T23:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 53,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T21:00:41+00:00",
      "status": "ok",
@@ -3125,16 +3135,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 62,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T13:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 86,
      "error": "",
      "note": "",
      "new": []
@@ -7359,8 +7359,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-01T21:00:43+00:00",
-   "last_success": "2026-12-01T21:00:43+00:00",
+   "last_check": "2026-12-01T23:00:42+00:00",
+   "last_success": "2026-12-01T23:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7368,6 +7368,16 @@
    "fingerprint": "02237d965f3179a4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T23:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T21:00:43+00:00",
      "status": "ok",
@@ -7656,16 +7666,6 @@
     },
     {
      "at": "2026-11-29T15:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T13:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11798,8 +11798,8 @@
      "first_seen": "2026-12-01T15:00:54+00:00"
     }
    },
-   "last_check": "2026-12-01T21:00:47+00:00",
-   "last_success": "2026-12-01T21:00:47+00:00",
+   "last_check": "2026-12-01T23:00:48+00:00",
+   "last_success": "2026-12-01T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11807,6 +11807,16 @@
    "fingerprint": "9a207283df961af8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 127,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T21:00:47+00:00",
      "status": "ok",
@@ -12188,16 +12198,6 @@
     },
     {
      "at": "2026-11-29T13:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 147,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T11:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14512,15 +14512,25 @@
      "first_seen": "2026-12-01T07:00:48+00:00"
     }
    },
-   "last_check": "2026-12-01T21:00:49+00:00",
-   "last_success": "2026-12-01T21:00:49+00:00",
+   "last_check": "2026-12-01T23:00:49+00:00",
+   "last_success": "2026-12-01T23:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 83,
-   "fingerprint": "e303fec03e7c198f",
+   "fingerprint": "8a4b77ec4fcfce58",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T23:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 83,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T21:00:49+00:00",
      "status": "ok",
@@ -14809,16 +14819,6 @@
     },
     {
      "at": "2026-11-29T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 105,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T11:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15597,8 +15597,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-01T21:00:51+00:00",
-   "last_success": "2026-12-01T21:00:51+00:00",
+   "last_check": "2026-12-01T23:00:51+00:00",
+   "last_success": "2026-12-01T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15606,6 +15606,16 @@
    "fingerprint": "d079a31c40f32eed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-01T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-01T21:00:51+00:00",
      "status": "ok",
@@ -15901,16 +15911,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T11:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15931,155 +15931,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262614",
-    "date": "",
-    "found_at": "2026-12-01T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 Knowledge Graph Engineer 채용 (제조 Ontology)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262539",
-    "date": "",
-    "found_at": "2026-12-01T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 제조장비 제어/지능화 Engineer 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262543",
-    "date": "",
-    "found_at": "2026-12-01T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262606",
-    "date": "",
-    "found_at": "2026-12-01T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 Vision 검사/측정 장비개발 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262607",
-    "date": "",
-    "found_at": "2026-12-01T01:03:33+00:00"
-   },
-   {
-    "site_id": "samsungcareers-com-hr",
-    "site_name": "삼성",
-    "site_link": "https://www.samsungcareers.com/hr/",
-    "title": "삼성문화재단 경력사원 채용(소장품관리 및 전시행정)",
-    "url": "https://www.samsungcareers.com/hr/?no=23603",
-    "date": "2026.12.01 ~ 2026.12.07",
-    "found_at": "2026-12-01T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "임상운영 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262616",
-    "date": "",
-    "found_at": "2026-12-01T03:00:54+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "R&D Contract Management 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262618",
-    "date": "",
-    "found_at": "2026-12-01T03:00:54+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262620",
-    "date": "",
-    "found_at": "2026-12-01T05:00:58+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 서산 사업장 SHE 안전관리 운영원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262615",
-    "date": "",
-    "found_at": "2026-12-01T05:00:58+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SCM 컨설턴트 (경력)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262621",
-    "date": "",
-    "found_at": "2026-12-01T07:00:52+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 행정지원 서무 (장애인 제한경쟁)",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=292",
-    "date": "20261215",
-    "found_at": "2026-12-01T07:00:52+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
-    "date": "2026.12.16 23:59",
-    "found_at": "2026-12-01T09:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262624",
-    "date": "",
-    "found_at": "2026-12-01T09:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 시스템 보안 경력 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262619",
-    "date": "",
-    "found_at": "2026-12-01T09:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 임상개발 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262625",
-    "date": "",
-    "found_at": "2026-12-01T15:01:01+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-01T01:03:33+00:00",
-  "last_sent": "2026-11-30T23:00:55+00:00"
+  "since": "",
+  "last_sent": "2026-12-01T23:00:54+00:00"
  },
  "archive": [
   {
