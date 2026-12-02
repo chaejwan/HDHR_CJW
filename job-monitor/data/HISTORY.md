@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-02 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-02 20:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 243 · 한화 157 · 현대자동차 73 · 삼성 22 · 한화오션 5
 
@@ -10,6 +10,8 @@ SK 243 · 한화 157 · 현대자동차 73 · 삼성 22 · 한화오션 5
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화에어로스페이스\] 2027년 항공사업부 공군항공기술인 전문직 신입 인턴 특별 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20272) | 2026-12-11 17:59 | 2026-12-02 20:00 |
+| SK | [제조 AX 플랫폼 개발 및 구축 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262579) | — | 2026-12-02 20:00 |
 | 한화 | [한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257) | 2026-12-13 23:59 | 2026-12-02 18:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - 전속영업부문 사무보조 채용\(충북\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269) | 2026-12-16 15:00 | 2026-12-02 16:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(충주\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268) | 2026-12-16 15:00 | 2026-12-02 16:00 |
@@ -507,6 +509,4 @@ SK 243 · 한화 157 · 현대자동차 73 · 삼성 22 · 한화오션 5
 | SK | [\[제한경쟁\] 2026년 행복모아\(주\) 생산지원\(사회복지사\) 모집](https://www.skcareers.com/Recruit/Detail/R262338) | — | 2026-10-26 12:00 |
 | SK | [브랜드 법무 전문가 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262340) | — | 2026-10-26 12:00 |
 | SK | [Product Designer - TMAP AUTO](https://www.skcareers.com/Recruit/Detail/R262342) | — | 2026-10-26 12:00 |
-| SK | [Data Platform Engineer](https://www.skcareers.com/Recruit/Detail/R262339) | — | 2026-10-26 10:00 |
 | 현대자동차 | [\[계약직\] 대전하이테크센터 파츠딜리버리](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=248) | 2026-11-01 | 2026-10-26 10:00 |
-| 한화 | [한화시스템 사내변호사 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20040) | 2026-11-09 23:59 | 2026-10-24 00:00 |

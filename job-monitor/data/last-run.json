@@ -1,20 +1,20 @@
 {
- "at": "2026-12-02T09:00:49+00:00",
+ "at": "2026-12-02T11:00:53+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 14건 · 점검 0건). 12-03 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 16건 · 점검 0건). 12-03 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 14,
+  "items": 16,
   "alerts": 0,
   "since": "2026-12-02T03:00:54+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46846689338",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46866903007",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,15 +22,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 55,
+   "item_count": 56,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
-     "date": "2026.12.13 23:59"
+     "title": "[한화에어로스페이스] 2027년 항공사업부 공군항공기술인 전문직 신입 인턴 특별 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20272",
+     "date": "2026.12.11 17:59"
     }
    ]
   },
@@ -51,12 +51,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 133,
+   "status": "new",
+   "item_count": 134,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "제조 AX 플랫폼 개발 및 구축 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262579",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
