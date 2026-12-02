@@ -2810,17 +2810,61 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
      "date": "2026.12.16 23:59",
      "first_seen": "2026-12-01T09:00:40+00:00"
+    },
+    "affbc12d3ed45287": {
+     "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
+     "date": "2026.12.16 15:00",
+     "first_seen": "2026-12-02T07:00:40+00:00"
+    },
+    "587a5fa0f309b87c": {
+     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
+     "date": "2026.12.16 15:00",
+     "first_seen": "2026-12-02T07:00:40+00:00"
+    },
+    "5f3673117f9388be": {
+     "title": "경력직 채용_기관컨설팅2센터",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
+     "date": "2026.12.16 17:00",
+     "first_seen": "2026-12-02T07:00:40+00:00"
     }
    },
-   "last_check": "2026-12-02T05:00:39+00:00",
-   "last_success": "2026-12-02T05:00:39+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-02T07:00:40+00:00",
+   "last_success": "2026-12-02T07:00:40+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 53,
-   "fingerprint": "91ef5c43ea2ab3bf",
+   "item_count": 54,
+   "fingerprint": "39b72ef882d01972",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T07:00:40+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 54,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
+       "date": "2026.12.16 15:00"
+      },
+      {
+       "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
+       "date": "2026.12.16 15:00"
+      },
+      {
+       "title": "경력직 채용_기관컨설팅2센터",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
+       "date": "2026.12.16 17:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-02T05:00:39+00:00",
      "status": "ok",
@@ -3128,33 +3172,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T21:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 61,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[한화투자증권] 상품운용팀 재산신탁 경력 채용",
-    "[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)",
     "[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용",
     "[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용",
-    "[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용"
+    "[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용",
+    "[한화투자증권] 브랜드성장팀_브랜드 전략/기획 경력 채용",
+    "[한화생명] AX지원팀 'AI 엔지니어(모델링)' 경력채용 (대리급)"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-01T09:00:40+00:00"
+   "last_new_at": "2026-12-02T07:00:40+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7359,8 +7393,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-02T05:00:39+00:00",
-   "last_success": "2026-12-02T05:00:39+00:00",
+   "last_check": "2026-12-02T07:00:41+00:00",
+   "last_success": "2026-12-02T07:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7368,6 +7402,16 @@
    "fingerprint": "02237d965f3179a4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T07:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T05:00:39+00:00",
      "status": "ok",
@@ -7656,16 +7700,6 @@
     },
     {
      "at": "2026-11-29T23:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T21:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11814,17 +11848,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262628",
      "date": "",
      "first_seen": "2026-12-02T05:00:42+00:00"
+    },
+    "f82f12dae559a4c1": {
+     "title": "2026년 행복모아(주) 구매 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262591",
+     "date": "",
+     "first_seen": "2026-12-02T07:00:46+00:00"
+    },
+    "496c4d0eb73a8fdf": {
+     "title": "2026년 행복모아(주) 생산지원(사회복지사) 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262630",
+     "date": "",
+     "first_seen": "2026-12-02T07:00:46+00:00"
+    },
+    "8f33e4295a6d822b": {
+     "title": "청주공장 원료의약품 생산 계약직 채용 (신입/경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262631",
+     "date": "",
+     "first_seen": "2026-12-02T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-02T05:00:42+00:00",
-   "last_success": "2026-12-02T05:00:42+00:00",
+   "last_check": "2026-12-02T07:00:46+00:00",
+   "last_success": "2026-12-02T07:00:46+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 130,
-   "fingerprint": "5019341d6c353e81",
+   "item_count": 133,
+   "fingerprint": "5f3c171f0fe3b72f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T07:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 133,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "2026년 행복모아(주) 구매 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262591",
+       "date": ""
+      },
+      {
+       "title": "2026년 행복모아(주) 생산지원(사회복지사) 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262630",
+       "date": ""
+      },
+      {
+       "title": "청주공장 원료의약품 생산 계약직 채용 (신입/경력)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262631",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-02T05:00:42+00:00",
      "status": "new",
@@ -12230,16 +12308,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T19:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 122,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12248,15 +12316,15 @@
     "산업에너지사업부 환경관리원 채용",
     "RQA 계약직 채용",
     "비용 정산 및 사무지원 담당자",
-    "[SK에어플러스] ASU Operator 경력직",
-    "SK키파운드리 Technical Marketing 분야 경력 채용"
+    "2026년 행복모아(주) 구매 모집",
+    "[SK에어플러스] ASU Operator 경력직"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-02T05:00:42+00:00"
+   "last_new_at": "2026-12-02T07:00:46+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14571,15 +14639,25 @@
      "first_seen": "2026-12-02T03:00:50+00:00"
     }
    },
-   "last_check": "2026-12-02T05:00:43+00:00",
-   "last_success": "2026-12-02T05:00:43+00:00",
+   "last_check": "2026-12-02T07:00:48+00:00",
+   "last_success": "2026-12-02T07:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 87,
-   "fingerprint": "2e71fe428eb32af9",
+   "fingerprint": "d72d844ddba2e077",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T07:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 87,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T05:00:43+00:00",
      "status": "ok",
@@ -14889,16 +14967,6 @@
     },
     {
      "at": "2026-11-29T21:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 103,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T19:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15677,8 +15745,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-02T05:00:46+00:00",
-   "last_success": "2026-12-02T05:00:46+00:00",
+   "last_check": "2026-12-02T07:00:51+00:00",
+   "last_success": "2026-12-02T07:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15686,6 +15754,16 @@
    "fingerprint": "d079a31c40f32eed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T07:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T05:00:46+00:00",
      "status": "ok",
@@ -15981,16 +16059,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T19:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16074,6 +16142,60 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262628",
     "date": "",
     "found_at": "2026-12-02T05:00:48+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
+    "date": "2026.12.16 15:00",
+    "found_at": "2026-12-02T07:00:52+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
+    "date": "2026.12.16 15:00",
+    "found_at": "2026-12-02T07:00:52+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "경력직 채용_기관컨설팅2센터",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
+    "date": "2026.12.16 17:00",
+    "found_at": "2026-12-02T07:00:52+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "2026년 행복모아(주) 구매 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262591",
+    "date": "",
+    "found_at": "2026-12-02T07:00:52+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "2026년 행복모아(주) 생산지원(사회복지사) 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262630",
+    "date": "",
+    "found_at": "2026-12-02T07:00:52+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "청주공장 원료의약품 생산 계약직 채용 (신입/경력)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262631",
+    "date": "",
+    "found_at": "2026-12-02T07:00:52+00:00"
    }
   ],
   "alerts": [],
@@ -16081,60 +16203,6 @@
   "last_sent": "2026-12-01T23:00:54+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "ERP 컨설턴트 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20024",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "Business Development (사업개발, 수주활동 지원) 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20022",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "(주)한화보은사업장 전문직(생산) 계약직 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20023",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "(주)한화 글로벌부문 바이오소재 공무(전기/계장) 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20034",
-   "date": "2026.11.22 15:00",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK가스 사회공헌사업 업무지원 계약직 모집 (울산)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262334",
-   "date": "",
-   "found_at": "2026-10-23T07:00:56+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화솔루션 큐셀] ESG 환경 담당 경력직 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20041",
-   "date": "2026.11.12 23:59",
-   "found_at": "2026-10-23T09:00:49+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20580,6 +20648,60 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262628",
    "date": "",
    "found_at": "2026-12-02T05:00:48+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
+   "date": "2026.12.16 15:00",
+   "found_at": "2026-12-02T07:00:52+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
+   "date": "2026.12.16 15:00",
+   "found_at": "2026-12-02T07:00:52+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "경력직 채용_기관컨설팅2센터",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
+   "date": "2026.12.16 17:00",
+   "found_at": "2026-12-02T07:00:52+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "2026년 행복모아(주) 구매 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262591",
+   "date": "",
+   "found_at": "2026-12-02T07:00:52+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "2026년 행복모아(주) 생산지원(사회복지사) 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262630",
+   "date": "",
+   "found_at": "2026-12-02T07:00:52+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "청주공장 원료의약품 생산 계약직 채용 (신입/경력)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262631",
+   "date": "",
+   "found_at": "2026-12-02T07:00:52+00:00"
   }
  ]
 }

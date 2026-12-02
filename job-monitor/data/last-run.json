@@ -1,32 +1,48 @@
 {
- "at": "2026-12-02T05:00:48+00:00",
+ "at": "2026-12-02T07:00:52+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 6,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 7건 · 점검 0건). 12-03 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 13건 · 점검 0건). 12-03 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 7,
+  "items": 13,
   "alerts": 0,
   "since": "2026-12-02T03:00:54+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46813943131",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46829137780",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 53,
+   "status": "new",
+   "item_count": 54,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
+     "date": "2026.12.16 15:00"
+    },
+    {
+     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
+     "date": "2026.12.16 15:00"
+    },
+    {
+     "title": "경력직 채용_기관컨설팅2센터",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
+     "date": "2026.12.16 17:00"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -46,14 +62,24 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 130,
+   "item_count": 133,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262628",
+     "title": "2026년 행복모아(주) 구매 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262591",
+     "date": ""
+    },
+    {
+     "title": "2026년 행복모아(주) 생산지원(사회복지사) 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262630",
+     "date": ""
+    },
+    {
+     "title": "청주공장 원료의약품 생산 계약직 채용 (신입/경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262631",
      "date": ""
     }
    ]
