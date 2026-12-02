@@ -2,14 +2,20 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-02 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-02 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 239 · 한화 165 · 현대자동차 69 · 삼성 22 · 한화오션 5
+SK 241 · 한화 159 · 현대자동차 73 · 삼성 22 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [채용 담당자 경력 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262627) | — | 2026-12-02 12:00 |
+| SK | ['26년 12월 건축사업 설계\(건축\), 공사\(건축/전기/설비\) 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262626) | — | 2026-12-02 12:00 |
+| 현대자동차 | [\[계약직\] 포항하이테크센터 고객응대 및 수납](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=294) | 2026-12-10 | 2026-12-02 12:00 |
+| 현대자동차 | [\[계약직\] 인천하이테크센터 고객응대 및 수납](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=296) | 2026-12-10 | 2026-12-02 12:00 |
+| 현대자동차 | [\[계약직\] 대구하이테크센터 고객응대 및 수납](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=295) | 2026-12-10 | 2026-12-02 12:00 |
+| 현대자동차 | [\[계약직\] 남부하이테크센터 드라이버](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=293) | 2026-12-10 | 2026-12-02 12:00 |
 | SK | [SK플라즈마 임상개발 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262625) | — | 2026-12-02 00:01 |
 | 한화 | [\[한화솔루션 큐셀\] 탠덤 모듈 공정관리 엔지니어 채용\(진천 근무\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266) | 2026-12-16 23:59 | 2026-12-01 18:00 |
 | SK | [SK플라즈마 Global PJT 담당 QC 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262624) | — | 2026-12-01 18:00 |
@@ -498,12 +504,6 @@ SK 239 · 한화 165 · 현대자동차 69 · 삼성 22 · 한화오션 5
 | 한화 | [한화시스템 사내변호사 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20040) | 2026-11-09 23:59 | 2026-10-24 00:00 |
 | 한화 | [\[한화솔루션 큐셀\] ESG 환경 담당 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20041) | 2026-11-12 23:59 | 2026-10-23 18:00 |
 | SK | [컨설팅 프로젝트 PMO \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262336) | — | 2026-10-23 18:00 |
-| 한화 | [스마트팩토리 시스템 구축 분야\(계획, 생산, 공정, 품질, 설비, 통신\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20031) | 2026-11-01 23:59 | 2026-10-23 16:00 |
-| 한화 | [RX\(Robot Transformation\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20030) | 2026-11-01 23:59 | 2026-10-23 16:00 |
-| 한화 | [제조 IT/OT 진단/컨설팅 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20029) | 2026-11-01 23:59 | 2026-10-23 16:00 |
-| 한화 | [온톨로지\(Ontology\) 전문가 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20028) | 2026-11-01 23:59 | 2026-10-23 16:00 |
-| 한화 | [AX 전략기획 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20027) | 2026-11-01 23:59 | 2026-10-23 16:00 |
-| 한화 | [VLM Project Manager 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20026) | 2026-11-01 23:59 | 2026-10-23 16:00 |
 | 한화 | [AI Agent Project Manager 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20025) | 2026-11-01 23:59 | 2026-10-23 16:00 |
 | 한화 | [ERP 컨설턴트 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20024) | 2026-11-01 23:59 | 2026-10-23 16:00 |
 | 한화 | [Business Development \(사업개발, 수주활동 지원\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20022) | 2026-11-01 23:59 | 2026-10-23 16:00 |

@@ -1,20 +1,20 @@
 {
- "at": "2026-12-02T01:00:47+00:00",
+ "at": "2026-12-02T03:00:54+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 6,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 6건 · 점검 0건). 12-03 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 6,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-02T03:00:54+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46783680391",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46799344633",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,24 +45,56 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 127,
+   "status": "new",
+   "item_count": 129,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "채용 담당자 경력 구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262627",
+     "date": ""
+    },
+    {
+     "title": "'26년 12월 건축사업 설계(건축), 공사(건축/전기/설비) 경력직(촉탁직) 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262626",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "ok",
-   "item_count": 83,
+   "status": "new",
+   "item_count": 87,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[계약직] 포항하이테크센터 고객응대 및 수납",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=294",
+     "date": "20261210"
+    },
+    {
+     "title": "[계약직] 인천하이테크센터 고객응대 및 수납",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=296",
+     "date": "20261210"
+    },
+    {
+     "title": "[계약직] 대구하이테크센터 고객응대 및 수납",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=295",
+     "date": "20261210"
+    },
+    {
+     "title": "[계약직] 남부하이테크센터 드라이버",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=293",
+     "date": "20261210"
+    }
+   ]
   },
   {
    "site_id": "samsungcareers-com-hr",
