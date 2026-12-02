@@ -1,9 +1,9 @@
 {
- "at": "2026-12-01T23:00:53+00:00",
+ "at": "2026-12-02T01:00:47+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
   "skipped": ""
  },
@@ -14,7 +14,7 @@
   "since": "",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46765566334",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46783680391",
  "results": [
   {
    "site_id": "hanwhain",
