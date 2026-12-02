@@ -2842,8 +2842,8 @@
      "first_seen": "2026-12-02T11:00:42+00:00"
     }
    },
-   "last_check": "2026-12-02T15:00:45+00:00",
-   "last_success": "2026-12-02T15:00:45+00:00",
+   "last_check": "2026-12-02T18:17:48+00:00",
+   "last_success": "2026-12-02T18:17:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2851,6 +2851,16 @@
    "fingerprint": "0c566e32f4097d23",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T18:17:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T15:00:45+00:00",
      "status": "ok",
@@ -3174,22 +3184,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-30T07:00:40+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[특수선사업부] 안전관리 분야 계약직 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20264",
-       "date": "2026.12.13 23:59"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7411,8 +7405,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-02T15:00:46+00:00",
-   "last_success": "2026-12-02T15:00:46+00:00",
+   "last_check": "2026-12-02T18:17:48+00:00",
+   "last_success": "2026-12-02T18:17:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7420,6 +7414,16 @@
    "fingerprint": "0c569eeabc02b975",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T18:17:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T15:00:46+00:00",
      "status": "ok",
@@ -7709,22 +7713,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-30T07:00:41+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 19,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[특수선사업부] 안전관리 분야 계약직 채용",
-       "url": "https://recruit-hanwhaocean.com/ko/o/246677",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -11892,8 +11880,8 @@
      "first_seen": "2026-12-02T11:00:48+00:00"
     }
    },
-   "last_check": "2026-12-02T15:00:49+00:00",
-   "last_success": "2026-12-02T15:00:49+00:00",
+   "last_check": "2026-12-02T18:17:53+00:00",
+   "last_success": "2026-12-02T18:17:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11901,6 +11889,16 @@
    "fingerprint": "83801b7066f321e4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T18:17:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 130,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T15:00:49+00:00",
      "status": "ok",
@@ -12319,16 +12317,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 121,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T04:18:58+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 122,
      "error": "",
      "note": "",
      "new": []
@@ -14663,15 +14651,25 @@
      "first_seen": "2026-12-02T03:00:50+00:00"
     }
    },
-   "last_check": "2026-12-02T15:00:50+00:00",
-   "last_success": "2026-12-02T15:00:50+00:00",
+   "last_check": "2026-12-02T18:17:54+00:00",
+   "last_success": "2026-12-02T18:17:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 86,
-   "fingerprint": "6924be9b8c33afdf",
+   "fingerprint": "80c3dc39b88ee2aa",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T18:17:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 86,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T15:00:50+00:00",
      "status": "ok",
@@ -14981,16 +14979,6 @@
     },
     {
      "at": "2026-11-30T07:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 102,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T04:18:59+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15769,8 +15757,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-02T15:00:53+00:00",
-   "last_success": "2026-12-02T15:00:53+00:00",
+   "last_check": "2026-12-02T18:17:57+00:00",
+   "last_success": "2026-12-02T18:17:57+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15778,6 +15766,16 @@
    "fingerprint": "e28bc5d834be9490",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T18:17:57+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T15:00:53+00:00",
      "status": "ok",
@@ -16066,16 +16064,6 @@
     },
     {
      "at": "2026-11-30T07:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T04:19:03+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
