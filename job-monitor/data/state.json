@@ -2828,17 +2828,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
      "date": "2026.12.16 17:00",
      "first_seen": "2026-12-02T07:00:40+00:00"
+    },
+    "703f998f9d446255": {
+     "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
+     "date": "2026.12.13 23:59",
+     "first_seen": "2026-12-02T09:00:41+00:00"
     }
    },
-   "last_check": "2026-12-02T07:00:40+00:00",
-   "last_success": "2026-12-02T07:00:40+00:00",
+   "last_check": "2026-12-02T09:00:41+00:00",
+   "last_success": "2026-12-02T09:00:41+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 54,
-   "fingerprint": "39b72ef882d01972",
+   "item_count": 55,
+   "fingerprint": "411c74a78c9470c9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T09:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
+       "date": "2026.12.13 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-02T07:00:40+00:00",
      "status": "new",
@@ -3162,16 +3184,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T23:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 61,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3188,7 +3200,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-02T07:00:40+00:00"
+   "last_new_at": "2026-12-02T09:00:41+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7393,8 +7405,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-02T07:00:41+00:00",
-   "last_success": "2026-12-02T07:00:41+00:00",
+   "last_check": "2026-12-02T09:00:42+00:00",
+   "last_success": "2026-12-02T09:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7402,6 +7414,16 @@
    "fingerprint": "02237d965f3179a4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T09:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T07:00:41+00:00",
      "status": "ok",
@@ -7690,16 +7712,6 @@
     },
     {
      "at": "2026-11-30T01:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T23:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11868,15 +11880,25 @@
      "first_seen": "2026-12-02T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-02T07:00:46+00:00",
-   "last_success": "2026-12-02T07:00:46+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-02T09:00:44+00:00",
+   "last_success": "2026-12-02T09:00:44+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 133,
    "fingerprint": "5f3c171f0fe3b72f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T09:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 133,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T07:00:46+00:00",
      "status": "new",
@@ -12291,16 +12313,6 @@
     },
     {
      "at": "2026-11-29T23:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 122,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-29T21:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14639,15 +14651,25 @@
      "first_seen": "2026-12-02T03:00:50+00:00"
     }
    },
-   "last_check": "2026-12-02T07:00:48+00:00",
-   "last_success": "2026-12-02T07:00:48+00:00",
+   "last_check": "2026-12-02T09:00:45+00:00",
+   "last_success": "2026-12-02T09:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 87,
-   "fingerprint": "d72d844ddba2e077",
+   "item_count": 86,
+   "fingerprint": "fbbbdb89090ff1db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T09:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 86,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T07:00:48+00:00",
      "status": "ok",
@@ -14964,26 +14986,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T21:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 103,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[아르바이트] 건강검진 업무 보조(울산공장)",
     "[아르바이트] 사무보조 (아산공장)",
     "[계약직] 창원하이테크센터 고객응대 및 수납",
     "[계약직] 울산하이테크센터 고객응대 및 수납",
-    "[계약직] 수원하이테크센터 고객응대 및 수납"
+    "[계약직] 수원하이테크센터 고객응대 및 수납",
+    "[계약직] 부산하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -15745,8 +15757,8 @@
      "first_seen": "2026-12-01T01:03:31+00:00"
     }
    },
-   "last_check": "2026-12-02T07:00:51+00:00",
-   "last_success": "2026-12-02T07:00:51+00:00",
+   "last_check": "2026-12-02T09:00:47+00:00",
+   "last_success": "2026-12-02T09:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15754,6 +15766,16 @@
    "fingerprint": "d079a31c40f32eed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-02T09:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 6,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T07:00:51+00:00",
      "status": "ok",
@@ -16049,16 +16071,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-29T21:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 8,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16196,6 +16208,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262631",
     "date": "",
     "found_at": "2026-12-02T07:00:52+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
+    "date": "2026.12.13 23:59",
+    "found_at": "2026-12-02T09:00:49+00:00"
    }
   ],
   "alerts": [],
@@ -16203,15 +16224,6 @@
   "last_sent": "2026-12-01T23:00:54+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "컨설팅 프로젝트 PMO (계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262336",
-   "date": "",
-   "found_at": "2026-10-23T09:00:49+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20702,6 +20714,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262631",
    "date": "",
    "found_at": "2026-12-02T07:00:52+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
+   "date": "2026.12.13 23:59",
+   "found_at": "2026-12-02T09:00:49+00:00"
   }
  ]
 }

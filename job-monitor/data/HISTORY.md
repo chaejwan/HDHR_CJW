@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-02 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-02 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 244 · 한화 156 · 현대자동차 73 · 삼성 22 · 한화오션 5
+SK 243 · 한화 157 · 현대자동차 73 · 삼성 22 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257) | 2026-12-13 23:59 | 2026-12-02 18:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - 전속영업부문 사무보조 채용\(충북\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269) | 2026-12-16 15:00 | 2026-12-02 16:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(충주\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268) | 2026-12-16 15:00 | 2026-12-02 16:00 |
 | 한화 | [경력직 채용\_기관컨설팅2센터](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267) | 2026-12-16 17:00 | 2026-12-02 16:00 |
@@ -509,4 +510,3 @@ SK 244 · 한화 156 · 현대자동차 73 · 삼성 22 · 한화오션 5
 | SK | [Data Platform Engineer](https://www.skcareers.com/Recruit/Detail/R262339) | — | 2026-10-26 10:00 |
 | 현대자동차 | [\[계약직\] 대전하이테크센터 파츠딜리버리](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=248) | 2026-11-01 | 2026-10-26 10:00 |
 | 한화 | [한화시스템 사내변호사 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20040) | 2026-11-09 23:59 | 2026-10-24 00:00 |
-| SK | [컨설팅 프로젝트 PMO \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262336) | — | 2026-10-23 18:00 |

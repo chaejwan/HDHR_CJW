@@ -1,20 +1,20 @@
 {
- "at": "2026-12-02T07:00:52+00:00",
+ "at": "2026-12-02T09:00:49+00:00",
  "checked": 5,
- "new_total": 6,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 13건 · 점검 0건). 12-03 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 14건 · 점검 0건). 12-03 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 13,
+  "items": 14,
   "alerts": 0,
   "since": "2026-12-02T03:00:54+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46829137780",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46846689338",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,25 +22,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 54,
+   "item_count": 55,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
-     "date": "2026.12.16 15:00"
-    },
-    {
-     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
-     "date": "2026.12.16 15:00"
-    },
-    {
-     "title": "경력직 채용_기관컨설팅2센터",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
-     "date": "2026.12.16 17:00"
+     "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
+     "date": "2026.12.13 23:59"
     }
    ]
   },
@@ -61,28 +51,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 133,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "2026년 행복모아(주) 구매 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262591",
-     "date": ""
-    },
-    {
-     "title": "2026년 행복모아(주) 생산지원(사회복지사) 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262630",
-     "date": ""
-    },
-    {
-     "title": "청주공장 원료의약품 생산 계약직 채용 (신입/경력)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262631",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
@@ -90,7 +64,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 87,
+   "item_count": 86,
    "method": "json",
    "note": "",
    "error": "",
