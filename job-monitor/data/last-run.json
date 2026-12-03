@@ -1,20 +1,20 @@
 {
- "at": "2026-12-03T07:00:57+00:00",
+ "at": "2026-12-03T09:00:51+00:00",
  "checked": 5,
  "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 0건). 12-04 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 0건). 12-04 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 4,
+  "items": 5,
   "alerts": 0,
   "since": "2026-12-03T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47054441880",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47071783657",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,14 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 131,
+   "item_count": 132,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "2026년 SK임업 산림연수원 운영담당자 채용 (신입)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262636",
+     "title": "전사IT 운영담당 (7년이상)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262637",
      "date": ""
     }
    ]
@@ -76,7 +76,7 @@
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
    "status": "ok",
-   "item_count": 8,
+   "item_count": 7,
    "method": "pattern",
    "note": "",
    "error": "",
