@@ -1,20 +1,20 @@
 {
- "at": "2026-12-02T23:00:56+00:00",
+ "at": "2026-12-03T01:00:49+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 2,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 12-04 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 2,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-03T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/46990555838",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47007918090",
  "results": [
   {
    "site_id": "hanwhain",
@@ -69,12 +69,23 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 6,
+   "status": "new",
+   "item_count": 8,
    "method": "pattern",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리)",
+     "url": "https://www.samsungcareers.com/hr/?no=23609",
+     "date": "2026.12.03 ~ 2026.12.07"
+    },
+    {
+     "title": "삼성화재 경력사원 채용(IT보안)",
+     "url": "https://www.samsungcareers.com/hr/?no=23623",
+     "date": "2026.12.03 ~ 2026.12.07"
+    }
+   ]
   }
  ]
 }

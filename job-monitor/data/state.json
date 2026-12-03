@@ -2842,8 +2842,8 @@
      "first_seen": "2026-12-02T11:00:42+00:00"
     }
    },
-   "last_check": "2026-12-02T23:00:44+00:00",
-   "last_success": "2026-12-02T23:00:44+00:00",
+   "last_check": "2026-12-03T01:00:38+00:00",
+   "last_success": "2026-12-03T01:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2851,6 +2851,16 @@
    "fingerprint": "0c566e32f4097d23",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T01:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T23:00:44+00:00",
      "status": "ok",
@@ -3171,16 +3181,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 52,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T13:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
      "error": "",
      "note": "",
      "new": []
@@ -7405,8 +7405,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-02T23:00:45+00:00",
-   "last_success": "2026-12-02T23:00:45+00:00",
+   "last_check": "2026-12-03T01:00:39+00:00",
+   "last_success": "2026-12-03T01:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7414,6 +7414,16 @@
    "fingerprint": "0c569eeabc02b975",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T01:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T23:00:45+00:00",
      "status": "ok",
@@ -7696,16 +7706,6 @@
     },
     {
      "at": "2026-11-30T15:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 19,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T13:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11880,8 +11880,8 @@
      "first_seen": "2026-12-02T11:00:48+00:00"
     }
    },
-   "last_check": "2026-12-02T23:00:51+00:00",
-   "last_success": "2026-12-02T23:00:51+00:00",
+   "last_check": "2026-12-03T01:00:44+00:00",
+   "last_success": "2026-12-03T01:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11889,6 +11889,16 @@
    "fingerprint": "83801b7066f321e4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T01:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 130,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T23:00:51+00:00",
      "status": "ok",
@@ -12292,16 +12302,6 @@
     },
     {
      "at": "2026-11-30T13:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 123,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T11:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14640,15 +14640,25 @@
      "first_seen": "2026-12-02T03:00:50+00:00"
     }
    },
-   "last_check": "2026-12-02T23:00:52+00:00",
-   "last_success": "2026-12-02T23:00:52+00:00",
+   "last_check": "2026-12-03T01:00:45+00:00",
+   "last_success": "2026-12-03T01:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 86,
-   "fingerprint": "9c6775610b7f68a0",
+   "fingerprint": "0bc64cd9c1e4ff4f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T01:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 86,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-02T23:00:52+00:00",
      "status": "ok",
@@ -14958,16 +14968,6 @@
     },
     {
      "at": "2026-11-30T13:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 87,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-11-30T11:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15744,17 +15744,50 @@
      "url": "https://www.samsungcareers.com/hr/?no=23603",
      "date": "2026.12.01 ~ 2026.12.07",
      "first_seen": "2026-12-01T01:03:31+00:00"
+    },
+    "1121e5c6b51d20a4": {
+     "title": "삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리)",
+     "url": "https://www.samsungcareers.com/hr/?no=23609",
+     "date": "2026.12.03 ~ 2026.12.07",
+     "first_seen": "2026-12-03T01:00:47+00:00"
+    },
+    "63b08bffff4fd946": {
+     "title": "삼성화재 경력사원 채용(IT보안)",
+     "url": "https://www.samsungcareers.com/hr/?no=23623",
+     "date": "2026.12.03 ~ 2026.12.07",
+     "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-02T23:00:55+00:00",
-   "last_success": "2026-12-02T23:00:55+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-03T01:00:47+00:00",
+   "last_success": "2026-12-03T01:00:47+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 6,
-   "fingerprint": "e28bc5d834be9490",
+   "item_count": 8,
+   "fingerprint": "cbcb0c232db8db04",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T01:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 8,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리)",
+       "url": "https://www.samsungcareers.com/hr/?no=23609",
+       "date": "2026.12.03 ~ 2026.12.07"
+      },
+      {
+       "title": "삼성화재 경력사원 채용(IT보안)",
+       "url": "https://www.samsungcareers.com/hr/?no=23623",
+       "date": "2026.12.03 ~ 2026.12.07"
+      }
+     ]
+    },
     {
      "at": "2026-12-02T23:00:55+00:00",
      "status": "ok",
@@ -16050,60 +16083,51 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-11-30T11:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 5,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리)",
+    "삼성화재 경력사원 채용(IT보안)",
     "삼성문화재단 경력사원 채용(소장품관리 및 전시행정)",
     "삼성생명 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-    "삼성중공업 경력사원 채용(보건관리, 외국인 안전관리)",
-    "삼성문화재단 경력사원 채용(개인정보보호, AI·IT보안)",
-    "삼성물산 패션부문 경력사원 채용(브랜드마케팅, 퍼포먼스마케팅, 패션디자이너, Buying MD, 홀서비스)"
+    "삼성중공업 경력사원 채용(보건관리, 외국인 안전관리)"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-01T01:03:31+00:00"
+   "last_new_at": "2026-12-03T01:00:47+00:00"
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "samsungcareers-com-hr",
+    "site_name": "삼성",
+    "site_link": "https://www.samsungcareers.com/hr/",
+    "title": "삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리)",
+    "url": "https://www.samsungcareers.com/hr/?no=23609",
+    "date": "2026.12.03 ~ 2026.12.07",
+    "found_at": "2026-12-03T01:00:49+00:00"
+   },
+   {
+    "site_id": "samsungcareers-com-hr",
+    "site_name": "삼성",
+    "site_link": "https://www.samsungcareers.com/hr/",
+    "title": "삼성화재 경력사원 채용(IT보안)",
+    "url": "https://www.samsungcareers.com/hr/?no=23623",
+    "date": "2026.12.03 ~ 2026.12.07",
+    "found_at": "2026-12-03T01:00:49+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-03T01:00:49+00:00",
   "last_sent": "2026-12-02T23:00:58+00:00"
  },
  "archive": [
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[계약직] 대전하이테크센터 파츠딜리버리",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=248",
-   "date": "20261101",
-   "found_at": "2026-10-26T01:00:44+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[제한경쟁] 2026년 행복모아(주) 생산지원(사회복지사) 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262338",
-   "date": "",
-   "found_at": "2026-10-26T03:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20585,6 +20609,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262579",
    "date": "",
    "found_at": "2026-12-02T11:00:53+00:00"
+  },
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "title": "삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리)",
+   "url": "https://www.samsungcareers.com/hr/?no=23609",
+   "date": "2026.12.03 ~ 2026.12.07",
+   "found_at": "2026-12-03T01:00:49+00:00"
+  },
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "title": "삼성화재 경력사원 채용(IT보안)",
+   "url": "https://www.samsungcareers.com/hr/?no=23623",
+   "date": "2026.12.03 ~ 2026.12.07",
+   "found_at": "2026-12-03T01:00:49+00:00"
   }
  ]
 }
