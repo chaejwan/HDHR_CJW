@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-03 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-03 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 241 · 한화 157 · 현대자동차 73 · 삼성 24 · 한화오션 5
 
@@ -10,6 +10,7 @@ SK 241 · 한화 157 · 현대자동차 73 · 삼성 24 · 한화오션 5
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [2026년 SK임업 산림연수원 운영담당자 채용 \(신입\)](https://www.skcareers.com/Recruit/Detail/R262636) | — | 2026-12-03 16:00 |
 | 현대자동차 | [\[계약직\] 파이롯트센터 행정지원](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=297) | 2026-12-17 | 2026-12-03 14:00 |
 | 삼성 | [삼성전자 DX부문 경력사원 채용\(영덕연수원 가스안전관리\)](https://www.samsungcareers.com/hr/?no=23609) | 2026-12-03 \~ 2026-12-07 | 2026-12-03 10:00 |
 | 삼성 | [삼성화재 경력사원 채용\(IT보안\)](https://www.samsungcareers.com/hr/?no=23623) | 2026-12-03 \~ 2026-12-07 | 2026-12-03 10:00 |
@@ -509,4 +510,3 @@ SK 241 · 한화 157 · 현대자동차 73 · 삼성 24 · 한화오션 5
 | SK | [2026년 행복모아\(주\) 생산지원\(사회복지사\) 모집](https://www.skcareers.com/Recruit/Detail/R262338) | — | 2026-10-26 14:00 |
 | SK | [SK에코엔지니어링 SMR사업개발\(인허가\) 및 품질관리 경력 채용\(정직/촉탁직\)](https://www.skcareers.com/Recruit/Detail/R262309) | — | 2026-10-26 14:00 |
 | SK | [Product Designer/Owner - TMAP AUTO](https://www.skcareers.com/Recruit/Detail/R262342) | — | 2026-10-26 14:00 |
-| SK | [Product Designer - TMAP AUTO](https://www.skcareers.com/Recruit/Detail/R262342) | — | 2026-10-26 12:00 |
