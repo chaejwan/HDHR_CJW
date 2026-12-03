@@ -2842,8 +2842,8 @@
      "first_seen": "2026-12-02T11:00:42+00:00"
     }
    },
-   "last_check": "2026-12-03T13:00:47+00:00",
-   "last_success": "2026-12-03T13:00:47+00:00",
+   "last_check": "2026-12-03T15:00:45+00:00",
+   "last_success": "2026-12-03T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2851,6 +2851,16 @@
    "fingerprint": "1287a5292cefd7bc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 51,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-03T13:00:47+00:00",
      "status": "ok",
@@ -3167,16 +3177,6 @@
     },
     {
      "at": "2026-12-01T05:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 52,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T03:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7405,15 +7405,25 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-03T13:00:48+00:00",
-   "last_success": "2026-12-03T13:00:48+00:00",
+   "last_check": "2026-12-03T15:00:47+00:00",
+   "last_success": "2026-12-03T15:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 19,
-   "fingerprint": "0c569eeabc02b975",
+   "fingerprint": "84432012247dfe7e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T15:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 19,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-03T13:00:48+00:00",
      "status": "ok",
@@ -7696,16 +7706,6 @@
     },
     {
      "at": "2026-12-01T05:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 19,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T03:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11892,15 +11892,25 @@
      "first_seen": "2026-12-03T09:00:47+00:00"
     }
    },
-   "last_check": "2026-12-03T13:00:50+00:00",
-   "last_success": "2026-12-03T13:00:50+00:00",
+   "last_check": "2026-12-03T15:00:52+00:00",
+   "last_success": "2026-12-03T15:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 132,
-   "fingerprint": "30cc47be9d58f928",
+   "fingerprint": "4105d12105d01939",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T15:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 132,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-03T13:00:50+00:00",
      "status": "ok",
@@ -12283,42 +12293,6 @@
       {
        "title": "R&D Contract Management 경력사원 채용",
        "url": "https://www.skcareers.com/Recruit/Detail/R262618",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-01T01:03:27+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 5,
-     "item_count": 118,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262614",
-       "date": ""
-      },
-      {
-       "title": "SK온 Knowledge Graph Engineer 채용 (제조 Ontology)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262539",
-       "date": ""
-      },
-      {
-       "title": "SK온 제조장비 제어/지능화 Engineer 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262543",
-       "date": ""
-      },
-      {
-       "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262606",
-       "date": ""
-      },
-      {
-       "title": "SK온 Vision 검사/측정 장비개발 경력사원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262607",
        "date": ""
       }
      ]
@@ -14659,15 +14633,25 @@
      "first_seen": "2026-12-03T05:00:49+00:00"
     }
    },
-   "last_check": "2026-12-03T13:00:51+00:00",
-   "last_success": "2026-12-03T13:00:51+00:00",
+   "last_check": "2026-12-03T15:00:53+00:00",
+   "last_success": "2026-12-03T15:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 87,
-   "fingerprint": "bfae81580ef14a5e",
+   "fingerprint": "34f7ea1a8406c782",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T15:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 87,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-03T13:00:51+00:00",
      "status": "ok",
@@ -14983,16 +14967,6 @@
     },
     {
      "at": "2026-12-01T03:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 84,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T01:03:29+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15783,15 +15757,25 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-03T13:00:53+00:00",
-   "last_success": "2026-12-03T13:00:53+00:00",
+   "last_check": "2026-12-03T15:00:56+00:00",
+   "last_success": "2026-12-03T15:00:56+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 7,
-   "fingerprint": "74a8aa311d247351",
+   "fingerprint": "90c3f6276c35a7cc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-03T15:00:56+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-03T13:00:53+00:00",
      "status": "ok",
@@ -16092,22 +16076,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T01:03:31+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 6,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "삼성문화재단 경력사원 채용(소장품관리 및 전시행정)",
-       "url": "https://www.samsungcareers.com/hr/?no=23603",
-       "date": "2026.12.01 ~ 2026.12.07"
-      }
-     ]
     }
    ],
    "last_note": "",
