@@ -2846,17 +2846,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274",
      "date": "2026.12.20 23:59",
      "first_seen": "2026-12-04T05:00:39+00:00"
+    },
+    "4ea9d6b581e181cf": {
+     "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
+     "date": "2026.12.20 23:59",
+     "first_seen": "2026-12-04T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-04T05:00:39+00:00",
-   "last_success": "2026-12-04T05:00:39+00:00",
+   "last_check": "2026-12-04T07:00:46+00:00",
+   "last_success": "2026-12-04T07:00:46+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
    "item_count": 52,
-   "fingerprint": "389916ecd765b455",
+   "fingerprint": "b5de945d3c89f286",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T07:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 52,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
+       "date": "2026.12.20 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-04T05:00:39+00:00",
      "status": "new",
@@ -3180,33 +3202,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T17:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "경력직 채용_IT보안팀 (보안 엔지니어)",
     "한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)",
     "한화솔루션 운영부문 인사운영 경력직 채용",
     "[한화문화재단 / 퐁피두센터 한화] 어시스턴트 큐레이터 채용",
-    "[한화라이프랩] IT 기획·운영 리더 채용"
+    "[한화라이프랩] IT 기획·운영 리더 채용",
+    "[제조HR실] HR Mgmt.팀 인사기획·운영 담당자 (미국 근무)"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-04T05:00:39+00:00"
+   "last_new_at": "2026-12-04T07:00:46+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7411,8 +7423,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-04T05:00:40+00:00",
-   "last_success": "2026-12-04T05:00:40+00:00",
+   "last_check": "2026-12-04T07:00:48+00:00",
+   "last_success": "2026-12-04T07:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7420,6 +7432,16 @@
    "fingerprint": "1d9a93b85a45165f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T07:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T05:00:40+00:00",
      "status": "ok",
@@ -7702,16 +7724,6 @@
     },
     {
      "at": "2026-12-01T19:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 19,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T17:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11896,17 +11908,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262637",
      "date": "",
      "first_seen": "2026-12-03T09:00:47+00:00"
+    },
+    "c218db1a9f4581c9": {
+     "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262644",
+     "date": "",
+     "first_seen": "2026-12-04T07:00:49+00:00"
     }
    },
-   "last_check": "2026-12-04T05:00:43+00:00",
-   "last_success": "2026-12-04T05:00:43+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-04T07:00:49+00:00",
+   "last_success": "2026-12-04T07:00:49+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 132,
-   "fingerprint": "4105d12105d01939",
+   "item_count": 133,
+   "fingerprint": "5bc18157c7b4a9cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T07:00:49+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 133,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262644",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-04T05:00:43+00:00",
      "status": "ok",
@@ -12247,16 +12281,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T17:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 127,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12273,7 +12297,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-03T09:00:47+00:00"
+   "last_new_at": "2026-12-04T07:00:49+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14600,15 +14624,25 @@
      "first_seen": "2026-12-04T03:00:49+00:00"
     }
    },
-   "last_check": "2026-12-04T05:00:44+00:00",
-   "last_success": "2026-12-04T05:00:44+00:00",
+   "last_check": "2026-12-04T07:00:51+00:00",
+   "last_success": "2026-12-04T07:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 89,
-   "fingerprint": "60bb78bf11906291",
+   "fingerprint": "dc37c53d50740ae7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T07:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 89,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T05:00:44+00:00",
      "status": "ok",
@@ -14924,16 +14958,6 @@
     },
     {
      "at": "2026-12-01T19:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 83,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T17:00:52+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15724,8 +15748,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-04T05:00:46+00:00",
-   "last_success": "2026-12-04T05:00:46+00:00",
+   "last_check": "2026-12-04T07:00:53+00:00",
+   "last_success": "2026-12-04T07:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15733,6 +15757,16 @@
    "fingerprint": "90c3f6276c35a7cc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T07:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T05:00:46+00:00",
      "status": "ok",
@@ -16033,16 +16067,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T17:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 6,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16081,6 +16105,24 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274",
     "date": "2026.12.20 23:59",
     "found_at": "2026-12-04T05:00:48+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
+    "date": "2026.12.20 23:59",
+    "found_at": "2026-12-04T07:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262644",
+    "date": "",
+    "found_at": "2026-12-04T07:00:55+00:00"
    }
   ],
   "alerts": [],
@@ -16088,24 +16130,6 @@
   "last_sent": "2026-12-03T23:00:49+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "Product Designer/Owner - TMAP AUTO",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262342",
-   "date": "",
-   "found_at": "2026-10-26T05:00:43+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] AI팀_전사 AX 기획ㆍ사업 추진 직무 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20055",
-   "date": "2026.11.02 23:59",
-   "found_at": "2026-10-26T07:00:47+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20587,6 +20611,24 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274",
    "date": "2026.12.20 23:59",
    "found_at": "2026-12-04T05:00:48+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
+   "date": "2026.12.20 23:59",
+   "found_at": "2026-12-04T07:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262644",
+   "date": "",
+   "found_at": "2026-12-04T07:00:55+00:00"
   }
  ]
 }

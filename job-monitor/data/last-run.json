@@ -1,20 +1,20 @@
 {
- "at": "2026-12-04T05:00:48+00:00",
+ "at": "2026-12-04T07:00:55+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 12-07 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 0건). 12-07 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 2,
+  "items": 4,
   "alerts": 0,
   "since": "2026-12-04T03:00:53+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47270659509",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47285752685",
  "results": [
   {
    "site_id": "hanwhain",
@@ -28,8 +28,8 @@
    "error": "",
    "new_items": [
     {
-     "title": "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274",
+     "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
      "date": "2026.12.20 23:59"
     }
    ]
@@ -51,12 +51,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 132,
+   "status": "new",
+   "item_count": 133,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262644",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",

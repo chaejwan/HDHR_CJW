@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-04 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-04 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 240 · 한화 157 · 현대자동차 74 · 삼성 24 · 한화오션 5
 
@@ -10,6 +10,8 @@ SK 240 · 한화 157 · 현대자동차 74 · 삼성 24 · 한화오션 5
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화세미텍\] 사내 변호사 \(Legal Counsel\) 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273) | 2026-12-20 23:59 | 2026-12-04 16:00 |
+| SK | [\[SK오션플랜트\] 네트워크∙서버 운영 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262644) | — | 2026-12-04 16:00 |
 | 한화 | [한화시스템 해외지역\(중동\) 방공레이다 FSR\(기술지원\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274) | 2026-12-20 23:59 | 2026-12-04 14:00 |
 | 현대자동차 | [\[계약직\] 청주하이테크센터 고객응대 및 수납](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=299) | 2026-12-13 | 2026-12-04 12:00 |
 | SK | [전사IT 운영담당 \(7년이상\)](https://www.skcareers.com/Recruit/Detail/R262637) | — | 2026-12-03 18:00 |
@@ -504,9 +506,7 @@ SK 240 · 한화 157 · 현대자동차 74 · 삼성 24 · 한화오션 5
 | SK | [\[엔솔브\] 해상풍력발전단지 안전환경 관리\(SHE\) 경력직 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262351) | — | 2026-10-26 18:00 |
 | SK | [HR 인턴 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262345) | — | 2026-10-26 18:00 |
 | SK | [BX 디자이너](https://www.skcareers.com/Recruit/Detail/R262349) | — | 2026-10-26 18:00 |
-| 한화 | [\[한화투자증권\] AI팀\_전사 AX 기획ㆍ사업 추진 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20055) | 2026-11-02 23:59 | 2026-10-26 16:00 |
 | 한화 | [\[한화투자증권\] AI팀\_AI데이터 플랫폼 개발ㆍ운영 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20054) | 2026-11-02 23:59 | 2026-10-26 16:00 |
 | 한화 | [\[한화투자증권\] AI팀\_AI프로덕트 개발 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20053) | 2026-11-02 23:59 | 2026-10-26 16:00 |
 | 한화 | [\[한화투자증권\] 투자금융2팀 인수금융 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20052) | 2026-11-09 23:59 | 2026-10-26 16:00 |
 | SK | [물리보안 기획/운영 경력직 채용\(정규직\)](https://www.skcareers.com/Recruit/Detail/R262347) | — | 2026-10-26 16:00 |
-| SK | [Product Designer/Owner - TMAP AUTO](https://www.skcareers.com/Recruit/Detail/R262342) | — | 2026-10-26 14:00 |
