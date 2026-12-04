@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-04 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-04 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 240 · 한화 157 · 현대자동차 74 · 삼성 24 · 한화오션 5
+SK 243 · 한화 154 · 현대자동차 74 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [SK플라즈마 제조관리 약사 채용](https://www.skcareers.com/Recruit/Detail/R262646) | — | 2026-12-04 18:00 |
+| SK | [SK플라즈마 품질보증\(QA\) 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262647) | — | 2026-12-04 18:00 |
+| SK | [사내 정보보호 담당자 \(물리보안 및 IT보안\)](https://www.skcareers.com/Recruit/Detail/R262648) | — | 2026-12-04 18:00 |
+| SK | [보안탐지대응팀장 채용](https://www.skcareers.com/Recruit/Detail/R262643) | — | 2026-12-04 18:00 |
 | 한화 | [\[한화세미텍\] 사내 변호사 \(Legal Counsel\) 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273) | 2026-12-20 23:59 | 2026-12-04 16:00 |
 | SK | [\[SK오션플랜트\] 네트워크∙서버 운영 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262644) | — | 2026-12-04 16:00 |
 | 한화 | [한화시스템 해외지역\(중동\) 방공레이다 FSR\(기술지원\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274) | 2026-12-20 23:59 | 2026-12-04 14:00 |
@@ -506,7 +510,3 @@ SK 240 · 한화 157 · 현대자동차 74 · 삼성 24 · 한화오션 5
 | SK | [\[엔솔브\] 해상풍력발전단지 안전환경 관리\(SHE\) 경력직 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262351) | — | 2026-10-26 18:00 |
 | SK | [HR 인턴 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262345) | — | 2026-10-26 18:00 |
 | SK | [BX 디자이너](https://www.skcareers.com/Recruit/Detail/R262349) | — | 2026-10-26 18:00 |
-| 한화 | [\[한화투자증권\] AI팀\_AI데이터 플랫폼 개발ㆍ운영 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20054) | 2026-11-02 23:59 | 2026-10-26 16:00 |
-| 한화 | [\[한화투자증권\] AI팀\_AI프로덕트 개발 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20053) | 2026-11-02 23:59 | 2026-10-26 16:00 |
-| 한화 | [\[한화투자증권\] 투자금융2팀 인수금융 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20052) | 2026-11-09 23:59 | 2026-10-26 16:00 |
-| SK | [물리보안 기획/운영 경력직 채용\(정규직\)](https://www.skcareers.com/Recruit/Detail/R262347) | — | 2026-10-26 16:00 |

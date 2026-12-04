@@ -2854,15 +2854,25 @@
      "first_seen": "2026-12-04T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-04T07:00:46+00:00",
-   "last_success": "2026-12-04T07:00:46+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-04T09:00:46+00:00",
+   "last_success": "2026-12-04T09:00:46+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 52,
    "fingerprint": "b5de945d3c89f286",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T09:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 52,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T07:00:46+00:00",
      "status": "new",
@@ -3185,16 +3195,6 @@
     },
     {
      "at": "2026-12-01T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T19:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7423,8 +7423,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-04T07:00:48+00:00",
-   "last_success": "2026-12-04T07:00:48+00:00",
+   "last_check": "2026-12-04T09:00:47+00:00",
+   "last_success": "2026-12-04T09:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7432,6 +7432,16 @@
    "fingerprint": "1d9a93b85a45165f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T09:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T07:00:48+00:00",
      "status": "ok",
@@ -7714,16 +7724,6 @@
     },
     {
      "at": "2026-12-01T21:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 19,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-01T19:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11914,17 +11914,72 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262644",
      "date": "",
      "first_seen": "2026-12-04T07:00:49+00:00"
+    },
+    "1d37bd462f5ef6a8": {
+     "title": "SK플라즈마 제조관리 약사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262646",
+     "date": "",
+     "first_seen": "2026-12-04T09:00:48+00:00"
+    },
+    "58ce9a82936d2f60": {
+     "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262647",
+     "date": "",
+     "first_seen": "2026-12-04T09:00:48+00:00"
+    },
+    "d82fe49c2ef8cbd2": {
+     "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262648",
+     "date": "",
+     "first_seen": "2026-12-04T09:00:48+00:00"
+    },
+    "e96527b71edfd54f": {
+     "title": "보안탐지대응팀장 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262643",
+     "date": "",
+     "first_seen": "2026-12-04T09:00:48+00:00"
     }
    },
-   "last_check": "2026-12-04T07:00:49+00:00",
-   "last_success": "2026-12-04T07:00:49+00:00",
+   "last_check": "2026-12-04T09:00:48+00:00",
+   "last_success": "2026-12-04T09:00:48+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 133,
-   "fingerprint": "5bc18157c7b4a9cf",
+   "item_count": 137,
+   "fingerprint": "6bc04cc1022bdc51",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T09:00:48+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 4,
+     "item_count": 137,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 제조관리 약사 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262646",
+       "date": ""
+      },
+      {
+       "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262647",
+       "date": ""
+      },
+      {
+       "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262648",
+       "date": ""
+      },
+      {
+       "title": "보안탐지대응팀장 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262643",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-04T07:00:49+00:00",
      "status": "new",
@@ -12271,16 +12326,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T19:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 127,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12297,7 +12342,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-04T07:00:49+00:00"
+   "last_new_at": "2026-12-04T09:00:48+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14624,15 +14669,25 @@
      "first_seen": "2026-12-04T03:00:49+00:00"
     }
    },
-   "last_check": "2026-12-04T07:00:51+00:00",
-   "last_success": "2026-12-04T07:00:51+00:00",
+   "last_check": "2026-12-04T09:00:50+00:00",
+   "last_success": "2026-12-04T09:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 89,
-   "fingerprint": "dc37c53d50740ae7",
+   "item_count": 88,
+   "fingerprint": "57ba1b8220a083a4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T09:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 88,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T07:00:51+00:00",
      "status": "ok",
@@ -14955,26 +15010,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T19:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 83,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[아르바이트] 사무보조 (아산공장)",
     "[계약직] 창원하이테크센터 고객응대 및 수납",
     "[계약직] 울산하이테크센터 고객응대 및 수납",
-    "[계약직] 수원하이테크센터 고객응대 및 수납",
-    "[계약직] 부산하이테크센터 고객응대 및 수납"
+    "[계약직] 부산하이테크센터 고객응대 및 수납",
+    "[계약직] 동부하이테크센터 고객응대 및 수납",
+    "차량 소프트웨어 구매"
    ],
    "health": {
     "issue": "",
@@ -15748,8 +15793,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-04T07:00:53+00:00",
-   "last_success": "2026-12-04T07:00:53+00:00",
+   "last_check": "2026-12-04T09:00:52+00:00",
+   "last_success": "2026-12-04T09:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15757,6 +15802,16 @@
    "fingerprint": "90c3f6276c35a7cc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-04T09:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-04T07:00:53+00:00",
      "status": "ok",
@@ -16057,16 +16112,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-01T19:00:56+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 6,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16123,6 +16168,42 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262644",
     "date": "",
     "found_at": "2026-12-04T07:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 제조관리 약사 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262646",
+    "date": "",
+    "found_at": "2026-12-04T09:00:54+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262647",
+    "date": "",
+    "found_at": "2026-12-04T09:00:54+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262648",
+    "date": "",
+    "found_at": "2026-12-04T09:00:54+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "보안탐지대응팀장 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262643",
+    "date": "",
+    "found_at": "2026-12-04T09:00:54+00:00"
    }
   ],
   "alerts": [],
@@ -16130,42 +16211,6 @@
   "last_sent": "2026-12-03T23:00:49+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] AI팀_AI데이터 플랫폼 개발ㆍ운영 직무 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20054",
-   "date": "2026.11.02 23:59",
-   "found_at": "2026-10-26T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] AI팀_AI프로덕트 개발 직무 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20053",
-   "date": "2026.11.02 23:59",
-   "found_at": "2026-10-26T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20052",
-   "date": "2026.11.09 23:59",
-   "found_at": "2026-10-26T07:00:47+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "물리보안 기획/운영 경력직 채용(정규직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262347",
-   "date": "",
-   "found_at": "2026-10-26T07:00:47+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20629,6 +20674,42 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262644",
    "date": "",
    "found_at": "2026-12-04T07:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 제조관리 약사 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262646",
+   "date": "",
+   "found_at": "2026-12-04T09:00:54+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262647",
+   "date": "",
+   "found_at": "2026-12-04T09:00:54+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262648",
+   "date": "",
+   "found_at": "2026-12-04T09:00:54+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "보안탐지대응팀장 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262643",
+   "date": "",
+   "found_at": "2026-12-04T09:00:54+00:00"
   }
  ]
 }

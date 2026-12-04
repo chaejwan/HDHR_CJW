@@ -1,38 +1,32 @@
 {
- "at": "2026-12-04T07:00:55+00:00",
+ "at": "2026-12-04T09:00:54+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 4,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 0건). 12-07 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 8건 · 점검 0건). 12-07 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 4,
+  "items": 8,
   "alerts": 0,
   "since": "2026-12-04T03:00:53+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47285752685",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47302516692",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 52,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
-     "date": "2026.12.20 23:59"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -52,14 +46,29 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 133,
+   "item_count": 137,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262644",
+     "title": "SK플라즈마 제조관리 약사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262646",
+     "date": ""
+    },
+    {
+     "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262647",
+     "date": ""
+    },
+    {
+     "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262648",
+     "date": ""
+    },
+    {
+     "title": "보안탐지대응팀장 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262643",
      "date": ""
     }
    ]
@@ -70,7 +79,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 89,
+   "item_count": 88,
    "method": "json",
    "note": "",
    "error": "",
