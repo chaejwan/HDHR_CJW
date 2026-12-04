@@ -1,7 +1,7 @@
 {
- "at": "2026-12-04T09:00:54+00:00",
+ "at": "2026-12-04T11:00:52+00:00",
  "checked": 5,
- "new_total": 4,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,7 +14,7 @@
   "since": "2026-12-04T03:00:53+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47302516692",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47321205876",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,33 +45,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 137,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "SK플라즈마 제조관리 약사 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262646",
-     "date": ""
-    },
-    {
-     "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262647",
-     "date": ""
-    },
-    {
-     "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262648",
-     "date": ""
-    },
-    {
-     "title": "보안탐지대응팀장 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262643",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
