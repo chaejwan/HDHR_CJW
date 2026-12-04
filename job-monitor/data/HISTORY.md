@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-04 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-04 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 241 · 한화 156 · 현대자동차 74 · 삼성 24 · 한화오션 5
+SK 240 · 한화 157 · 현대자동차 74 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [한화시스템 해외지역\(중동\) 방공레이다 FSR\(기술지원\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274) | 2026-12-20 23:59 | 2026-12-04 14:00 |
 | 현대자동차 | [\[계약직\] 청주하이테크센터 고객응대 및 수납](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=299) | 2026-12-13 | 2026-12-04 12:00 |
 | SK | [전사IT 운영담당 \(7년이상\)](https://www.skcareers.com/Recruit/Detail/R262637) | — | 2026-12-03 18:00 |
 | SK | [2026년 SK임업 산림연수원 운영담당자 채용 \(신입\)](https://www.skcareers.com/Recruit/Detail/R262636) | — | 2026-12-03 16:00 |
@@ -508,5 +509,4 @@ SK 241 · 한화 156 · 현대자동차 74 · 삼성 24 · 한화오션 5
 | 한화 | [\[한화투자증권\] AI팀\_AI프로덕트 개발 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20053) | 2026-11-02 23:59 | 2026-10-26 16:00 |
 | 한화 | [\[한화투자증권\] 투자금융2팀 인수금융 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20052) | 2026-11-09 23:59 | 2026-10-26 16:00 |
 | SK | [물리보안 기획/운영 경력직 채용\(정규직\)](https://www.skcareers.com/Recruit/Detail/R262347) | — | 2026-10-26 16:00 |
-| SK | [SK에코엔지니어링 SMR사업개발\(인허가\) 및 품질관리 경력 채용\(정직/촉탁직\)](https://www.skcareers.com/Recruit/Detail/R262309) | — | 2026-10-26 14:00 |
 | SK | [Product Designer/Owner - TMAP AUTO](https://www.skcareers.com/Recruit/Detail/R262342) | — | 2026-10-26 14:00 |
