@@ -2854,15 +2854,25 @@
      "first_seen": "2026-12-04T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-06T21:00:44+00:00",
-   "last_success": "2026-12-06T19:00:42+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-06T23:00:40+00:00",
+   "last_success": "2026-12-06T23:00:40+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 47,
    "fingerprint": "525decebf6feb3c9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T23:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 47,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T21:00:44+00:00",
      "status": "error",
@@ -3152,20 +3162,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T11:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 52,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
     "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
@@ -7383,8 +7383,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-06T21:03:10+00:00",
-   "last_success": "2026-12-06T21:03:10+00:00",
+   "last_check": "2026-12-06T23:00:41+00:00",
+   "last_success": "2026-12-06T23:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7392,6 +7392,16 @@
    "fingerprint": "54a6d38f314351bc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T23:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T21:03:10+00:00",
      "status": "ok",
@@ -7674,16 +7684,6 @@
     },
     {
      "at": "2026-12-04T13:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-04T11:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11906,8 +11906,8 @@
      "first_seen": "2026-12-04T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-06T21:03:12+00:00",
-   "last_success": "2026-12-06T21:03:12+00:00",
+   "last_check": "2026-12-06T23:00:45+00:00",
+   "last_success": "2026-12-06T23:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -11915,6 +11915,16 @@
    "fingerprint": "cbec4aa6827de544",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T23:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 130,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T21:03:12+00:00",
      "status": "ok",
@@ -12203,16 +12213,6 @@
     },
     {
      "at": "2026-12-04T13:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 137,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-04T11:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -14561,17 +14561,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=299",
      "date": "20261213",
      "first_seen": "2026-12-04T03:00:49+00:00"
+    },
+    "e1b19f4c6434191e": {
+     "title": "[아르바이트] 연말정산 사무보조 (아산공장)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=98",
+     "date": "20261218",
+     "first_seen": "2026-12-06T23:00:47+00:00"
     }
    },
-   "last_check": "2026-12-06T21:03:13+00:00",
-   "last_success": "2026-12-06T21:03:13+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-06T23:00:47+00:00",
+   "last_success": "2026-12-06T23:00:47+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 84,
-   "fingerprint": "9753c7a1a4043c02",
+   "item_count": 85,
+   "fingerprint": "9d0356c3c5eaecff",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T23:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 85,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[아르바이트] 연말정산 사무보조 (아산공장)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=98",
+       "date": "20261218"
+      }
+     ]
+    },
     {
      "at": "2026-12-06T21:03:13+00:00",
      "status": "ok",
@@ -14861,16 +14883,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T11:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 88,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -14887,7 +14899,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-04T03:00:49+00:00"
+   "last_new_at": "2026-12-06T23:00:47+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -15654,8 +15666,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-06T21:03:16+00:00",
-   "last_success": "2026-12-06T21:03:16+00:00",
+   "last_check": "2026-12-06T23:00:50+00:00",
+   "last_success": "2026-12-06T23:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15663,6 +15675,16 @@
    "fingerprint": "8d7e90cfd5f359ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T23:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T21:03:16+00:00",
      "status": "ok",
@@ -15952,16 +15974,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T11:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15982,103 +15994,12 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 청주하이테크센터 고객응대 및 수납",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=299",
-    "date": "20261213",
-    "found_at": "2026-12-04T03:00:53+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274",
-    "date": "2026.12.20 23:59",
-    "found_at": "2026-12-04T05:00:48+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
-    "date": "2026.12.20 23:59",
-    "found_at": "2026-12-04T07:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK오션플랜트] 네트워크∙서버 운영 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262644",
-    "date": "",
-    "found_at": "2026-12-04T07:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 제조관리 약사 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262646",
-    "date": "",
-    "found_at": "2026-12-04T09:00:54+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 품질보증(QA) 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262647",
-    "date": "",
-    "found_at": "2026-12-04T09:00:54+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262648",
-    "date": "",
-    "found_at": "2026-12-04T09:00:54+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "보안탐지대응팀장 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262643",
-    "date": "",
-    "found_at": "2026-12-04T09:00:54+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK피아이씨글로벌 HR 신입사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262640",
-    "date": "",
-    "found_at": "2026-12-04T23:00:56+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-04T03:00:53+00:00",
-  "last_sent": "2026-12-03T23:00:49+00:00"
+  "since": "",
+  "last_sent": "2026-12-06T23:00:54+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] VC팀 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20044",
-   "date": "2026.11.09 23:59",
-   "found_at": "2026-10-26T09:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20569,6 +20490,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262640",
    "date": "",
    "found_at": "2026-12-04T23:00:56+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[아르바이트] 연말정산 사무보조 (아산공장)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=98",
+   "date": "20261218",
+   "found_at": "2026-12-06T23:00:51+00:00"
   }
  ]
 }
