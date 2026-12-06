@@ -2854,15 +2854,25 @@
      "first_seen": "2026-12-04T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-06T13:00:38+00:00",
-   "last_success": "2026-12-06T13:00:38+00:00",
+   "last_check": "2026-12-06T15:00:42+00:00",
+   "last_success": "2026-12-06T15:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 52,
-   "fingerprint": "b5de945d3c89f286",
+   "item_count": 48,
+   "fingerprint": "dc1c89b0ca367804",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T15:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T13:00:38+00:00",
      "status": "ok",
@@ -3164,26 +3174,16 @@
        "date": "2026.12.20 23:59"
       }
      ]
-    },
-    {
-     "at": "2026-12-04T03:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 51,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)",
-    "한화솔루션 운영부문 인사운영 경력직 채용",
-    "[한화문화재단 / 퐁피두센터 한화] 어시스턴트 큐레이터 채용",
-    "[한화라이프랩] IT 기획·운영 리더 채용",
-    "[제조HR실] HR Mgmt.팀 인사기획·운영 담당자 (미국 근무)"
+    "[제조HR실] HR Mgmt.팀 인사기획·운영 담당자 (미국 근무)",
+    "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
+    "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
+    "[한화생명] 대체투자사업부 '국내 실물자산(부동산/인프라), 인수금융 투자 및 운용' 경력채용(과~차장급)",
+    "(주)한화 글로벌부문 ESH실 안전보건기획 팀장 채용"
    ],
    "health": {
     "issue": "",
@@ -7395,15 +7395,25 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-06T13:00:39+00:00",
-   "last_success": "2026-12-06T13:00:39+00:00",
+   "last_check": "2026-12-06T15:00:43+00:00",
+   "last_success": "2026-12-06T15:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 18,
-   "fingerprint": "a6021d5141816f79",
+   "fingerprint": "54a6d38f314351bc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T15:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T13:00:39+00:00",
      "status": "ok",
@@ -7686,16 +7696,6 @@
     },
     {
      "at": "2026-12-04T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-04T03:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11918,15 +11918,25 @@
      "first_seen": "2026-12-04T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-06T13:00:41+00:00",
-   "last_success": "2026-12-06T13:00:41+00:00",
+   "last_check": "2026-12-06T15:00:45+00:00",
+   "last_success": "2026-12-06T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 138,
-   "fingerprint": "0c353ff54c45a305",
+   "item_count": 130,
+   "fingerprint": "cbec4aa6827de544",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 130,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T13:00:41+00:00",
      "status": "ok",
@@ -12249,26 +12259,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T03:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 132,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[SK에어플러스] ASU Operator 경력직",
-    "SK키파운드리 Technical Marketing 분야 경력 채용",
-    "'26년 11월 토목사업 Project 공사(토목), 공무 경력직(촉탁직) 채용",
-    "'26년 11월 건축사업 공무(건축) 경력직(촉탁직) 채용",
-    "[SK오션플랜트/삼강에스앤씨] 보세/통관담당 구성원 모집"
+    "[11월] 월간 hy-way(경력)",
+    "[경력] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 경력사원 모집",
+    "[경력] SK바이오텍 품질보증 약사(제조관리자) 경력사원 모집",
+    "[신입] SK바이오텍 품질보증 약사(제조관리자) 신입사원 모집",
+    "[경력] SK바이오텍 Peptide 공정개발 연구원(R&D) 경력사원 모집"
    ],
    "health": {
     "issue": "",
@@ -14602,15 +14602,25 @@
      "first_seen": "2026-12-04T03:00:49+00:00"
     }
    },
-   "last_check": "2026-12-06T13:00:43+00:00",
-   "last_success": "2026-12-06T13:00:43+00:00",
+   "last_check": "2026-12-06T15:00:46+00:00",
+   "last_success": "2026-12-06T15:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 88,
-   "fingerprint": "dcab8feb4892a407",
+   "item_count": 84,
+   "fingerprint": "4e2683ad7a898a36",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T15:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 84,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T13:00:43+00:00",
      "status": "ok",
@@ -14900,32 +14910,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T03:00:49+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 89,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[계약직] 청주하이테크센터 고객응대 및 수납",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=299",
-       "date": "20261213"
-      }
-     ]
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 창원하이테크센터 고객응대 및 수납",
-    "[계약직] 울산하이테크센터 고객응대 및 수납",
-    "[계약직] 부산하이테크센터 고객응대 및 수납",
-    "[계약직] 동부하이테크센터 고객응대 및 수납",
-    "차량 소프트웨어 구매"
+    "차량 소프트웨어 구매",
+    "오디오/라디오 시스템 소프트웨어 개발",
+    "신사업 법인 운영 관리 및 Value-up 추진",
+    "네트워크 시스템 소프트웨어 개발",
+    "[통합보안] Information Security Inspection - 그룹 사이버 보안"
    ],
    "health": {
     "issue": "",
@@ -15699,15 +15693,25 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-06T13:00:45+00:00",
-   "last_success": "2026-12-06T13:00:45+00:00",
+   "last_check": "2026-12-06T15:00:48+00:00",
+   "last_success": "2026-12-06T15:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 7,
-   "fingerprint": "320fae0e3f807a6b",
+   "fingerprint": "8d7e90cfd5f359ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-06T15:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-06T13:00:45+00:00",
      "status": "ok",
@@ -15990,16 +15994,6 @@
     },
     {
      "at": "2026-12-04T05:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-04T03:00:51+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
