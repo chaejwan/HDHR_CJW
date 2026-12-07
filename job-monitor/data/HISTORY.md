@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-07 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-07 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 244 · 한화 152 · 현대자동차 75 · 삼성 24 · 한화오션 5
 
@@ -10,6 +10,8 @@ SK 244 · 한화 152 · 현대자동차 75 · 삼성 24 · 한화오션 5
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [AI/DT Engineer 경력채용](https://www.skcareers.com/Recruit/Detail/R262588) | — | 2026-12-07 12:00 |
+| SK | [Data Scientist 경력채용](https://www.skcareers.com/Recruit/Detail/R262583) | — | 2026-12-07 12:00 |
 | 현대자동차 | [\[아르바이트\] 연말정산 사무보조 \(아산공장\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=98) | 2026-12-18 | 2026-12-07 08:00 |
 | SK | [SK피아이씨글로벌 HR 신입사원 채용](https://www.skcareers.com/Recruit/Detail/R262640) | — | 2026-12-05 08:00 |
 | SK | [SK플라즈마 제조관리 약사 채용](https://www.skcareers.com/Recruit/Detail/R262646) | — | 2026-12-04 18:00 |
@@ -507,6 +509,4 @@ SK 244 · 한화 152 · 현대자동차 75 · 삼성 24 · 한화오션 5
 | SK | [통계 업무 담당자](https://www.skcareers.com/Recruit/Detail/R262350) | — | 2026-10-27 00:00 |
 | 한화 | [한화솔루션 인사이트 PLS사업부 테라피스트 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20058) | 2026-11-09 17:00 | 2026-10-26 22:00 |
 | SK | [\[SK케미칼\] 청주공장 의약품 생산공정 운영·관리 담당자 신입\(전환형 인턴\) 모집](https://www.skcareers.com/Recruit/Detail/R262352) | — | 2026-10-26 20:00 |
-| SK | [\[엔솔브\] 해상풍력발전단지 안전환경 관리\(SHE\) 경력직 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262351) | — | 2026-10-26 18:00 |
-| SK | [HR 인턴 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262345) | — | 2026-10-26 18:00 |
 | SK | [BX 디자이너](https://www.skcareers.com/Recruit/Detail/R262349) | — | 2026-10-26 18:00 |
