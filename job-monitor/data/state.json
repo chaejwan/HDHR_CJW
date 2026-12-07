@@ -2854,15 +2854,25 @@
      "first_seen": "2026-12-04T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-07T03:00:37+00:00",
-   "last_success": "2026-12-07T03:00:37+00:00",
+   "last_check": "2026-12-07T04:20:35+00:00",
+   "last_success": "2026-12-07T04:20:35+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 47,
-   "fingerprint": "525decebf6feb3c9",
+   "item_count": 46,
+   "fingerprint": "6957234befa85724",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T04:20:35+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 46,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-07T03:00:37+00:00",
      "status": "ok",
@@ -3152,26 +3162,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T17:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 52,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
     "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
     "[한화생명] 대체투자사업부 '국내 실물자산(부동산/인프라), 인수금융 투자 및 운용' 경력채용(과~차장급)",
     "(주)한화 글로벌부문 ESH실 안전보건기획 팀장 채용",
-    "[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)"
+    "[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)",
+    "[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용"
    ],
    "health": {
     "issue": "",
@@ -7383,8 +7383,8 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-07T03:00:38+00:00",
-   "last_success": "2026-12-07T03:00:38+00:00",
+   "last_check": "2026-12-07T04:20:36+00:00",
+   "last_success": "2026-12-07T04:20:36+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7392,6 +7392,16 @@
    "fingerprint": "54a6d38f314351bc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T04:20:36+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 18,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-07T03:00:38+00:00",
      "status": "ok",
@@ -7674,16 +7684,6 @@
     },
     {
      "at": "2026-12-04T19:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-04T17:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -11916,17 +11916,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262583",
      "date": "",
      "first_seen": "2026-12-07T03:00:42+00:00"
+    },
+    "9c5c09e5fbbe2daa": {
+     "title": "반도체 MES 자동화·고도화 프로젝트 관리 전문가 영입 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262649",
+     "date": "",
+     "first_seen": "2026-12-07T04:20:38+00:00"
     }
    },
-   "last_check": "2026-12-07T03:00:42+00:00",
-   "last_success": "2026-12-07T03:00:42+00:00",
+   "last_check": "2026-12-07T04:20:38+00:00",
+   "last_success": "2026-12-07T04:20:38+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 132,
-   "fingerprint": "6b816d00addc9038",
+   "item_count": 133,
+   "fingerprint": "79817546076b3995",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T04:20:38+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 133,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "반도체 MES 자동화·고도화 프로젝트 관리 전문가 영입 (계약직)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262649",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-07T03:00:42+00:00",
      "status": "new",
@@ -12233,16 +12255,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T17:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 137,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12259,7 +12271,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-07T03:00:42+00:00"
+   "last_new_at": "2026-12-07T04:20:38+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14592,15 +14604,25 @@
      "first_seen": "2026-12-06T23:00:47+00:00"
     }
    },
-   "last_check": "2026-12-07T03:00:43+00:00",
-   "last_success": "2026-12-07T03:00:43+00:00",
+   "last_check": "2026-12-07T04:20:40+00:00",
+   "last_success": "2026-12-07T04:20:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 85,
-   "fingerprint": "5602ba5c3be909a7",
+   "fingerprint": "5245755cca930998",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T04:20:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 85,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-07T03:00:43+00:00",
      "status": "ok",
@@ -14889,16 +14911,6 @@
     },
     {
      "at": "2026-12-04T19:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 88,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-04T17:00:52+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15689,8 +15701,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-07T03:00:45+00:00",
-   "last_success": "2026-12-07T03:00:45+00:00",
+   "last_check": "2026-12-07T04:20:42+00:00",
+   "last_success": "2026-12-07T04:20:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15698,6 +15710,16 @@
    "fingerprint": "8d7e90cfd5f359ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T04:20:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-07T03:00:45+00:00",
      "status": "ok",
@@ -15987,16 +16009,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T17:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16035,6 +16047,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262583",
     "date": "",
     "found_at": "2026-12-07T03:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "반도체 MES 자동화·고도화 프로젝트 관리 전문가 영입 (계약직)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262649",
+    "date": "",
+    "found_at": "2026-12-07T04:20:43+00:00"
    }
   ],
   "alerts": [],
@@ -16042,15 +16063,6 @@
   "last_sent": "2026-12-06T23:00:54+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "BX 디자이너",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262349",
-   "date": "",
-   "found_at": "2026-10-26T09:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20541,6 +20553,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262583",
    "date": "",
    "found_at": "2026-12-07T03:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "반도체 MES 자동화·고도화 프로젝트 관리 전문가 영입 (계약직)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262649",
+   "date": "",
+   "found_at": "2026-12-07T04:20:43+00:00"
   }
  ]
 }

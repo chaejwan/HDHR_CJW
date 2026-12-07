@@ -1,20 +1,20 @@
 {
- "at": "2026-12-07T03:00:49+00:00",
+ "at": "2026-12-07T04:20:43+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 12-08 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 3건 · 점검 0건). 12-08 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 2,
+  "items": 3,
   "alerts": 0,
   "since": "2026-12-07T03:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47739369955",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47748581938",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +22,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 47,
+   "item_count": 46,
    "method": "json",
    "note": "",
    "error": "",
@@ -46,19 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 132,
+   "item_count": 133,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "AI/DT Engineer 경력채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262588",
-     "date": ""
-    },
-    {
-     "title": "Data Scientist 경력채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262583",
+     "title": "반도체 MES 자동화·고도화 프로젝트 관리 전문가 영입 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262649",
      "date": ""
     }
    ]
