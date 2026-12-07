@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-07 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-07 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 244 · 한화 150 · 현대자동차 77 · 삼성 24 · 한화오션 5
+SK 244 · 한화 150 · 현대자동차 77 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화모멘텀㈜\] 특허 및 지식재산\(IP\) 관리 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279) | 2026-12-16 23:59 | 2026-12-07 18:00 |
+| SK | [Digital Twin Service 기획 및 Process 설계 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262653) | — | 2026-12-07 18:00 |
+| SK | [Digital Twin Physical AI 개발 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262655) | — | 2026-12-07 18:00 |
+| 삼성 | [페이지 내용이 변경되었습니다 \(목록 자동 인식 불가\)](https://www.samsungcareers.com/hr/list.data) | — | 2026-12-07 18:00 |
 | 한화 | [경력직 채용\_재무팀](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276) | 2026-12-10 17:00 | 2026-12-07 16:00 |
 | 한화 | [경력직 채용\_지속가능전략팀\(ESG 전문인력\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277) | 2026-12-18 17:00 | 2026-12-07 16:00 |
 | 한화 | [\[한화투자증권\] 디지털 자산관리\(고액자산가 자산관리\) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275) | 2026-12-21 15:00 | 2026-12-07 16:00 |
@@ -505,8 +509,4 @@ SK 244 · 한화 150 · 현대자동차 77 · 삼성 24 · 한화오션 5
 | SK | [전사 통합 Image 솔루션 제공 플랫폼 Application PL 및 ML 엔지니어 모집 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262252) | — | 2026-10-28 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23386) | 2026-10-28 \~ 2026-11-10 | 2026-10-28 10:00 |
 | 한화 | [한화시스템 구미사업장 소방/화약류 안전관리자 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20071) | 2026-11-15 23:59 | 2026-10-28 00:00 |
-| 한화 | [한화시스템 해양방산 무기체계 SW 개발 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20064) | 2026-11-08 23:59 | 2026-10-27 18:00 |
-| 한화오션 | [\[경영지원\] 사외숙소 관리 경력사원 채용 \(육아휴직 대체, 계약직\)](https://recruit-hanwhaocean.com/ko/o/236045) | — | 2026-10-27 18:00 |
-| SK | [용인 부속의원 전문의\(응급의학과,가정의학과,안과\) 채용](https://www.skcareers.com/Recruit/Detail/R262204) | — | 2026-10-27 18:00 |
-| SK | [SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 \(네트워크/시스템/DB\)](https://www.skcareers.com/Recruit/Detail/R262344) | — | 2026-10-27 18:00 |
 | SK | [SK하이닉스 Cloud 구축 및 운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262346) | — | 2026-10-27 18:00 |

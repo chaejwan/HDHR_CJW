@@ -1,20 +1,31 @@
 {
- "at": "2026-12-07T07:00:48+00:00",
+ "at": "2026-12-07T09:00:52+00:00",
  "checked": 5,
- "new_total": 12,
+ "new_total": 4,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-08 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 19건 · 점검 1건). 12-08 08:00 에 보냅니다."
  },
- "alerts": [],
+ "alerts": [
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_url": "https://www.samsungcareers.com/hr/list.data",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "kind": "fingerprint",
+   "label": "공고 목록을 인식하지 못해 페이지 변경만 감시하고 있습니다",
+   "detail": "목록을 못 찾아 본문 변경만 감시 중입니다. 확인 방식이나 주소를 다시 지정해 주세요.",
+   "recovered": false
+  }
+ ],
  "pending": {
-  "items": 15,
-  "alerts": 0,
+  "items": 19,
+  "alerts": 1,
   "since": "2026-12-07T03:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47768334567",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47785661855",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,25 +33,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 45,
+   "item_count": 46,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "경력직 채용_재무팀",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
-     "date": "2026.12.10 17:00"
-    },
-    {
-     "title": "경력직 채용_지속가능전략팀(ESG 전문인력)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
-     "date": "2026.12.18 17:00"
-    },
-    {
-     "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
-     "date": "2026.12.21 15:00"
+     "title": "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279",
+     "date": "2026.12.16 23:59"
     }
    ]
   },
@@ -62,44 +63,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 142,
+   "item_count": 143,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "Automotive Process QA Manager",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262654",
+     "title": "Digital Twin Service 기획 및 Process 설계 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262653",
      "date": ""
     },
     {
-     "title": "이동통신 코어망 장비 개발 및 검증 전문가",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262629",
-     "date": ""
-    },
-    {
-     "title": "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262632",
-     "date": ""
-    },
-    {
-     "title": "유선 광통신 네트워크 설계 전문가",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262633",
-     "date": ""
-    },
-    {
-     "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262634",
-     "date": ""
-    },
-    {
-     "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262645",
-     "date": ""
-    },
-    {
-     "title": "SK에코플랜트 품질관리자 경력직(촉탁직) 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262651",
+     "title": "Digital Twin Physical AI 개발 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262655",
      "date": ""
     }
    ]
@@ -109,35 +85,30 @@
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "new",
-   "item_count": 88,
+   "status": "ok",
+   "item_count": 81,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[계약직] 작업환경측정 (울산공장)",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301",
-     "date": "20261221"
-    },
-    {
-     "title": "[계약직] 임상병리사(울산공장)",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
-     "date": "20261221"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "samsungcareers-com-hr",
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 7,
-   "method": "pattern",
+   "status": "changed",
+   "item_count": 0,
+   "method": "fingerprint",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "페이지 내용이 변경되었습니다 (목록 자동 인식 불가)",
+     "url": "https://www.samsungcareers.com/hr/list.data",
+     "date": ""
+    }
+   ]
   }
  ]
 }
