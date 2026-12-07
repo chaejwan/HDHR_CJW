@@ -2852,17 +2852,61 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20273",
      "date": "2026.12.20 23:59",
      "first_seen": "2026-12-04T07:00:46+00:00"
+    },
+    "d63617d779f211ff": {
+     "title": "경력직 채용_재무팀",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
+     "date": "2026.12.10 17:00",
+     "first_seen": "2026-12-07T07:00:37+00:00"
+    },
+    "11b85655bdd10352": {
+     "title": "경력직 채용_지속가능전략팀(ESG 전문인력)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
+     "date": "2026.12.18 17:00",
+     "first_seen": "2026-12-07T07:00:37+00:00"
+    },
+    "e35e4a84477e0bfb": {
+     "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
+     "date": "2026.12.21 15:00",
+     "first_seen": "2026-12-07T07:00:37+00:00"
     }
    },
-   "last_check": "2026-12-07T04:20:35+00:00",
-   "last_success": "2026-12-07T04:20:35+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-07T07:00:37+00:00",
+   "last_success": "2026-12-07T07:00:37+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 46,
-   "fingerprint": "6957234befa85724",
+   "item_count": 45,
+   "fingerprint": "26bc3bd435930ac0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T07:00:37+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "경력직 채용_재무팀",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
+       "date": "2026.12.10 17:00"
+      },
+      {
+       "title": "경력직 채용_지속가능전략팀(ESG 전문인력)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
+       "date": "2026.12.18 17:00"
+      },
+      {
+       "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
+       "date": "2026.12.21 15:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-07T04:20:35+00:00",
      "status": "ok",
@@ -3152,33 +3196,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T19:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 52,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
-    "[한화생명] 대체투자사업부 '국내 실물자산(부동산/인프라), 인수금융 투자 및 운용' 경력채용(과~차장급)",
-    "(주)한화 글로벌부문 ESH실 안전보건기획 팀장 채용",
-    "[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)",
-    "[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용"
+    "[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용",
+    "[한화투자증권] 경력 변호사 채용(차장급)",
+    "경력직 채용_RSP운용팀 (LDI 주식 운용)",
+    "[판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
+    "[판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-04T07:00:46+00:00"
+   "last_new_at": "2026-12-07T07:00:37+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7383,15 +7417,25 @@
      "first_seen": "2026-11-30T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-07T04:20:36+00:00",
-   "last_success": "2026-12-07T04:20:36+00:00",
+   "last_check": "2026-12-07T07:00:38+00:00",
+   "last_success": "2026-12-07T07:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 18,
-   "fingerprint": "54a6d38f314351bc",
+   "item_count": 17,
+   "fingerprint": "703a7141721d478b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T07:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-07T04:20:36+00:00",
      "status": "ok",
@@ -7681,23 +7725,13 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T19:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
     "[특수선사업부] 안전관리 분야 계약직 채용",
-    "[경영지원] 인사노무 관리(공인노무사) 경력사원 채용",
+    "[제조총괄] 안전팀 경력사원(계약직) 채용",
     "[경영지원] 외국인 근로자 정착 지원(계약직) 채용",
     "[경영지원] 근무/근태관리 (계약직) 채용",
     "[경영지원] 회계결산 경력사원 채용"
@@ -11922,17 +11956,105 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262649",
      "date": "",
      "first_seen": "2026-12-07T04:20:38+00:00"
+    },
+    "cf0711d5336dc49e": {
+     "title": "Automotive Process QA Manager",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262654",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
+    },
+    "4c9b04001d780f51": {
+     "title": "이동통신 코어망 장비 개발 및 검증 전문가",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262629",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
+    },
+    "f454344ade1048c1": {
+     "title": "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262632",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
+    },
+    "ae25e48bae16e9e0": {
+     "title": "유선 광통신 네트워크 설계 전문가",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262633",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
+    },
+    "d093d98493b99224": {
+     "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
+    },
+    "3e75d1c6423505a5": {
+     "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
+    },
+    "db50d39e9869fad8": {
+     "title": "SK에코플랜트 품질관리자 경력직(촉탁직) 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262651",
+     "date": "",
+     "first_seen": "2026-12-07T07:00:42+00:00"
     }
    },
-   "last_check": "2026-12-07T04:20:38+00:00",
-   "last_success": "2026-12-07T04:20:38+00:00",
+   "last_check": "2026-12-07T07:00:42+00:00",
+   "last_success": "2026-12-07T07:00:42+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 133,
-   "fingerprint": "79817546076b3995",
+   "item_count": 142,
+   "fingerprint": "2d083f939aa12014",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T07:00:42+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 7,
+     "item_count": 142,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Automotive Process QA Manager",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262654",
+       "date": ""
+      },
+      {
+       "title": "이동통신 코어망 장비 개발 및 검증 전문가",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262629",
+       "date": ""
+      },
+      {
+       "title": "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262632",
+       "date": ""
+      },
+      {
+       "title": "유선 광통신 네트워크 설계 전문가",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262633",
+       "date": ""
+      },
+      {
+       "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+       "date": ""
+      },
+      {
+       "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+       "date": ""
+      },
+      {
+       "title": "SK에코플랜트 품질관리자 경력직(촉탁직) 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262651",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-07T04:20:38+00:00",
      "status": "new",
@@ -12245,16 +12367,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T19:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 137,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12271,7 +12383,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-07T04:20:38+00:00"
+   "last_new_at": "2026-12-07T07:00:42+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -14602,17 +14714,50 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=98",
      "date": "20261218",
      "first_seen": "2026-12-06T23:00:47+00:00"
+    },
+    "4819ef16e4ff5b2a": {
+     "title": "[계약직] 작업환경측정 (울산공장)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301",
+     "date": "20261221",
+     "first_seen": "2026-12-07T07:00:43+00:00"
+    },
+    "02721d3f07d6a07b": {
+     "title": "[계약직] 임상병리사(울산공장)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
+     "date": "20261221",
+     "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-07T04:20:40+00:00",
-   "last_success": "2026-12-07T04:20:40+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-07T07:00:43+00:00",
+   "last_success": "2026-12-07T07:00:43+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 85,
-   "fingerprint": "5245755cca930998",
+   "item_count": 88,
+   "fingerprint": "b4f001a6a35b725e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T07:00:43+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 88,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] 작업환경측정 (울산공장)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301",
+       "date": "20261221"
+      },
+      {
+       "title": "[계약직] 임상병리사(울산공장)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
+       "date": "20261221"
+      }
+     ]
+    },
     {
      "at": "2026-12-07T04:20:40+00:00",
      "status": "ok",
@@ -14908,16 +15053,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T19:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 88,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -14934,7 +15069,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-06T23:00:47+00:00"
+   "last_new_at": "2026-12-07T07:00:43+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -15701,8 +15836,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-07T04:20:42+00:00",
-   "last_success": "2026-12-07T04:20:42+00:00",
+   "last_check": "2026-12-07T07:00:46+00:00",
+   "last_success": "2026-12-07T07:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -15710,6 +15845,16 @@
    "fingerprint": "8d7e90cfd5f359ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-07T07:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 7,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-07T04:20:42+00:00",
      "status": "ok",
@@ -15999,16 +16144,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-04T19:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16056,6 +16191,114 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262649",
     "date": "",
     "found_at": "2026-12-07T04:20:43+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "경력직 채용_재무팀",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
+    "date": "2026.12.10 17:00",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "경력직 채용_지속가능전략팀(ESG 전문인력)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
+    "date": "2026.12.18 17:00",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
+    "date": "2026.12.21 15:00",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Automotive Process QA Manager",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262654",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "이동통신 코어망 장비 개발 및 검증 전문가",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262629",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262632",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "유선 광통신 네트워크 설계 전문가",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262633",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK에코플랜트 품질관리자 경력직(촉탁직) 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262651",
+    "date": "",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 작업환경측정 (울산공장)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301",
+    "date": "20261221",
+    "found_at": "2026-12-07T07:00:48+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 임상병리사(울산공장)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
+    "date": "20261221",
+    "found_at": "2026-12-07T07:00:48+00:00"
    }
   ],
   "alerts": [],
@@ -16063,114 +16306,6 @@
   "last_sent": "2026-12-06T23:00:54+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK케미칼] 청주공장 의약품 생산공정 운영·관리 담당자 신입(전환형 인턴) 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262352",
-   "date": "",
-   "found_at": "2026-10-26T11:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화솔루션 인사이트 PLS사업부 테라피스트 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20058",
-   "date": "2026.11.09 17:00",
-   "found_at": "2026-10-26T13:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "통계 업무 담당자",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262350",
-   "date": "",
-   "found_at": "2026-10-26T15:00:52+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "파운데이션 모델 데이터 관련 업무 담당자",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262354",
-   "date": "",
-   "found_at": "2026-10-27T05:00:47+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK네트웍스서비스] 2026년 10~11월 Solution CIC 사업기획 담당자 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262356",
-   "date": "",
-   "found_at": "2026-10-27T05:00:47+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "화이트해킹/침투테스트 분야 전문가 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262308",
-   "date": "",
-   "found_at": "2026-10-27T05:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "구매/물류 시스템 PI 담당자 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20065",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-27T07:00:50+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "구매/물류 시스템 구축 담당자 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20013",
-   "date": "2026.11.01 23:59",
-   "found_at": "2026-10-27T07:00:50+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화솔루션 재무실 금융팀 경력채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20067",
-   "date": "2026.11.10 10:00",
-   "found_at": "2026-10-27T07:00:50+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화솔루션 재무실 세무회계팀 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20068",
-   "date": "2026.11.10 17:00",
-   "found_at": "2026-10-27T07:00:50+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "2026년 한국넥슬렌(KNC) 연구소 연구실험원 채용 (계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262355",
-   "date": "",
-   "found_at": "2026-10-27T07:00:50+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "제조 AI 기반 이미지 분류 플랫폼 Application PL 및 ML 엔지니어 영입 (계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262252",
-   "date": "",
-   "found_at": "2026-10-27T07:00:50+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -20562,6 +20697,114 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262649",
    "date": "",
    "found_at": "2026-12-07T04:20:43+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "경력직 채용_재무팀",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
+   "date": "2026.12.10 17:00",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "경력직 채용_지속가능전략팀(ESG 전문인력)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
+   "date": "2026.12.18 17:00",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
+   "date": "2026.12.21 15:00",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Automotive Process QA Manager",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262654",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "이동통신 코어망 장비 개발 및 검증 전문가",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262629",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262632",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "유선 광통신 네트워크 설계 전문가",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262633",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262634",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262645",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK에코플랜트 품질관리자 경력직(촉탁직) 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262651",
+   "date": "",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 작업환경측정 (울산공장)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301",
+   "date": "20261221",
+   "found_at": "2026-12-07T07:00:48+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 임상병리사(울산공장)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
+   "date": "20261221",
+   "found_at": "2026-12-07T07:00:48+00:00"
   }
  ]
 }

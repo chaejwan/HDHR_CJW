@@ -2,14 +2,26 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-07 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-07 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 244 · 한화 152 · 현대자동차 75 · 삼성 24 · 한화오션 5
+SK 244 · 한화 150 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [경력직 채용\_재무팀](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276) | 2026-12-10 17:00 | 2026-12-07 16:00 |
+| 한화 | [경력직 채용\_지속가능전략팀\(ESG 전문인력\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277) | 2026-12-18 17:00 | 2026-12-07 16:00 |
+| 한화 | [\[한화투자증권\] 디지털 자산관리\(고액자산가 자산관리\) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275) | 2026-12-21 15:00 | 2026-12-07 16:00 |
+| SK | [Automotive Process QA Manager](https://www.skcareers.com/Recruit/Detail/R262654) | — | 2026-12-07 16:00 |
+| SK | [이동통신 코어망 장비 개발 및 검증 전문가](https://www.skcareers.com/Recruit/Detail/R262629) | — | 2026-12-07 16:00 |
+| SK | [위치 기반 모바일 앱 및 DK\(Android\) 개발 전문가](https://www.skcareers.com/Recruit/Detail/R262632) | — | 2026-12-07 16:00 |
+| SK | [유선 광통신 네트워크 설계 전문가](https://www.skcareers.com/Recruit/Detail/R262633) | — | 2026-12-07 16:00 |
+| SK | [대용량 위치 데이터 플랫폼\(백엔드 및 데이터 인프라\) 개발 전문가](https://www.skcareers.com/Recruit/Detail/R262634) | — | 2026-12-07 16:00 |
+| SK | [통신망 보안 진단 및 취약점 분석/대응 전문가](https://www.skcareers.com/Recruit/Detail/R262645) | — | 2026-12-07 16:00 |
+| SK | [SK에코플랜트 품질관리자 경력직\(촉탁직\) 영입](https://www.skcareers.com/Recruit/Detail/R262651) | — | 2026-12-07 16:00 |
+| 현대자동차 | [\[계약직\] 작업환경측정 \(울산공장\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301) | 2026-12-21 | 2026-12-07 16:00 |
+| 현대자동차 | [\[계약직\] 임상병리사\(울산공장\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300) | 2026-12-21 | 2026-12-07 16:00 |
 | SK | [반도체 MES 자동화·고도화 프로젝트 관리 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262649) | — | 2026-12-07 13:20 |
 | SK | [AI/DT Engineer 경력채용](https://www.skcareers.com/Recruit/Detail/R262588) | — | 2026-12-07 12:00 |
 | SK | [Data Scientist 경력채용](https://www.skcareers.com/Recruit/Detail/R262583) | — | 2026-12-07 12:00 |
@@ -498,15 +510,3 @@ SK 244 · 한화 152 · 현대자동차 75 · 삼성 24 · 한화오션 5
 | SK | [용인 부속의원 전문의\(응급의학과,가정의학과,안과\) 채용](https://www.skcareers.com/Recruit/Detail/R262204) | — | 2026-10-27 18:00 |
 | SK | [SK하이닉스 데이터센터 및 인프라 구축 전문가 영입 \(네트워크/시스템/DB\)](https://www.skcareers.com/Recruit/Detail/R262344) | — | 2026-10-27 18:00 |
 | SK | [SK하이닉스 Cloud 구축 및 운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262346) | — | 2026-10-27 18:00 |
-| 한화 | [구매/물류 시스템 PI 담당자 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20065) | 2026-11-01 23:59 | 2026-10-27 16:00 |
-| 한화 | [구매/물류 시스템 구축 담당자 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20013) | 2026-11-01 23:59 | 2026-10-27 16:00 |
-| 한화 | [한화솔루션 재무실 금융팀 경력채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20067) | 2026-11-10 10:00 | 2026-10-27 16:00 |
-| 한화 | [한화솔루션 재무실 세무회계팀 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20068) | 2026-11-10 17:00 | 2026-10-27 16:00 |
-| SK | [2026년 한국넥슬렌\(KNC\) 연구소 연구실험원 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262355) | — | 2026-10-27 16:00 |
-| SK | [제조 AI 기반 이미지 분류 플랫폼 Application PL 및 ML 엔지니어 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262252) | — | 2026-10-27 16:00 |
-| SK | [파운데이션 모델 데이터 관련 업무 담당자](https://www.skcareers.com/Recruit/Detail/R262354) | — | 2026-10-27 14:00 |
-| SK | [\[SK네트웍스서비스\] 2026년 10\~11월 Solution CIC 사업기획 담당자 채용](https://www.skcareers.com/Recruit/Detail/R262356) | — | 2026-10-27 14:00 |
-| SK | [화이트해킹/침투테스트 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262308) | — | 2026-10-27 14:00 |
-| SK | [통계 업무 담당자](https://www.skcareers.com/Recruit/Detail/R262350) | — | 2026-10-27 00:00 |
-| 한화 | [한화솔루션 인사이트 PLS사업부 테라피스트 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20058) | 2026-11-09 17:00 | 2026-10-26 22:00 |
-| SK | [\[SK케미칼\] 청주공장 의약품 생산공정 운영·관리 담당자 신입\(전환형 인턴\) 모집](https://www.skcareers.com/Recruit/Detail/R262352) | — | 2026-10-26 20:00 |
