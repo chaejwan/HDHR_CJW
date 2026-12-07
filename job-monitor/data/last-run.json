@@ -1,49 +1,32 @@
 {
- "at": "2026-12-07T09:00:52+00:00",
+ "at": "2026-12-07T11:00:57+00:00",
  "checked": 5,
- "new_total": 4,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
   "skipped": "모아 두는 중입니다 (새 공고 19건 · 점검 1건). 12-08 08:00 에 보냅니다."
  },
- "alerts": [
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_url": "https://www.samsungcareers.com/hr/list.data",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "kind": "fingerprint",
-   "label": "공고 목록을 인식하지 못해 페이지 변경만 감시하고 있습니다",
-   "detail": "목록을 못 찾아 본문 변경만 감시 중입니다. 확인 방식이나 주소를 다시 지정해 주세요.",
-   "recovered": false
-  }
- ],
+ "alerts": [],
  "pending": {
   "items": 19,
   "alerts": 1,
   "since": "2026-12-07T03:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47785661855",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47805751439",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 46,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279",
-     "date": "2026.12.16 23:59"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -62,23 +45,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 143,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "Digital Twin Service 기획 및 Process 설계 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262653",
-     "date": ""
-    },
-    {
-     "title": "Digital Twin Physical AI 개발 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262655",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
@@ -97,18 +69,12 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "changed",
+   "status": "ok",
    "item_count": 0,
    "method": "fingerprint",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "페이지 내용이 변경되었습니다 (목록 자동 인식 불가)",
-     "url": "https://www.samsungcareers.com/hr/list.data",
-     "date": ""
-    }
-   ]
+   "new_items": []
   }
  ]
 }
