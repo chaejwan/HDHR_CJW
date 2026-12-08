@@ -1,20 +1,20 @@
 {
- "at": "2026-12-08T07:00:46+00:00",
+ "at": "2026-12-08T08:18:55+00:00",
  "checked": 5,
  "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 6건 · 점검 0건). 12-09 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 9건 · 점검 0건). 12-09 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 6,
+  "items": 9,
   "alerts": 0,
   "since": "2026-12-08T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48006918025",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48018361284",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,15 +22,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 45,
+   "item_count": 46,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "(주)한화보은사업장 전문직(생산) 계약직 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20282",
-     "date": "2026.12.20 23:59"
+     "title": "[한화오션에코텍] 공정관리 경력사원 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20283",
+     "date": "2027.01.31 23:59"
     }
    ]
   },
@@ -52,19 +52,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 139,
+   "item_count": 140,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "개발 Project Manager - TMAP AUTO 개발 프로젝트 리딩",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262671",
+     "title": "[SK인텔릭스] Data Scientist(데이터 분석/AI 모델링) 경력 인재 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262673",
      "date": ""
     },
     {
-     "title": "제조 AI·MES 분야 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262657",
+     "title": "SK에코플랜트 외국어 가능 안전관리자 경력직(촉탁직) 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262658",
      "date": ""
     }
    ]

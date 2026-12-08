@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-08 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-08 17:18** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
@@ -10,6 +10,9 @@ SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화오션에코텍\] 공정관리 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20283) | 2027-01-31 23:59 | 2026-12-08 17:18 |
+| SK | [\[SK인텔릭스\] Data Scientist\(데이터 분석/AI 모델링\) 경력 인재 채용](https://www.skcareers.com/Recruit/Detail/R262673) | — | 2026-12-08 17:18 |
+| SK | [SK에코플랜트 외국어 가능 안전관리자 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262658) | — | 2026-12-08 17:18 |
 | 한화 | [\(주\)한화보은사업장 전문직\(생산\) 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20282) | 2026-12-20 23:59 | 2026-12-08 16:00 |
 | SK | [개발 Project Manager - TMAP AUTO 개발 프로젝트 리딩](https://www.skcareers.com/Recruit/Detail/R262671) | — | 2026-12-08 16:00 |
 | SK | [제조 AI·MES 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262657) | — | 2026-12-08 16:00 |
@@ -505,8 +508,5 @@ SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 | SK | [SK키파운드리 정보보안 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262372) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 Marketing 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262373) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 안전관리 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262378) | — | 2026-10-29 00:00 |
-| 한화 | [한화솔루션 연구소 연구지원직\(계약직\) 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20072) | 2026-11-11 15:00 | 2026-10-28 16:00 |
-| SK | [\[SK에어코어\] 프로젝트 관리 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262376) | — | 2026-10-28 16:00 |
 | SK | [\[SK인텔릭스\] 데이터 분석 체험형 인턴 채용](https://www.skcareers.com/Recruit/Detail/R262377) | — | 2026-10-28 16:00 |
 | SK | [AI Solutions Engineer 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262374) | — | 2026-10-28 16:00 |
-| SK | [구매 시스템 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262375) | — | 2026-10-28 14:00 |
