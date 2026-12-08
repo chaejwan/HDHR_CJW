@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-08 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-08 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 245 · 한화 149 · 현대자동차 77 · 삼성 25 · 한화오션 4
 
@@ -10,6 +10,7 @@ SK 245 · 한화 149 · 현대자동차 77 · 삼성 25 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Application 구축/운영 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262662) | — | 2026-12-08 14:00 |
 | SK | [미국 인디애나 반도체 제조시스템\(MES\) 개발 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262661) | — | 2026-12-08 12:00 |
 | SK | [SK에코플랜트 중국어 가능 안전관리자 촉탁직 채용](https://www.skcareers.com/Recruit/Detail/R262658) | — | 2026-12-08 10:00 |
 | 한화 | [\[한화모멘텀㈜\] 특허 및 지식재산\(IP\) 관리 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279) | 2026-12-16 23:59 | 2026-12-07 18:00 |
@@ -508,5 +509,4 @@ SK 245 · 한화 149 · 현대자동차 77 · 삼성 25 · 한화오션 4
 | 한화 | [\[판교R\&D센터\] Perovskite 탠덤 태양전지 신뢰성 연구개발\(열화분석\) 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20074) | 2026-11-15 23:59 | 2026-10-28 14:00 |
 | 한화 | [\[판교R\&D센터\] 모듈 소재/부품 개발 엔지니어 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20073) | 2026-11-15 23:59 | 2026-10-28 14:00 |
 | SK | [구매 시스템 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262375) | — | 2026-10-28 14:00 |
-| SK | [전사 통합 Image 솔루션 제공 플랫폼 Application PL 및 ML 엔지니어 모집 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262252) | — | 2026-10-28 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23386) | 2026-10-28 \~ 2026-11-10 | 2026-10-28 10:00 |
