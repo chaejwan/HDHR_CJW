@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T13:00:56+00:00",
+ "at": "2026-12-08T15:00:54+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
@@ -14,7 +14,7 @@
   "since": "2026-12-08T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48065519458",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48088237424",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,7 +46,7 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "ok",
-   "item_count": 141,
+   "item_count": 140,
    "method": "json",
    "note": "",
    "error": "",
@@ -58,7 +58,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 77,
+   "item_count": 76,
    "method": "json",
    "note": "",
    "error": "",
