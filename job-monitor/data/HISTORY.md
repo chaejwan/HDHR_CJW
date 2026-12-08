@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-08 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-08 20:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
@@ -10,6 +10,7 @@ SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[신입\] SK바이오텍 설비관리 운전원 신입사원 모집](https://www.skcareers.com/Recruit/Detail/R262676) | — | 2026-12-08 20:00 |
 | 한화 | [\[한화오션에코텍\] 공정관리 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20283) | 2027-01-31 23:59 | 2026-12-08 17:18 |
 | SK | [\[SK인텔릭스\] Data Scientist\(데이터 분석/AI 모델링\) 경력 인재 채용](https://www.skcareers.com/Recruit/Detail/R262673) | — | 2026-12-08 17:18 |
 | SK | [SK에코플랜트 외국어 가능 안전관리자 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262658) | — | 2026-12-08 17:18 |
@@ -508,5 +509,4 @@ SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 | SK | [SK키파운드리 정보보안 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262372) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 Marketing 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262373) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 안전관리 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262378) | — | 2026-10-29 00:00 |
-| SK | [\[SK인텔릭스\] 데이터 분석 체험형 인턴 채용](https://www.skcareers.com/Recruit/Detail/R262377) | — | 2026-10-28 16:00 |
 | SK | [AI Solutions Engineer 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262374) | — | 2026-10-28 16:00 |
