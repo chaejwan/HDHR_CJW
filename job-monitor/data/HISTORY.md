@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-08 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-08 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 244 · 한화 150 · 현대자동차 77 · 삼성 25 · 한화오션 4
+SK 245 · 한화 149 · 현대자동차 77 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [미국 인디애나 반도체 제조시스템\(MES\) 개발 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262661) | — | 2026-12-08 12:00 |
 | SK | [SK에코플랜트 중국어 가능 안전관리자 촉탁직 채용](https://www.skcareers.com/Recruit/Detail/R262658) | — | 2026-12-08 10:00 |
 | 한화 | [\[한화모멘텀㈜\] 특허 및 지식재산\(IP\) 관리 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279) | 2026-12-16 23:59 | 2026-12-07 18:00 |
 | SK | [Digital Twin Service 기획 및 Process 설계 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262653) | — | 2026-12-07 18:00 |
@@ -509,4 +510,3 @@ SK 244 · 한화 150 · 현대자동차 77 · 삼성 25 · 한화오션 4
 | SK | [구매 시스템 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262375) | — | 2026-10-28 14:00 |
 | SK | [전사 통합 Image 솔루션 제공 플랫폼 Application PL 및 ML 엔지니어 모집 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262252) | — | 2026-10-28 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23386) | 2026-10-28 \~ 2026-11-10 | 2026-10-28 10:00 |
-| 한화 | [한화시스템 구미사업장 소방/화약류 안전관리자 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20071) | 2026-11-15 23:59 | 2026-10-28 00:00 |

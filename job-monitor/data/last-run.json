@@ -1,20 +1,20 @@
 {
- "at": "2026-12-08T01:00:49+00:00",
+ "at": "2026-12-08T03:00:54+00:00",
  "checked": 5,
  "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 1건 · 점검 0건). 12-09 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 12-09 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 1,
+  "items": 2,
   "alerts": 0,
   "since": "2026-12-08T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47958822881",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/47975366764",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,14 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 136,
+   "item_count": 137,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "SK에코플랜트 중국어 가능 안전관리자 촉탁직 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262658",
+     "title": "미국 인디애나 반도체 제조시스템(MES) 개발 전문가 영입 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262661",
      "date": ""
     }
    ]
