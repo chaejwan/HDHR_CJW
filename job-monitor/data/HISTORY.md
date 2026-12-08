@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-08 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-08 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 245 · 한화 149 · 현대자동차 77 · 삼성 25 · 한화오션 4
+SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\(주\)한화보은사업장 전문직\(생산\) 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20282) | 2026-12-20 23:59 | 2026-12-08 16:00 |
+| SK | [개발 Project Manager - TMAP AUTO 개발 프로젝트 리딩](https://www.skcareers.com/Recruit/Detail/R262671) | — | 2026-12-08 16:00 |
+| SK | [제조 AI·MES 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262657) | — | 2026-12-08 16:00 |
 | SK | [Application 구축/운영 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262662) | — | 2026-12-08 14:00 |
 | SK | [미국 인디애나 반도체 제조시스템\(MES\) 개발 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262661) | — | 2026-12-08 12:00 |
 | SK | [SK에코플랜트 중국어 가능 안전관리자 촉탁직 채용](https://www.skcareers.com/Recruit/Detail/R262658) | — | 2026-12-08 10:00 |
@@ -506,7 +509,4 @@ SK 245 · 한화 149 · 현대자동차 77 · 삼성 25 · 한화오션 4
 | SK | [\[SK에어코어\] 프로젝트 관리 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262376) | — | 2026-10-28 16:00 |
 | SK | [\[SK인텔릭스\] 데이터 분석 체험형 인턴 채용](https://www.skcareers.com/Recruit/Detail/R262377) | — | 2026-10-28 16:00 |
 | SK | [AI Solutions Engineer 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262374) | — | 2026-10-28 16:00 |
-| 한화 | [\[판교R\&D센터\] Perovskite 탠덤 태양전지 신뢰성 연구개발\(열화분석\) 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20074) | 2026-11-15 23:59 | 2026-10-28 14:00 |
-| 한화 | [\[판교R\&D센터\] 모듈 소재/부품 개발 엔지니어 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20073) | 2026-11-15 23:59 | 2026-10-28 14:00 |
 | SK | [구매 시스템 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262375) | — | 2026-10-28 14:00 |
-| 삼성 | [삼성E\&A 경력사원 채용\(연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23386) | 2026-10-28 \~ 2026-11-10 | 2026-10-28 10:00 |
