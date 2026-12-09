@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-09 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-09 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
+SK 251 · 한화 144 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [이천공장 ASU 오퍼레이터 교대조](https://www.skcareers.com/Recruit/Detail/R262681) | — | 2026-12-09 14:00 |
+| SK | [청주공장 Project 안전 담당](https://www.skcareers.com/Recruit/Detail/R262683) | — | 2026-12-09 14:00 |
+| SK | [용인 Project 안전 담당](https://www.skcareers.com/Recruit/Detail/R262684) | — | 2026-12-09 14:00 |
+| SK | [제조 에너지/화학 계열 AI/DT 과제수행 및 시스템 운영 담당자 영입 \(울산 근무, 계약직\)](https://www.skcareers.com/Recruit/Detail/R262660) | — | 2026-12-09 14:00 |
 | SK | [구매 지원 담당자 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262679) | — | 2026-12-09 12:00 |
 | SK | [\[신입\] SK바이오텍 설비관리 운전원 신입사원 모집](https://www.skcareers.com/Recruit/Detail/R262676) | — | 2026-12-08 20:00 |
 | 한화 | [\[한화오션에코텍\] 공정관리 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20283) | 2027-01-31 23:59 | 2026-12-08 17:18 |
@@ -492,10 +496,6 @@ SK 247 · 한화 148 · 현대자동차 77 · 삼성 24 · 한화오션 4
 | SK | [건강관리실 간호사, 심리상담사 계약직 채용](https://www.skcareers.com/Recruit/Detail/R262380) | — | 2026-10-29 11:31 |
 | SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Junior\)](https://www.skcareers.com/Recruit/Detail/R262382) | — | 2026-10-29 11:31 |
 | SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Senior\)](https://www.skcareers.com/Recruit/Detail/R262383) | — | 2026-10-29 11:31 |
-| 한화 | [한화시스템 통합방공체계 부문 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20079) | 2026-11-15 23:59 | 2026-10-29 00:00 |
-| 한화 | [한화시스템 MRO 전략기획 분야 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20078) | 2026-11-22 23:59 | 2026-10-29 00:00 |
-| 한화 | [한화시스템 MRO사업부 IPS Engineer / Data Analyst 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20077) | 2026-11-22 23:59 | 2026-10-29 00:00 |
-| 한화 | [한화시스템 협력사 구매 관리 담당 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20076) | 2026-11-22 23:59 | 2026-10-29 00:00 |
 | 한화 | [한화시스템 정보보호/해외수출보안 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20075) | 2026-11-22 23:59 | 2026-10-29 00:00 |
 | SK | [SK키파운드리 미래기술\(R\&D\) Engineer 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262357) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 미래기술\(R\&D\) Engineer 분야 박사 신입 채용](https://www.skcareers.com/Recruit/Detail/R262358) | — | 2026-10-29 00:00 |

@@ -1,20 +1,20 @@
 {
- "at": "2026-12-09T03:00:51+00:00",
+ "at": "2026-12-09T05:00:53+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 4,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 1건 · 점검 0건). 12-10 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 0건). 12-10 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 1,
+  "items": 5,
   "alerts": 0,
   "since": "2026-12-09T03:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48217537933",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48232707836",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,14 +46,29 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 140,
+   "item_count": 144,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "구매 지원 담당자 (계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262679",
+     "title": "이천공장 ASU 오퍼레이터 교대조",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262681",
+     "date": ""
+    },
+    {
+     "title": "청주공장 Project 안전 담당",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262683",
+     "date": ""
+    },
+    {
+     "title": "용인 Project 안전 담당",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262684",
+     "date": ""
+    },
+    {
+     "title": "제조 에너지/화학 계열 AI/DT 과제수행 및 시스템 운영 담당자 영입 (울산 근무, 계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262660",
      "date": ""
     }
    ]
