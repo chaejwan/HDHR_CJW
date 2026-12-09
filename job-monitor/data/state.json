@@ -2908,8 +2908,8 @@
      "first_seen": "2026-12-09T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-09T21:00:43+00:00",
-   "last_success": "2026-12-09T21:00:43+00:00",
+   "last_check": "2026-12-09T23:00:44+00:00",
+   "last_success": "2026-12-09T23:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2917,6 +2917,16 @@
    "fingerprint": "ed0ff106d6a6b9db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T23:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T21:00:43+00:00",
      "status": "ok",
@@ -3228,16 +3238,6 @@
     },
     {
      "at": "2026-12-07T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 46,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T11:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7472,8 +7472,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-09T21:00:44+00:00",
-   "last_success": "2026-12-09T21:00:44+00:00",
+   "last_check": "2026-12-09T23:00:45+00:00",
+   "last_success": "2026-12-09T23:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7481,6 +7481,16 @@
    "fingerprint": "52c4e61000b6412b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T23:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T21:00:44+00:00",
      "status": "ok",
@@ -7769,16 +7779,6 @@
     },
     {
      "at": "2026-12-07T13:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T11:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12241,8 +12241,8 @@
      "first_seen": "2026-12-09T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-09T21:00:48+00:00",
-   "last_success": "2026-12-09T21:00:48+00:00",
+   "last_check": "2026-12-09T23:00:54+00:00",
+   "last_success": "2026-12-09T23:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12250,6 +12250,16 @@
    "fingerprint": "275027a990c3a840",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T23:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 153,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T21:00:48+00:00",
      "status": "ok",
@@ -12683,16 +12693,6 @@
     },
     {
      "at": "2026-12-07T13:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 143,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T11:00:52+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15061,15 +15061,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-09T21:00:49+00:00",
-   "last_success": "2026-12-09T21:00:49+00:00",
+   "last_check": "2026-12-09T23:00:56+00:00",
+   "last_success": "2026-12-09T23:00:56+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 78,
-   "fingerprint": "21385ac4f6c4d58d",
+   "fingerprint": "615c51d5e1105f10",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T23:00:56+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 78,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T21:00:49+00:00",
      "status": "ok",
@@ -15352,16 +15362,6 @@
     },
     {
      "at": "2026-12-07T13:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 81,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T11:00:54+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16152,8 +16152,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-09T21:00:51+00:00",
-   "last_success": "2026-12-09T21:00:51+00:00",
+   "last_check": "2026-12-09T23:00:58+00:00",
+   "last_success": "2026-12-09T23:00:58+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "fingerprint",
@@ -16161,6 +16161,16 @@
    "fingerprint": "db3b17610d460fed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T23:00:58+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T21:00:51+00:00",
      "status": "ok",
@@ -16450,16 +16460,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T11:00:56+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16474,227 +16474,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "구매 지원 담당자 (계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262679",
-    "date": "",
-    "found_at": "2026-12-09T03:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "이천공장 ASU 오퍼레이터 교대조",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262681",
-    "date": "",
-    "found_at": "2026-12-09T05:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "청주공장 Project 안전 담당",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262683",
-    "date": "",
-    "found_at": "2026-12-09T05:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "용인 Project 안전 담당",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262684",
-    "date": "",
-    "found_at": "2026-12-09T05:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "제조 에너지/화학 계열 AI/DT 과제수행 및 시스템 운영 담당자 영입 (울산 근무, 계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262660",
-    "date": "",
-    "found_at": "2026-12-09T05:00:53+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[공고연장][판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251",
-    "date": "2026.12.13 23:59",
-    "found_at": "2026-12-09T07:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[공고연장][판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250",
-    "date": "2026.12.13 23:59",
-    "found_at": "2026-12-09T07:00:51+00:00"
-   },
-   {
-    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
-    "site_name": "한화오션",
-    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
-    "title": "[경영지원] 근무/근태관리 사무직 채용",
-    "url": "https://recruit-hanwhaocean.com/ko/o/247903",
-    "date": "",
-    "found_at": "2026-12-09T07:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 System평가팀 기술감독직 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262688",
-    "date": "",
-    "found_at": "2026-12-09T07:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK인텔릭스] 정수기/공기청정기 설계 경력 인재 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262687",
-    "date": "",
-    "found_at": "2026-12-09T07:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "경력직 채용_지속가능전략팀 (ESG 전문인력)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
-    "date": "2026.12.18 17:00",
-    "found_at": "2026-12-09T09:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "용인 부속의원 전문의(안과) 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262691",
-    "date": "",
-    "found_at": "2026-12-09T13:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262692",
-    "date": "",
-    "found_at": "2026-12-09T13:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 기계배관 설계/시공감독",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262693",
-    "date": "",
-    "found_at": "2026-12-09T13:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262694",
-    "date": "",
-    "found_at": "2026-12-09T13:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262695",
-    "date": "",
-    "found_at": "2026-12-09T13:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 기계설비 현장 시공관리(계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262696",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 배관 현장 시공관리(계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262697",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 전기·계장(E&I) 현장 시공관리(계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262698",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 전기설계 및 엔지니어링",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262699",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 토목·건축·구조 설계 및 엔지니어링(계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262700",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 산업가스 플랜트 토목·건축·구조(CAS) 현장 시공관리(계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262701",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 프로젝트 관리 (계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262702",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어코어] 토목건축 엔지니어",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262703",
-    "date": "",
-    "found_at": "2026-12-09T15:00:51+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-09T03:00:51+00:00",
-  "last_sent": "2026-12-08T23:00:57+00:00"
+  "since": "",
+  "last_sent": "2026-12-09T23:01:02+00:00"
  },
  "archive": [
   {
