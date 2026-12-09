@@ -1,7 +1,7 @@
 {
- "at": "2026-12-09T15:00:51+00:00",
+ "at": "2026-12-09T17:00:57+00:00",
  "checked": 5,
- "new_total": 8,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,7 +14,7 @@
   "since": "2026-12-09T03:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48330869979",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48356236708",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,53 +45,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 153,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[SK에어코어] 산업가스 플랜트 기계설비 현장 시공관리(계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262696",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 산업가스 플랜트 배관 현장 시공관리(계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262697",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 산업가스 플랜트 전기·계장(E&I) 현장 시공관리(계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262698",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 산업가스 플랜트 전기설계 및 엔지니어링",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262699",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 산업가스 플랜트 토목·건축·구조 설계 및 엔지니어링(계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262700",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 산업가스 플랜트 토목·건축·구조(CAS) 현장 시공관리(계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262701",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 프로젝트 관리 (계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262702",
-     "date": ""
-    },
-    {
-     "title": "[SK에어코어] 토목건축 엔지니어",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262703",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
