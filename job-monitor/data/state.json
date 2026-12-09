@@ -2908,15 +2908,25 @@
      "first_seen": "2026-12-09T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-09T09:00:44+00:00",
+   "last_check": "2026-12-09T11:00:49+00:00",
    "last_success": "2026-12-09T09:00:44+00:00",
-   "last_status": "new",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 44,
    "fingerprint": "ed0ff106d6a6b9db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T11:00:49+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T09:00:44+00:00",
      "status": "new",
@@ -3257,20 +3267,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-06T23:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 47,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "경력직 채용_재무팀",
     "[한화생명]Media&Marketing실 'PLUS 미디어 콘텐츠 마케터' 경력채용",
@@ -7494,8 +7494,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-09T09:00:45+00:00",
-   "last_success": "2026-12-09T09:00:45+00:00",
+   "last_check": "2026-12-09T11:03:15+00:00",
+   "last_success": "2026-12-09T11:03:15+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7503,6 +7503,16 @@
    "fingerprint": "e745c0ac632f612d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T11:03:15+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T09:00:45+00:00",
      "status": "ok",
@@ -7791,16 +7801,6 @@
     },
     {
      "at": "2026-12-07T01:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-06T23:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12185,8 +12185,8 @@
      "first_seen": "2026-12-09T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-09T09:00:49+00:00",
-   "last_success": "2026-12-09T09:00:49+00:00",
+   "last_check": "2026-12-09T11:03:17+00:00",
+   "last_success": "2026-12-09T11:03:17+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12194,6 +12194,16 @@
    "fingerprint": "342406339dd8b98f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T11:03:17+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 146,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T09:00:49+00:00",
      "status": "ok",
@@ -12624,16 +12634,6 @@
     },
     {
      "at": "2026-12-07T01:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 130,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-06T23:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15002,8 +15002,8 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-09T09:00:50+00:00",
-   "last_success": "2026-12-09T09:00:50+00:00",
+   "last_check": "2026-12-09T11:03:18+00:00",
+   "last_success": "2026-12-09T11:03:18+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15011,6 +15011,16 @@
    "fingerprint": "f6c6a5953e957bc6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T11:03:18+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 79,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T09:00:50+00:00",
      "status": "ok",
@@ -15311,22 +15321,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-06T23:00:47+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 85,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[아르바이트] 연말정산 사무보조 (아산공장)",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=98",
-       "date": "20261218"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -16110,8 +16104,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-09T09:00:52+00:00",
-   "last_success": "2026-12-09T09:00:52+00:00",
+   "last_check": "2026-12-09T11:03:21+00:00",
+   "last_success": "2026-12-09T11:03:21+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "fingerprint",
@@ -16119,6 +16113,16 @@
    "fingerprint": "db3b17610d460fed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T11:03:21+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T09:00:52+00:00",
      "status": "ok",
@@ -16407,16 +16411,6 @@
     },
     {
      "at": "2026-12-07T01:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-06T23:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
