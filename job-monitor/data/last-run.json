@@ -1,20 +1,20 @@
 {
- "at": "2026-12-09T01:00:51+00:00",
+ "at": "2026-12-09T03:00:51+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 1건 · 점검 0건). 12-10 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 1,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-09T03:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48201063642",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48217537933",
  "results": [
   {
    "site_id": "hanwhain",
@@ -34,7 +34,7 @@
    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
    "status": "ok",
-   "item_count": 17,
+   "item_count": 16,
    "method": "pattern",
    "note": "",
    "error": "",
@@ -45,12 +45,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
+   "status": "new",
    "item_count": 140,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "구매 지원 담당자 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262679",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
