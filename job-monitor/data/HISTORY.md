@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-09 16:44** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-09 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 249 · 한화 145 · 현대자동차 77 · 삼성 24 · 한화오션 5
+SK 248 · 한화 146 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [경력직 채용\_지속가능전략팀 \(ESG 전문인력\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277) | 2026-12-18 17:00 | 2026-12-09 18:00 |
 | 한화 | [\[공고연장\]\[판교R\&D센터\] 우주용 태양광 어레이\(PVA\) 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251) | 2026-12-13 23:59 | 2026-12-09 16:00 |
 | 한화 | [\[공고연장\]\[판교R\&D센터\] 우주용 태양전지 CIC/SCA 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250) | 2026-12-13 23:59 | 2026-12-09 16:00 |
 | 한화오션 | [\[경영지원\] 근무/근태관리 사무직 채용](https://recruit-hanwhaocean.com/ko/o/247903) | — | 2026-12-09 16:00 |
@@ -501,7 +502,6 @@ SK 249 · 한화 145 · 현대자동차 77 · 삼성 24 · 한화오션 5
 | SK | [건강관리실 간호사, 심리상담사 계약직 채용](https://www.skcareers.com/Recruit/Detail/R262380) | — | 2026-10-29 11:31 |
 | SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Junior\)](https://www.skcareers.com/Recruit/Detail/R262382) | — | 2026-10-29 11:31 |
 | SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Senior\)](https://www.skcareers.com/Recruit/Detail/R262383) | — | 2026-10-29 11:31 |
-| SK | [SK키파운드리 MI Engineer 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262365) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 Infra 기술 분야 경력 채용](https://www.skcareers.com/Recruit/Detail/R262366) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 Technical Marketing 분야 경력 채용](https://www.skcareers.com/Recruit/Detail/R262367) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 RTD/RTS Engineer 분야 경력 채용](https://www.skcareers.com/Recruit/Detail/R262369) | — | 2026-10-29 00:00 |
