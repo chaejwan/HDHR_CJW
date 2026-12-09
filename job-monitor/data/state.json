@@ -2908,8 +2908,8 @@
      "first_seen": "2026-12-09T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-09T17:00:48+00:00",
-   "last_success": "2026-12-09T17:00:48+00:00",
+   "last_check": "2026-12-09T19:00:43+00:00",
+   "last_success": "2026-12-09T19:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2917,6 +2917,16 @@
    "fingerprint": "ed0ff106d6a6b9db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T19:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T17:00:48+00:00",
      "status": "ok",
@@ -3239,32 +3249,6 @@
        "title": "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
        "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279",
        "date": "2026.12.16 23:59"
-      }
-     ]
-    },
-    {
-     "at": "2026-12-07T07:00:37+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 45,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "경력직 채용_재무팀",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
-       "date": "2026.12.10 17:00"
-      },
-      {
-       "title": "경력직 채용_지속가능전략팀(ESG 전문인력)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
-       "date": "2026.12.18 17:00"
-      },
-      {
-       "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
-       "date": "2026.12.21 15:00"
       }
      ]
     }
@@ -7494,8 +7478,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-09T17:00:49+00:00",
-   "last_success": "2026-12-09T17:00:49+00:00",
+   "last_check": "2026-12-09T19:00:44+00:00",
+   "last_success": "2026-12-09T19:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7503,6 +7487,16 @@
    "fingerprint": "52c4e61000b6412b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T19:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T17:00:49+00:00",
      "status": "ok",
@@ -7791,16 +7785,6 @@
     },
     {
      "at": "2026-12-07T09:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T07:00:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12263,8 +12247,8 @@
      "first_seen": "2026-12-09T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-09T17:00:52+00:00",
-   "last_success": "2026-12-09T17:00:52+00:00",
+   "last_check": "2026-12-09T19:00:47+00:00",
+   "last_success": "2026-12-09T19:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12272,6 +12256,16 @@
    "fingerprint": "275027a990c3a840",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T19:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 153,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T17:00:52+00:00",
      "status": "ok",
@@ -12720,52 +12714,6 @@
       {
        "title": "Digital Twin Physical AI 개발 전문가 영입",
        "url": "https://www.skcareers.com/Recruit/Detail/R262655",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-07T07:00:42+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 7,
-     "item_count": 142,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Automotive Process QA Manager",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262654",
-       "date": ""
-      },
-      {
-       "title": "이동통신 코어망 장비 개발 및 검증 전문가",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262629",
-       "date": ""
-      },
-      {
-       "title": "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262632",
-       "date": ""
-      },
-      {
-       "title": "유선 광통신 네트워크 설계 전문가",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262633",
-       "date": ""
-      },
-      {
-       "title": "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262634",
-       "date": ""
-      },
-      {
-       "title": "통신망 보안 진단 및 취약점 분석/대응 전문가",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262645",
-       "date": ""
-      },
-      {
-       "title": "SK에코플랜트 품질관리자 경력직(촉탁직) 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262651",
        "date": ""
       }
      ]
@@ -15130,15 +15078,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-09T17:00:54+00:00",
-   "last_success": "2026-12-09T17:00:54+00:00",
+   "last_check": "2026-12-09T19:00:48+00:00",
+   "last_success": "2026-12-09T19:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 78,
-   "fingerprint": "6265f22ed5480601",
+   "fingerprint": "42afeb87be95427c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T19:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 78,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T17:00:54+00:00",
      "status": "ok",
@@ -15428,27 +15386,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T07:00:43+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 88,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[계약직] 작업환경측정 (울산공장)",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=301",
-       "date": "20261221"
-      },
-      {
-       "title": "[계약직] 임상병리사(울산공장)",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
-       "date": "20261221"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -16232,8 +16169,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-09T17:00:56+00:00",
-   "last_success": "2026-12-09T17:00:56+00:00",
+   "last_check": "2026-12-09T19:00:50+00:00",
+   "last_success": "2026-12-09T19:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "fingerprint",
@@ -16241,6 +16178,16 @@
    "fingerprint": "db3b17610d460fed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T19:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T17:00:56+00:00",
      "status": "ok",
@@ -16536,16 +16483,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-07T07:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
