@@ -2908,8 +2908,8 @@
      "first_seen": "2026-12-09T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-09T19:00:43+00:00",
-   "last_success": "2026-12-09T19:00:43+00:00",
+   "last_check": "2026-12-09T21:00:43+00:00",
+   "last_success": "2026-12-09T21:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2917,6 +2917,16 @@
    "fingerprint": "ed0ff106d6a6b9db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T21:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T19:00:43+00:00",
      "status": "ok",
@@ -3235,22 +3245,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T09:00:43+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 46,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279",
-       "date": "2026.12.16 23:59"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7478,8 +7472,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-09T19:00:44+00:00",
-   "last_success": "2026-12-09T19:00:44+00:00",
+   "last_check": "2026-12-09T21:00:44+00:00",
+   "last_success": "2026-12-09T21:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7487,6 +7481,16 @@
    "fingerprint": "52c4e61000b6412b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T21:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T19:00:44+00:00",
      "status": "ok",
@@ -7775,16 +7779,6 @@
     },
     {
      "at": "2026-12-07T11:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T09:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12247,8 +12241,8 @@
      "first_seen": "2026-12-09T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-09T19:00:47+00:00",
-   "last_success": "2026-12-09T19:00:47+00:00",
+   "last_check": "2026-12-09T21:00:48+00:00",
+   "last_success": "2026-12-09T21:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12256,6 +12250,16 @@
    "fingerprint": "275027a990c3a840",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T21:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 153,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T19:00:47+00:00",
      "status": "ok",
@@ -12696,27 +12700,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T09:00:47+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 143,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Digital Twin Service 기획 및 Process 설계 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262653",
-       "date": ""
-      },
-      {
-       "title": "Digital Twin Physical AI 개발 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262655",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15078,15 +15061,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-09T19:00:48+00:00",
-   "last_success": "2026-12-09T19:00:48+00:00",
+   "last_check": "2026-12-09T21:00:49+00:00",
+   "last_success": "2026-12-09T21:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 78,
-   "fingerprint": "42afeb87be95427c",
+   "fingerprint": "21385ac4f6c4d58d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T21:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 78,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T19:00:48+00:00",
      "status": "ok",
@@ -15369,16 +15362,6 @@
     },
     {
      "at": "2026-12-07T11:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 81,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T09:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16169,8 +16152,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-09T19:00:50+00:00",
-   "last_success": "2026-12-09T19:00:50+00:00",
+   "last_check": "2026-12-09T21:00:51+00:00",
+   "last_success": "2026-12-09T21:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "fingerprint",
@@ -16178,6 +16161,16 @@
    "fingerprint": "db3b17610d460fed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T21:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T19:00:50+00:00",
      "status": "ok",
@@ -16467,22 +16460,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T09:00:51+00:00",
-     "status": "changed",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "페이지 내용이 변경되었습니다 (목록 자동 인식 불가)",
-       "url": "https://www.samsungcareers.com/hr/list.data",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
