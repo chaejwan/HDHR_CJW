@@ -2,14 +2,22 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-09 22:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-10 00:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 248 · 한화 146 · 현대자동차 77 · 삼성 24 · 한화오션 5
+SK 249 · 한화 145 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[SK에어코어\] 산업가스 플랜트 기계설비 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262696) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 산업가스 플랜트 배관 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262697) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 산업가스 플랜트 전기·계장\(E\&I\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262698) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 산업가스 플랜트 전기설계 및 엔지니어링](https://www.skcareers.com/Recruit/Detail/R262699) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 산업가스 플랜트 토목·건축·구조 설계 및 엔지니어링\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262700) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 산업가스 플랜트 토목·건축·구조\(CAS\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262701) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 프로젝트 관리 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262702) | — | 2026-12-10 00:00 |
+| SK | [\[SK에어코어\] 토목건축 엔지니어](https://www.skcareers.com/Recruit/Detail/R262703) | — | 2026-12-10 00:00 |
 | SK | [용인 부속의원 전문의\(안과\) 채용](https://www.skcareers.com/Recruit/Detail/R262691) | — | 2026-12-09 22:00 |
 | SK | [\[SK에어코어\] C3 PJT 전기/계장 엔지니어](https://www.skcareers.com/Recruit/Detail/R262692) | — | 2026-12-09 22:00 |
 | SK | [\[SK에어코어\] 기계배관 설계/시공감독](https://www.skcareers.com/Recruit/Detail/R262693) | — | 2026-12-09 22:00 |
@@ -502,11 +510,3 @@ SK 248 · 한화 146 · 현대자동차 77 · 삼성 24 · 한화오션 5
 | 한화 | [한화시스템 스마트배틀십\(함정\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20085) | 2026-11-09 00:00 | 2026-10-29 16:00 |
 | SK | [서비스 품질 관리 및 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262384) | — | 2026-10-29 16:00 |
 | SK | [2026년 글로와이드 신입 및 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262387) | — | 2026-10-29 16:00 |
-| 한화 | [한화시스템 스마트배틀십\(함정\) Document Controller 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20086) | 2026-11-09 00:00 | 2026-10-29 14:00 |
-| SK | [\[SK오션플랜트\] 기장설계 구성원 모집\(경력\)](https://www.skcareers.com/Recruit/Detail/R262385) | — | 2026-10-29 14:00 |
-| SK | [건강관리실 간호사, 심리상담사 계약직 채용](https://www.skcareers.com/Recruit/Detail/R262380) | — | 2026-10-29 11:31 |
-| SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Junior\)](https://www.skcareers.com/Recruit/Detail/R262382) | — | 2026-10-29 11:31 |
-| SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Senior\)](https://www.skcareers.com/Recruit/Detail/R262383) | — | 2026-10-29 11:31 |
-| SK | [SK키파운드리 정보보안 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262372) | — | 2026-10-29 00:00 |
-| SK | [SK키파운드리 Marketing 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262373) | — | 2026-10-29 00:00 |
-| SK | [SK키파운드리 안전관리 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262378) | — | 2026-10-29 00:00 |
