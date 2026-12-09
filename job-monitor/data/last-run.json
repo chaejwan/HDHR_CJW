@@ -1,7 +1,7 @@
 {
- "at": "2026-12-09T07:00:51+00:00",
- "checked": 5,
- "new_total": 5,
+ "at": "2026-12-09T07:44:42+00:00",
+ "checked": 0,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,95 +14,6 @@
   "since": "2026-12-09T03:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48248324178",
- "results": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
-   "item_count": 45,
-   "method": "json",
-   "note": "",
-   "error": "",
-   "new_items": [
-    {
-     "title": "[공고연장][판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251",
-     "date": "2026.12.13 23:59"
-    },
-    {
-     "title": "[공고연장][판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250",
-     "date": "2026.12.13 23:59"
-    }
-   ]
-  },
-  {
-   "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
-   "site_name": "한화오션",
-   "site_url": "https://recruit-hanwhaocean.com/ko/intro",
-   "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
-   "status": "new",
-   "item_count": 17,
-   "method": "pattern",
-   "note": "",
-   "error": "",
-   "new_items": [
-    {
-     "title": "[경영지원] 근무/근태관리 사무직 채용",
-     "url": "https://recruit-hanwhaocean.com/ko/o/247903",
-     "date": ""
-    }
-   ]
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
-   "item_count": 146,
-   "method": "json",
-   "note": "",
-   "error": "",
-   "new_items": [
-    {
-     "title": "SK온 System평가팀 기술감독직 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262688",
-     "date": ""
-    },
-    {
-     "title": "[SK인텔릭스] 정수기/공기청정기 설계 경력 인재 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262687",
-     "date": ""
-    }
-   ]
-  },
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "ok",
-   "item_count": 76,
-   "method": "json",
-   "note": "",
-   "error": "",
-   "new_items": []
-  },
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_url": "https://www.samsungcareers.com/hr/list.data",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 0,
-   "method": "fingerprint",
-   "note": "",
-   "error": "",
-   "new_items": []
-  }
- ]
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48254578685",
+ "results": []
 }
