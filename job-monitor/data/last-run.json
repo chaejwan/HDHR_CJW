@@ -1,31 +1,31 @@
 {
- "at": "2026-12-09T11:03:22+00:00",
+ "at": "2026-12-09T13:00:49+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 5,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 11건 · 점검 0건). 12-10 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 16건 · 점검 0건). 12-10 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 11,
+  "items": 16,
   "alerts": 0,
   "since": "2026-12-09T03:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48286952387",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48307591508",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "error",
-   "item_count": 0,
-   "method": "",
+   "status": "ok",
+   "item_count": 44,
+   "method": "json",
    "note": "",
-   "error": "응답 시간 초과 (45초) (3회 시도)",
+   "error": "",
    "new_items": []
   },
   {
@@ -45,12 +45,38 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 146,
+   "status": "new",
+   "item_count": 151,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "용인 부속의원 전문의(안과) 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262691",
+     "date": ""
+    },
+    {
+     "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262692",
+     "date": ""
+    },
+    {
+     "title": "[SK에어코어] 기계배관 설계/시공감독",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262693",
+     "date": ""
+    },
+    {
+     "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262694",
+     "date": ""
+    },
+    {
+     "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262695",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",

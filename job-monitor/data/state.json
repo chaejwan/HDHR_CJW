@@ -2908,15 +2908,25 @@
      "first_seen": "2026-12-09T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-09T11:00:49+00:00",
-   "last_success": "2026-12-09T09:00:44+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-09T13:00:43+00:00",
+   "last_success": "2026-12-09T13:00:43+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 44,
    "fingerprint": "ed0ff106d6a6b9db",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T13:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T11:00:49+00:00",
      "status": "error",
@@ -3257,20 +3267,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T01:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 47,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "경력직 채용_재무팀",
     "[한화생명]Media&Marketing실 'PLUS 미디어 콘텐츠 마케터' 경력채용",
@@ -7494,8 +7494,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-09T11:03:15+00:00",
-   "last_success": "2026-12-09T11:03:15+00:00",
+   "last_check": "2026-12-09T13:00:44+00:00",
+   "last_success": "2026-12-09T13:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7503,6 +7503,16 @@
    "fingerprint": "e745c0ac632f612d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T13:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T11:03:15+00:00",
      "status": "ok",
@@ -7791,16 +7801,6 @@
     },
     {
      "at": "2026-12-07T03:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 18,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T01:00:39+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12183,17 +12183,83 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262687",
      "date": "",
      "first_seen": "2026-12-09T07:00:46+00:00"
+    },
+    "9474756220ef4ba2": {
+     "title": "용인 부속의원 전문의(안과) 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262691",
+     "date": "",
+     "first_seen": "2026-12-09T13:00:46+00:00"
+    },
+    "36606b9eee5dc27f": {
+     "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262692",
+     "date": "",
+     "first_seen": "2026-12-09T13:00:46+00:00"
+    },
+    "b6fb91f142826241": {
+     "title": "[SK에어코어] 기계배관 설계/시공감독",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262693",
+     "date": "",
+     "first_seen": "2026-12-09T13:00:46+00:00"
+    },
+    "6cca4d64fc5e2a6e": {
+     "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262694",
+     "date": "",
+     "first_seen": "2026-12-09T13:00:46+00:00"
+    },
+    "7f7aeceb243eeec5": {
+     "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262695",
+     "date": "",
+     "first_seen": "2026-12-09T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-09T11:03:17+00:00",
-   "last_success": "2026-12-09T11:03:17+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-09T13:00:46+00:00",
+   "last_success": "2026-12-09T13:00:46+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 146,
-   "fingerprint": "342406339dd8b98f",
+   "item_count": 151,
+   "fingerprint": "20e3d2172f984888",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T13:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 5,
+     "item_count": 151,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "용인 부속의원 전문의(안과) 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262691",
+       "date": ""
+      },
+      {
+       "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262692",
+       "date": ""
+      },
+      {
+       "title": "[SK에어코어] 기계배관 설계/시공감독",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262693",
+       "date": ""
+      },
+      {
+       "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262694",
+       "date": ""
+      },
+      {
+       "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262695",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-09T11:03:17+00:00",
      "status": "ok",
@@ -12631,16 +12697,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-07T01:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 130,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12657,7 +12713,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-09T07:00:46+00:00"
+   "last_new_at": "2026-12-09T13:00:46+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15002,15 +15058,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-09T11:03:18+00:00",
-   "last_success": "2026-12-09T11:03:18+00:00",
+   "last_check": "2026-12-09T13:00:47+00:00",
+   "last_success": "2026-12-09T13:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 79,
-   "fingerprint": "f6c6a5953e957bc6",
+   "fingerprint": "48872b39417af8d6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T13:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 79,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T11:03:18+00:00",
      "status": "ok",
@@ -15304,16 +15370,6 @@
     },
     {
      "at": "2026-12-07T03:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 85,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T01:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16104,8 +16160,8 @@
      "first_seen": "2026-12-03T01:00:47+00:00"
     }
    },
-   "last_check": "2026-12-09T11:03:21+00:00",
-   "last_success": "2026-12-09T11:03:21+00:00",
+   "last_check": "2026-12-09T13:00:48+00:00",
+   "last_success": "2026-12-09T13:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "fingerprint",
@@ -16113,6 +16169,16 @@
    "fingerprint": "db3b17610d460fed",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-09T13:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T11:03:21+00:00",
      "status": "ok",
@@ -16408,16 +16474,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T01:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 7,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16531,6 +16587,51 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
     "date": "2026.12.18 17:00",
     "found_at": "2026-12-09T09:00:53+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "용인 부속의원 전문의(안과) 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262691",
+    "date": "",
+    "found_at": "2026-12-09T13:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262692",
+    "date": "",
+    "found_at": "2026-12-09T13:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK에어코어] 기계배관 설계/시공감독",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262693",
+    "date": "",
+    "found_at": "2026-12-09T13:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262694",
+    "date": "",
+    "found_at": "2026-12-09T13:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262695",
+    "date": "",
+    "found_at": "2026-12-09T13:00:49+00:00"
    }
   ],
   "alerts": [],
@@ -16538,51 +16639,6 @@
   "last_sent": "2026-12-08T23:00:57+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK키파운드리 Infra 기술 분야 경력 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262366",
-   "date": "",
-   "found_at": "2026-10-28T15:00:55+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK키파운드리 Technical Marketing 분야 경력 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262367",
-   "date": "",
-   "found_at": "2026-10-28T15:00:55+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK키파운드리 RTD/RTS Engineer 분야 경력 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262369",
-   "date": "",
-   "found_at": "2026-10-28T15:00:55+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK키파운드리 경영기획 분야 신입 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262370",
-   "date": "",
-   "found_at": "2026-10-28T15:00:55+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK키파운드리 품질 Engineer 분야 신입 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262371",
-   "date": "",
-   "found_at": "2026-10-28T15:00:55+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21037,6 +21093,51 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
    "date": "2026.12.18 17:00",
    "found_at": "2026-12-09T09:00:53+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "용인 부속의원 전문의(안과) 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262691",
+   "date": "",
+   "found_at": "2026-12-09T13:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262692",
+   "date": "",
+   "found_at": "2026-12-09T13:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK에어코어] 기계배관 설계/시공감독",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262693",
+   "date": "",
+   "found_at": "2026-12-09T13:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262694",
+   "date": "",
+   "found_at": "2026-12-09T13:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262695",
+   "date": "",
+   "found_at": "2026-12-09T13:00:49+00:00"
   }
  ]
 }
