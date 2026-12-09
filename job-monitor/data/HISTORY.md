@@ -2,14 +2,19 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-09 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-09 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 251 · 한화 144 · 현대자동차 77 · 삼성 24 · 한화오션 4
+SK 249 · 한화 145 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[공고연장\]\[판교R\&D센터\] 우주용 태양광 어레이\(PVA\) 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251) | 2026-12-13 23:59 | 2026-12-09 16:00 |
+| 한화 | [\[공고연장\]\[판교R\&D센터\] 우주용 태양전지 CIC/SCA 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250) | 2026-12-13 23:59 | 2026-12-09 16:00 |
+| 한화오션 | [\[경영지원\] 근무/근태관리 사무직 채용](https://recruit-hanwhaocean.com/ko/o/247903) | — | 2026-12-09 16:00 |
+| SK | [SK온 System평가팀 기술감독직 채용](https://www.skcareers.com/Recruit/Detail/R262688) | — | 2026-12-09 16:00 |
+| SK | [\[SK인텔릭스\] 정수기/공기청정기 설계 경력 인재 영입](https://www.skcareers.com/Recruit/Detail/R262687) | — | 2026-12-09 16:00 |
 | SK | [이천공장 ASU 오퍼레이터 교대조](https://www.skcareers.com/Recruit/Detail/R262681) | — | 2026-12-09 14:00 |
 | SK | [청주공장 Project 안전 담당](https://www.skcareers.com/Recruit/Detail/R262683) | — | 2026-12-09 14:00 |
 | SK | [용인 Project 안전 담당](https://www.skcareers.com/Recruit/Detail/R262684) | — | 2026-12-09 14:00 |
@@ -496,11 +501,6 @@ SK 251 · 한화 144 · 현대자동차 77 · 삼성 24 · 한화오션 4
 | SK | [건강관리실 간호사, 심리상담사 계약직 채용](https://www.skcareers.com/Recruit/Detail/R262380) | — | 2026-10-29 11:31 |
 | SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Junior\)](https://www.skcareers.com/Recruit/Detail/R262382) | — | 2026-10-29 11:31 |
 | SK | [충방전기개발팀 - SW개발·현장 기술지원 \(Senior\)](https://www.skcareers.com/Recruit/Detail/R262383) | — | 2026-10-29 11:31 |
-| 한화 | [한화시스템 정보보호/해외수출보안 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20075) | 2026-11-22 23:59 | 2026-10-29 00:00 |
-| SK | [SK키파운드리 미래기술\(R\&D\) Engineer 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262357) | — | 2026-10-29 00:00 |
-| SK | [SK키파운드리 미래기술\(R\&D\) Engineer 분야 박사 신입 채용](https://www.skcareers.com/Recruit/Detail/R262358) | — | 2026-10-29 00:00 |
-| SK | [SK키파운드리 계측 Engineer 분야 Junior 경력 채용](https://www.skcareers.com/Recruit/Detail/R262362) | — | 2026-10-29 00:00 |
-| SK | [SK키파운드리 제조기술 Engineer 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262363) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 MI Engineer 분야 신입 채용](https://www.skcareers.com/Recruit/Detail/R262365) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 Infra 기술 분야 경력 채용](https://www.skcareers.com/Recruit/Detail/R262366) | — | 2026-10-29 00:00 |
 | SK | [SK키파운드리 Technical Marketing 분야 경력 채용](https://www.skcareers.com/Recruit/Detail/R262367) | — | 2026-10-29 00:00 |
