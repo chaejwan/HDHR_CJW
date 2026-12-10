@@ -1,20 +1,20 @@
 {
- "at": "2026-12-10T05:00:51+00:00",
+ "at": "2026-12-10T07:00:52+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 2건). 12-11 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 7건 · 점검 2건). 12-11 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 5,
+  "items": 7,
   "alerts": 2,
   "since": "2026-12-10T01:00:50+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48476225533",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48491984126",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,14 +46,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 160,
+   "item_count": 161,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "Senior Data Engineer 구성원 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+     "title": "[SK플래닛] 변호사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262686",
+     "date": ""
+    },
+    {
+     "title": "광고 사업 리더",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262705",
      "date": ""
     }
    ]
@@ -64,7 +69,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 78,
+   "item_count": 80,
    "method": "json",
    "note": "",
    "error": "",

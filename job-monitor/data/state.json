@@ -2914,8 +2914,8 @@
      "first_seen": "2026-12-10T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-10T05:00:39+00:00",
-   "last_success": "2026-12-10T05:00:39+00:00",
+   "last_check": "2026-12-10T07:00:40+00:00",
+   "last_success": "2026-12-10T07:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2923,6 +2923,16 @@
    "fingerprint": "674bccb8de256242",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T07:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T05:00:39+00:00",
      "status": "ok",
@@ -3240,16 +3250,6 @@
     },
     {
      "at": "2026-12-07T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 45,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T19:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7484,8 +7484,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-10T05:00:40+00:00",
-   "last_success": "2026-12-10T05:00:40+00:00",
+   "last_check": "2026-12-10T07:00:41+00:00",
+   "last_success": "2026-12-10T07:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7493,6 +7493,16 @@
    "fingerprint": "52c4e61000b6412b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T07:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T05:00:40+00:00",
      "status": "ok",
@@ -7781,16 +7791,6 @@
     },
     {
      "at": "2026-12-07T21:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T19:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12275,17 +12275,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262690",
      "date": "",
      "first_seen": "2026-12-10T05:00:45+00:00"
+    },
+    "31f8b22b31e17f25": {
+     "title": "[SK플래닛] 변호사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262686",
+     "date": "",
+     "first_seen": "2026-12-10T07:00:48+00:00"
+    },
+    "1fbcac0bdde8cf01": {
+     "title": "광고 사업 리더",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262705",
+     "date": "",
+     "first_seen": "2026-12-10T07:00:48+00:00"
     }
    },
-   "last_check": "2026-12-10T05:00:45+00:00",
-   "last_success": "2026-12-10T05:00:45+00:00",
+   "last_check": "2026-12-10T07:00:48+00:00",
+   "last_success": "2026-12-10T07:00:48+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 160,
-   "fingerprint": "e2245dc62a4bd8bb",
+   "item_count": 161,
+   "fingerprint": "5707944d9e58a55f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T07:00:48+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 161,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[SK플래닛] 변호사 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262686",
+       "date": ""
+      },
+      {
+       "title": "광고 사업 리더",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262705",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-10T05:00:45+00:00",
      "status": "new",
@@ -12748,16 +12781,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T19:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 135,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12774,7 +12797,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-10T05:00:45+00:00"
+   "last_new_at": "2026-12-10T07:00:48+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15119,15 +15142,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T05:00:47+00:00",
-   "last_success": "2026-12-10T05:00:47+00:00",
+   "last_check": "2026-12-10T07:00:49+00:00",
+   "last_success": "2026-12-10T07:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 78,
-   "fingerprint": "519d77e3dc2309fd",
+   "item_count": 80,
+   "fingerprint": "f4ee08fac92cbcff",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T07:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 80,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T05:00:47+00:00",
      "status": "ok",
@@ -15410,16 +15443,6 @@
     },
     {
      "at": "2026-12-07T21:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 77,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T19:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16216,8 +16239,8 @@
      "first_seen": "2026-12-10T01:00:48+00:00"
     }
    },
-   "last_check": "2026-12-10T05:00:49+00:00",
-   "last_success": "2026-12-10T05:00:49+00:00",
+   "last_check": "2026-12-10T07:00:51+00:00",
+   "last_success": "2026-12-10T07:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16225,6 +16248,16 @@
    "fingerprint": "77b4f7ad6550ed68",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T07:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T05:00:49+00:00",
      "status": "ok",
@@ -16514,16 +16547,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T19:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16585,6 +16608,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262690",
     "date": "",
     "found_at": "2026-12-10T05:00:51+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK플래닛] 변호사 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262686",
+    "date": "",
+    "found_at": "2026-12-10T07:00:52+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "광고 사업 리더",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262705",
+    "date": "",
+    "found_at": "2026-12-10T07:00:52+00:00"
    }
   ],
   "alerts": [
@@ -16613,24 +16654,6 @@
   "last_sent": "2026-12-09T23:01:02+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "(주)한화 글로벌부문 H/W 개발 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20093",
-   "date": "2026.11.12 15:00",
-   "found_at": "2026-10-29T09:00:48+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 관리회계 경력사원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262389",
-   "date": "",
-   "found_at": "2026-10-29T09:00:48+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21112,6 +21135,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262690",
    "date": "",
    "found_at": "2026-12-10T05:00:51+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK플래닛] 변호사 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262686",
+   "date": "",
+   "found_at": "2026-12-10T07:00:52+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "광고 사업 리더",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262705",
+   "date": "",
+   "found_at": "2026-12-10T07:00:52+00:00"
   }
  ]
 }
