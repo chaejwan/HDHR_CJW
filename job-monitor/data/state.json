@@ -2914,15 +2914,25 @@
      "first_seen": "2026-12-10T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-10T03:00:41+00:00",
-   "last_success": "2026-12-10T03:00:41+00:00",
+   "last_check": "2026-12-10T05:00:39+00:00",
+   "last_success": "2026-12-10T05:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 45,
-   "fingerprint": "50a86aed045f52bf",
+   "fingerprint": "674bccb8de256242",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T05:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T03:00:41+00:00",
      "status": "ok",
@@ -3240,16 +3250,6 @@
     },
     {
      "at": "2026-12-07T19:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 45,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T17:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7484,8 +7484,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-10T03:00:42+00:00",
-   "last_success": "2026-12-10T03:00:42+00:00",
+   "last_check": "2026-12-10T05:00:40+00:00",
+   "last_success": "2026-12-10T05:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7493,6 +7493,16 @@
    "fingerprint": "52c4e61000b6412b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T05:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T03:00:42+00:00",
      "status": "ok",
@@ -7781,16 +7791,6 @@
     },
     {
      "at": "2026-12-07T19:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T17:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12269,17 +12269,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262672",
      "date": "",
      "first_seen": "2026-12-10T01:00:45+00:00"
+    },
+    "c2900e04386e0493": {
+     "title": "Senior Data Engineer 구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+     "date": "",
+     "first_seen": "2026-12-10T05:00:45+00:00"
     }
    },
-   "last_check": "2026-12-10T03:00:45+00:00",
-   "last_success": "2026-12-10T03:00:45+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-10T05:00:45+00:00",
+   "last_success": "2026-12-10T05:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 156,
-   "fingerprint": "7909afcaa84ff825",
+   "item_count": 160,
+   "fingerprint": "e2245dc62a4bd8bb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T05:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 160,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Senior Data Engineer 구성원 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-10T03:00:45+00:00",
      "status": "ok",
@@ -12736,16 +12758,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T17:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 135,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12762,7 +12774,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-10T01:00:45+00:00"
+   "last_new_at": "2026-12-10T05:00:45+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15107,15 +15119,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T03:00:47+00:00",
-   "last_success": "2026-12-10T03:00:47+00:00",
+   "last_check": "2026-12-10T05:00:47+00:00",
+   "last_success": "2026-12-10T05:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 78,
-   "fingerprint": "615c51d5e1105f10",
+   "fingerprint": "519d77e3dc2309fd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T05:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 78,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T03:00:47+00:00",
      "status": "ok",
@@ -15405,16 +15427,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T17:00:55+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 77,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15423,8 +15435,8 @@
     "[계약직] 포항하이테크센터 고객응대 및 수납",
     "[계약직] 인천하이테크센터 고객응대 및 수납",
     "[계약직] 동부하이테크센터 드라이버",
-    "[계약직] 대구하이테크센터 고객응대 및 수납",
-    "[계약직] 강릉하이테크센터 파츠딜리버리"
+    "[계약직] 강릉하이테크센터 파츠딜리버리",
+    "[계약직] 강릉하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -16204,8 +16216,8 @@
      "first_seen": "2026-12-10T01:00:48+00:00"
     }
    },
-   "last_check": "2026-12-10T03:00:48+00:00",
-   "last_success": "2026-12-10T03:00:48+00:00",
+   "last_check": "2026-12-10T05:00:49+00:00",
+   "last_success": "2026-12-10T05:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16213,6 +16225,16 @@
    "fingerprint": "77b4f7ad6550ed68",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T05:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T03:00:48+00:00",
      "status": "ok",
@@ -16502,16 +16524,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T17:00:57+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16564,6 +16576,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262672",
     "date": "",
     "found_at": "2026-12-10T01:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Senior Data Engineer 구성원 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+    "date": "",
+    "found_at": "2026-12-10T05:00:51+00:00"
    }
   ],
   "alerts": [
@@ -16592,15 +16613,6 @@
   "last_sent": "2026-12-09T23:01:02+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "2026년 글로와이드 신입 및 경력사원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262387",
-   "date": "",
-   "found_at": "2026-10-29T07:00:48+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21091,6 +21103,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262672",
    "date": "",
    "found_at": "2026-12-10T01:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Senior Data Engineer 구성원 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+   "date": "",
+   "found_at": "2026-12-10T05:00:51+00:00"
   }
  ]
 }

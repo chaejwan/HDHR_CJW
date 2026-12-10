@@ -1,31 +1,20 @@
 {
- "at": "2026-12-10T03:00:50+00:00",
+ "at": "2026-12-10T05:00:51+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 2건). 12-11 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 2건). 12-11 08:00 에 보냅니다."
  },
- "alerts": [
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_url": "https://www.samsungcareers.com/hr/list.data",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "kind": "relisted",
-   "label": "기억하던 공고와 지금 목록이 하나도 겹치지 않습니다",
-   "detail": "다시 정상으로 확인됐습니다.",
-   "recovered": true
-  }
- ],
+ "alerts": [],
  "pending": {
-  "items": 4,
+  "items": 5,
   "alerts": 2,
   "since": "2026-12-10T01:00:50+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48461015699",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48476225533",
  "results": [
   {
    "site_id": "hanwhain",
@@ -56,12 +45,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 156,
+   "status": "new",
+   "item_count": 160,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "Senior Data Engineer 구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262690",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",

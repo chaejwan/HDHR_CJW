@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-10 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-10 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 251 · 한화 143 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
@@ -10,6 +10,7 @@ SK 251 · 한화 143 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Senior Data Engineer 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262690) | — | 2026-12-10 14:00 |
 | 한화 | [경력직 채용\_커뮤니케이션팀 \(언론홍보\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286) | 2026-12-23 17:00 | 2026-12-10 10:00 |
 | SK | [SK온 제품안전품질팀 사무지원직 채용](https://www.skcareers.com/Recruit/Detail/R262675) | — | 2026-12-10 10:00 |
 | SK | [Module 엔지니어 경력직\(정규\) 영입 - 설계/제작/설치/공정 관리 포지션](https://www.skcareers.com/Recruit/Detail/R262704) | — | 2026-12-10 10:00 |
@@ -509,4 +510,3 @@ SK 251 · 한화 143 · 현대자동차 77 · 삼성 24 · 한화오션 5
 | SK | [반도체플랜트 PJT계약직\(촉탁\) 모집공고\('26.10\)](https://www.skcareers.com/Recruit/Detail/R262388) | — | 2026-10-30 00:00 |
 | 한화 | [\(주\)한화 글로벌부문 H/W 개발 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20093) | 2026-11-12 15:00 | 2026-10-29 18:00 |
 | SK | [SK플라즈마 관리회계 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262389) | — | 2026-10-29 18:00 |
-| SK | [2026년 글로와이드 신입 및 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262387) | — | 2026-10-29 16:00 |
