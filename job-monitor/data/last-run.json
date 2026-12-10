@@ -1,32 +1,49 @@
 {
- "at": "2026-12-09T23:00:59+00:00",
+ "at": "2026-12-10T01:00:50+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 4,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 1건). 12-11 08:00 에 보냅니다."
  },
- "alerts": [],
+ "alerts": [
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_url": "https://www.samsungcareers.com/hr/list.data",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "kind": "relisted",
+   "label": "기억하던 공고와 지금 목록이 하나도 겹치지 않습니다",
+   "detail": "읽는 방식이 바뀐 것으로 보고 지금 목록을 기준으로 다시 저장했습니다. 설정을 바꾼 직후라면 정상입니다. 그런 적이 없다면 사이트 구조가 변경됐을 수 있으니 설정 화면에서 수집 예시를 확인해 주세요.",
+   "recovered": false
+  }
+ ],
  "pending": {
-  "items": 0,
-  "alerts": 0,
-  "since": "",
+  "items": 4,
+  "alerts": 1,
+  "since": "2026-12-10T01:00:50+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48426140186",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48444711970",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 44,
+   "status": "new",
+   "item_count": 45,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
+     "date": "2026.12.23 17:00"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -45,12 +62,28 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 153,
+   "status": "new",
+   "item_count": 156,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "SK온 제품안전품질팀 사무지원직 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262675",
+     "date": ""
+    },
+    {
+     "title": "Module 엔지니어 경력직(정규) 영입 - 설계/제작/설치/공정 관리 포지션",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262704",
+     "date": ""
+    },
+    {
+     "title": "AI Security 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
@@ -69,10 +102,10 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 0,
-   "method": "fingerprint",
-   "note": "",
+   "status": "baseline",
+   "item_count": 1,
+   "method": "pattern",
+   "note": "이전에 기억하던 127건과 겹치는 공고가 없어, 지금 1건을 기준으로 다시 저장했습니다(알림 없음).",
    "error": "",
    "new_items": []
   }

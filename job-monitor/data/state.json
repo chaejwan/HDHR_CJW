@@ -2906,17 +2906,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
      "date": "2026.12.18 17:00",
      "first_seen": "2026-12-09T09:00:44+00:00"
+    },
+    "309c4571a9b106c7": {
+     "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
+     "date": "2026.12.23 17:00",
+     "first_seen": "2026-12-10T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-09T23:00:44+00:00",
-   "last_success": "2026-12-09T23:00:44+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-10T01:00:39+00:00",
+   "last_success": "2026-12-10T01:00:39+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 44,
-   "fingerprint": "ed0ff106d6a6b9db",
+   "item_count": 45,
+   "fingerprint": "50a86aed045f52bf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T01:00:39+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
+       "date": "2026.12.23 17:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-09T23:00:44+00:00",
      "status": "ok",
@@ -3235,16 +3257,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 46,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3261,7 +3273,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-09T09:00:44+00:00"
+   "last_new_at": "2026-12-10T01:00:39+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7472,8 +7484,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-09T23:00:45+00:00",
-   "last_success": "2026-12-09T23:00:45+00:00",
+   "last_check": "2026-12-10T01:00:40+00:00",
+   "last_success": "2026-12-10T01:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7481,6 +7493,16 @@
    "fingerprint": "52c4e61000b6412b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T01:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T23:00:45+00:00",
      "status": "ok",
@@ -7769,16 +7791,6 @@
     },
     {
      "at": "2026-12-07T15:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T13:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12239,17 +12251,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262703",
      "date": "",
      "first_seen": "2026-12-09T15:00:48+00:00"
+    },
+    "47b116a051d0f345": {
+     "title": "SK온 제품안전품질팀 사무지원직 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262675",
+     "date": "",
+     "first_seen": "2026-12-10T01:00:45+00:00"
+    },
+    "e9b255710faf6f86": {
+     "title": "Module 엔지니어 경력직(정규) 영입 - 설계/제작/설치/공정 관리 포지션",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262704",
+     "date": "",
+     "first_seen": "2026-12-10T01:00:45+00:00"
+    },
+    "4940e5bd0a6609a2": {
+     "title": "AI Security 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+     "date": "",
+     "first_seen": "2026-12-10T01:00:45+00:00"
     }
    },
-   "last_check": "2026-12-09T23:00:54+00:00",
-   "last_success": "2026-12-09T23:00:54+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-10T01:00:45+00:00",
+   "last_success": "2026-12-10T01:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 153,
-   "fingerprint": "275027a990c3a840",
+   "item_count": 156,
+   "fingerprint": "7909afcaa84ff825",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T01:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 156,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK온 제품안전품질팀 사무지원직 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262675",
+       "date": ""
+      },
+      {
+       "title": "Module 엔지니어 경력직(정규) 영입 - 설계/제작/설치/공정 관리 포지션",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262704",
+       "date": ""
+      },
+      {
+       "title": "AI Security 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-09T23:00:54+00:00",
      "status": "ok",
@@ -12690,16 +12746,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T13:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 143,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12716,7 +12762,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-09T15:00:48+00:00"
+   "last_new_at": "2026-12-10T01:00:45+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15061,8 +15107,8 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-09T23:00:56+00:00",
-   "last_success": "2026-12-09T23:00:56+00:00",
+   "last_check": "2026-12-10T01:00:46+00:00",
+   "last_success": "2026-12-10T01:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15070,6 +15116,16 @@
    "fingerprint": "615c51d5e1105f10",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T01:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 78,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-09T23:00:56+00:00",
      "status": "ok",
@@ -15356,16 +15412,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 77,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-07T13:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 81,
      "error": "",
      "note": "",
      "new": []
@@ -16150,17 +16196,33 @@
      "url": "https://www.samsungcareers.com/hr/?no=23623",
      "date": "2026.12.03 ~ 2026.12.07",
      "first_seen": "2026-12-03T01:00:47+00:00"
+    },
+    "a3bd14e368330247": {
+     "title": "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)",
+     "url": "https://www.samsungcareers.com/hr/?no=23646",
+     "date": "2026.12.10 ~ 2026.12.21",
+     "first_seen": "2026-12-10T01:00:48+00:00"
     }
    },
-   "last_check": "2026-12-09T23:00:58+00:00",
-   "last_success": "2026-12-09T23:00:58+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-10T01:00:48+00:00",
+   "last_success": "2026-12-10T01:00:48+00:00",
+   "last_status": "baseline",
    "last_error": "",
-   "last_method": "fingerprint",
-   "item_count": 0,
-   "fingerprint": "db3b17610d460fed",
+   "last_method": "pattern",
+   "item_count": 1,
+   "fingerprint": "77b4f7ad6550ed68",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T01:00:48+00:00",
+     "status": "baseline",
+     "reset": true,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "이전에 기억하던 127건과 겹치는 공고가 없어, 지금 1건을 기준으로 다시 저장했습니다(알림 없음).",
+     "new": []
+    },
     {
      "at": "2026-12-09T23:00:58+00:00",
      "status": "ok",
@@ -16450,72 +16512,76 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-07T13:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
-   "last_note": "",
+   "last_note": "이전에 기억하던 127건과 겹치는 공고가 없어, 지금 1건을 기준으로 다시 저장했습니다(알림 없음).",
    "consecutive_errors": 0,
-   "sample_titles": [],
+   "sample_titles": [
+    "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)"
+   ],
    "health": {
-    "issue": "fingerprint",
-    "detail": "목록을 못 찾아 본문 변경만 감시 중입니다. 확인 방식이나 주소를 다시 지정해 주세요.",
-    "since": "2026-12-07T09:00:51+00:00"
+    "issue": "relisted",
+    "detail": "읽는 방식이 바뀐 것으로 보고 지금 목록을 기준으로 다시 저장했습니다. 설정을 바꾼 직후라면 정상입니다. 그런 적이 없다면 사이트 구조가 변경됐을 수 있으니 설정 화면에서 수집 예시를 확인해 주세요.",
+    "since": "2026-12-10T01:00:48+00:00"
    },
    "last_new_at": "2026-12-07T09:00:51+00:00"
   }
  },
  "outbox": {
-  "items": [],
-  "alerts": [],
-  "since": "",
+  "items": [
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
+    "date": "2026.12.23 17:00",
+    "found_at": "2026-12-10T01:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 제품안전품질팀 사무지원직 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262675",
+    "date": "",
+    "found_at": "2026-12-10T01:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Module 엔지니어 경력직(정규) 영입 - 설계/제작/설치/공정 관리 포지션",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262704",
+    "date": "",
+    "found_at": "2026-12-10T01:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "AI Security 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+    "date": "",
+    "found_at": "2026-12-10T01:00:50+00:00"
+   }
+  ],
+  "alerts": [
+   {
+    "site_id": "samsungcareers-com-hr",
+    "site_name": "삼성",
+    "site_url": "https://www.samsungcareers.com/hr/list.data",
+    "site_link": "https://www.samsungcareers.com/hr/",
+    "kind": "relisted",
+    "label": "기억하던 공고와 지금 목록이 하나도 겹치지 않습니다",
+    "detail": "읽는 방식이 바뀐 것으로 보고 지금 목록을 기준으로 다시 저장했습니다. 설정을 바꾼 직후라면 정상입니다. 그런 적이 없다면 사이트 구조가 변경됐을 수 있으니 설정 화면에서 수집 예시를 확인해 주세요.",
+    "recovered": false
+   }
+  ],
+  "since": "2026-12-10T01:00:50+00:00",
   "last_sent": "2026-12-09T23:01:02+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화에어로스페이스] PGM사업부 '26년 3차 전문직 채용(인턴/정규직)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20087",
-   "date": "2026.11.06 17:59",
-   "found_at": "2026-10-29T07:00:48+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화모멘텀㈜] 클린자동화 기술영업(SE)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20090",
-   "date": "2026.11.08 23:59",
-   "found_at": "2026-10-29T07:00:48+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화시스템 스마트배틀십(함정) 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20085",
-   "date": "2026.11.09 00:00",
-   "found_at": "2026-10-29T07:00:48+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "서비스 품질 관리 및 운영 지원 담당자",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262384",
-   "date": "",
-   "found_at": "2026-10-29T07:00:48+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -20979,6 +21045,42 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262703",
    "date": "",
    "found_at": "2026-12-09T15:00:51+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
+   "date": "2026.12.23 17:00",
+   "found_at": "2026-12-10T01:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 제품안전품질팀 사무지원직 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262675",
+   "date": "",
+   "found_at": "2026-12-10T01:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Module 엔지니어 경력직(정규) 영입 - 설계/제작/설치/공정 관리 포지션",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262704",
+   "date": "",
+   "found_at": "2026-12-10T01:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "AI Security 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+   "date": "",
+   "found_at": "2026-12-10T01:00:50+00:00"
   }
  ]
 }

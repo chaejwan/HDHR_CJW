@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-10 08:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-10 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 249 · 한화 145 · 현대자동차 77 · 삼성 24 · 한화오션 5
+SK 251 · 한화 143 · 현대자동차 77 · 삼성 24 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [경력직 채용\_커뮤니케이션팀 \(언론홍보\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286) | 2026-12-23 17:00 | 2026-12-10 10:00 |
+| SK | [SK온 제품안전품질팀 사무지원직 채용](https://www.skcareers.com/Recruit/Detail/R262675) | — | 2026-12-10 10:00 |
+| SK | [Module 엔지니어 경력직\(정규\) 영입 - 설계/제작/설치/공정 관리 포지션](https://www.skcareers.com/Recruit/Detail/R262704) | — | 2026-12-10 10:00 |
+| SK | [AI Security 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262672) | — | 2026-12-10 10:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 기계설비 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262696) | — | 2026-12-10 00:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 배관 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262697) | — | 2026-12-10 00:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 전기·계장\(E\&I\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262698) | — | 2026-12-10 00:00 |
@@ -505,8 +509,4 @@ SK 249 · 한화 145 · 현대자동차 77 · 삼성 24 · 한화오션 5
 | SK | [반도체플랜트 PJT계약직\(촉탁\) 모집공고\('26.10\)](https://www.skcareers.com/Recruit/Detail/R262388) | — | 2026-10-30 00:00 |
 | 한화 | [\(주\)한화 글로벌부문 H/W 개발 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20093) | 2026-11-12 15:00 | 2026-10-29 18:00 |
 | SK | [SK플라즈마 관리회계 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262389) | — | 2026-10-29 18:00 |
-| 한화 | [\[한화에어로스페이스\] PGM사업부 '26년 3차 전문직 채용\(인턴/정규직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20087) | 2026-11-06 17:59 | 2026-10-29 16:00 |
-| 한화 | [\[한화모멘텀㈜\] 클린자동화 기술영업\(SE\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20090) | 2026-11-08 23:59 | 2026-10-29 16:00 |
-| 한화 | [한화시스템 스마트배틀십\(함정\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20085) | 2026-11-09 00:00 | 2026-10-29 16:00 |
-| SK | [서비스 품질 관리 및 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262384) | — | 2026-10-29 16:00 |
 | SK | [2026년 글로와이드 신입 및 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262387) | — | 2026-10-29 16:00 |
