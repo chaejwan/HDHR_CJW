@@ -2914,8 +2914,8 @@
      "first_seen": "2026-12-10T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-10T13:00:44+00:00",
-   "last_success": "2026-12-10T13:00:44+00:00",
+   "last_check": "2026-12-10T15:00:43+00:00",
+   "last_success": "2026-12-10T15:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2923,6 +2923,16 @@
    "fingerprint": "f3b8b963e3f50b16",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T15:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T13:00:44+00:00",
      "status": "ok",
@@ -3240,16 +3250,6 @@
     },
     {
      "at": "2026-12-08T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 44,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T03:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7484,15 +7484,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-10T13:00:45+00:00",
-   "last_success": "2026-12-10T13:00:45+00:00",
+   "last_check": "2026-12-10T15:00:45+00:00",
+   "last_success": "2026-12-10T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 17,
-   "fingerprint": "52c4e61000b6412b",
+   "fingerprint": "e3a37eb454f0e951",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T13:00:45+00:00",
      "status": "ok",
@@ -7781,16 +7791,6 @@
     },
     {
      "at": "2026-12-08T05:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T03:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12295,15 +12295,25 @@
      "first_seen": "2026-12-10T09:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T13:00:55+00:00",
-   "last_success": "2026-12-10T13:00:55+00:00",
+   "last_check": "2026-12-10T15:00:47+00:00",
+   "last_success": "2026-12-10T15:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 162,
-   "fingerprint": "420a2f2f4c1bc014",
+   "item_count": 158,
+   "fingerprint": "384b3e5fb7158f8a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T15:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 158,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T13:00:55+00:00",
      "status": "ok",
@@ -12771,32 +12781,16 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-08T03:00:50+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 137,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "미국 인디애나 반도체 제조시스템(MES) 개발 전문가 영입 (계약직)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262661",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "2026년 12월 SK핀크스 시설관리 채용공고",
-    "2026년 12월 SK핀크스 개발사업 채용공고",
-    "[SK디앤디] 안전보건 담당 경력직 채용",
-    "[SK디앤디] 건축설계 담당 경력직 채용",
-    "제조 설비OT 사업 보건관리 담당자 영입 (계약직)"
+    "제조 설비OT 사업 보건관리 담당자 영입 (계약직)",
+    "SK피아이씨글로벌 회계 경력사원 채용(원가/손익)",
+    "Electronics and Control Engineer – Prototyping & Innovation Specialist",
+    "2027 Junior Talent 채용 (반도체 PJT 촉탁)",
+    "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고"
    ],
    "health": {
     "issue": "",
@@ -15148,15 +15142,25 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T13:00:56+00:00",
-   "last_success": "2026-12-10T13:00:56+00:00",
+   "last_check": "2026-12-10T15:00:48+00:00",
+   "last_success": "2026-12-10T15:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 81,
-   "fingerprint": "0d0ddaea91f2dbc8",
+   "item_count": 76,
+   "fingerprint": "ef09d5c112901404",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T15:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 76,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T13:00:56+00:00",
      "status": "ok",
@@ -15446,26 +15450,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T03:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 77,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 포항하이테크센터 고객응대 및 수납",
-    "[계약직] 인천하이테크센터 고객응대 및 수납",
-    "[계약직] 동부하이테크센터 드라이버",
-    "[계약직] 강릉하이테크센터 파츠딜리버리",
-    "[계약직] 강릉하이테크센터 고객응대 및 수납"
+    "[계약직] 수원하이테크센터 고객응대 및 수납",
+    "[계약직] 포항하이테크센터 파츠딜리버리",
+    "[계약직] 청주하이테크센터 고객응대 및 수납",
+    "[계약직] 북부하이테크센터 고객응대 및 수납",
+    "[계약직] 군산하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -16245,15 +16239,25 @@
      "first_seen": "2026-12-10T01:00:48+00:00"
     }
    },
-   "last_check": "2026-12-10T13:00:58+00:00",
-   "last_success": "2026-12-10T13:00:58+00:00",
+   "last_check": "2026-12-10T15:00:51+00:00",
+   "last_success": "2026-12-10T15:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 1,
-   "fingerprint": "77b4f7ad6550ed68",
+   "fingerprint": "980c7b5875a83269",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T15:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T13:00:58+00:00",
      "status": "ok",
@@ -16536,16 +16540,6 @@
     },
     {
      "at": "2026-12-08T05:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T03:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
