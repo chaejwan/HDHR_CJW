@@ -1,20 +1,20 @@
 {
- "at": "2026-12-10T07:00:52+00:00",
+ "at": "2026-12-10T09:00:48+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 7건 · 점검 2건). 12-11 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 8건 · 점검 2건). 12-11 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 7,
+  "items": 8,
   "alerts": 2,
   "since": "2026-12-10T01:00:50+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48491984126",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48510114491",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +22,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 45,
+   "item_count": 44,
    "method": "json",
    "note": "",
    "error": "",
@@ -46,19 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 161,
+   "item_count": 162,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[SK플래닛] 변호사 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262686",
-     "date": ""
-    },
-    {
-     "title": "광고 사업 리더",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262705",
+     "title": "[엔솔브] 발전소 전기설비 관리 담당 구성원 채용 (경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262707",
      "date": ""
     }
    ]
@@ -69,7 +64,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 80,
+   "item_count": 81,
    "method": "json",
    "note": "",
    "error": "",
