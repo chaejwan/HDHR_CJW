@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-11 06:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-11 08:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 253 · 한화 141 · 현대자동차 77 · 삼성 24 · 한화오션 5
+SK 252 · 한화 141 · 현대자동차 77 · 삼성 25 · 한화오션 5
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 삼성 | [삼성전기 경력사원 채용\(패키지 구매 부문\)](https://www.samsungcareers.com/hr/?no=23664) | 2026-12-11 \~ 2026-12-24 | 2026-12-11 08:00 |
 | SK | [\[엔솔브\] 발전소 전기설비 관리 담당 구성원 채용 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262707) | — | 2026-12-10 18:00 |
 | SK | [\[SK플래닛\] 변호사 채용](https://www.skcareers.com/Recruit/Detail/R262686) | — | 2026-12-10 16:00 |
 | SK | [광고 사업 리더](https://www.skcareers.com/Recruit/Detail/R262705) | — | 2026-12-10 16:00 |
@@ -509,4 +510,3 @@ SK 253 · 한화 141 · 현대자동차 77 · 삼성 24 · 한화오션 5
 | SK | [SAP BW/BDC/BI/Data Analytics 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262392) | — | 2026-10-30 16:00 |
 | 한화오션 | [\[경영지원\] 회계결산 경력사원 채용](https://recruit-hanwhaocean.com/ko/o/242591) | — | 2026-10-30 11:41 |
 | SK | [SK플라즈마 임상개발 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262390) | — | 2026-10-30 10:00 |
-| SK | [반도체플랜트 PJT계약직\(촉탁\) 모집공고\('26.10\)](https://www.skcareers.com/Recruit/Detail/R262388) | — | 2026-10-30 00:00 |

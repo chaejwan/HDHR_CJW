@@ -2914,8 +2914,8 @@
      "first_seen": "2026-12-10T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-10T21:00:41+00:00",
-   "last_success": "2026-12-10T21:00:41+00:00",
+   "last_check": "2026-12-10T23:00:40+00:00",
+   "last_success": "2026-12-10T23:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2923,6 +2923,16 @@
    "fingerprint": "f3b8b963e3f50b16",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T23:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T21:00:41+00:00",
      "status": "ok",
@@ -3228,16 +3238,6 @@
     },
     {
      "at": "2026-12-08T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 46,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T11:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7472,8 +7472,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-10T21:00:42+00:00",
-   "last_success": "2026-12-10T21:00:42+00:00",
+   "last_check": "2026-12-10T23:00:41+00:00",
+   "last_success": "2026-12-10T23:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7481,6 +7481,16 @@
    "fingerprint": "e3a37eb454f0e951",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T23:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T21:00:42+00:00",
      "status": "ok",
@@ -7769,16 +7779,6 @@
     },
     {
      "at": "2026-12-08T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T11:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12283,8 +12283,8 @@
      "first_seen": "2026-12-10T09:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T21:00:46+00:00",
-   "last_success": "2026-12-10T21:00:46+00:00",
+   "last_check": "2026-12-10T23:00:46+00:00",
+   "last_success": "2026-12-10T23:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12292,6 +12292,16 @@
    "fingerprint": "384b3e5fb7158f8a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T23:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 158,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T21:00:46+00:00",
      "status": "ok",
@@ -12725,22 +12735,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T11:00:52+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 141,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[신입] SK바이오텍 설비관리 운전원 신입사원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262676",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15102,8 +15096,8 @@
      "first_seen": "2026-12-07T07:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T21:00:47+00:00",
-   "last_success": "2026-12-10T21:00:47+00:00",
+   "last_check": "2026-12-10T23:00:48+00:00",
+   "last_success": "2026-12-10T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15111,6 +15105,16 @@
    "fingerprint": "151d53cb7d94a676",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 76,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T21:00:47+00:00",
      "status": "ok",
@@ -15393,16 +15397,6 @@
     },
     {
      "at": "2026-12-08T13:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 77,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T11:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16197,17 +16191,39 @@
      "url": "https://www.samsungcareers.com/hr/?no=23646",
      "date": "2026.12.10 ~ 2026.12.21",
      "first_seen": "2026-12-10T01:00:48+00:00"
+    },
+    "fed8a08773a03905": {
+     "title": "삼성전기 경력사원 채용(패키지 구매 부문)",
+     "url": "https://www.samsungcareers.com/hr/?no=23664",
+     "date": "2026.12.11 ~ 2026.12.24",
+     "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-10T21:00:50+00:00",
-   "last_success": "2026-12-10T21:00:50+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-10T23:00:50+00:00",
+   "last_success": "2026-12-10T23:00:50+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 1,
-   "fingerprint": "980c7b5875a83269",
+   "item_count": 2,
+   "fingerprint": "47dd295e24402025",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-10T23:00:50+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "삼성전기 경력사원 채용(패키지 구매 부문)",
+       "url": "https://www.samsungcareers.com/hr/?no=23664",
+       "date": "2026.12.11 ~ 2026.12.24"
+      }
+     ]
+    },
     {
      "at": "2026-12-10T21:00:50+00:00",
      "status": "ok",
@@ -16497,21 +16513,12 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T11:00:56+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "삼성전기 경력사원 채용(패키지 구매 부문)",
     "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)"
    ],
    "health": {
@@ -16519,119 +16526,16 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-07T09:00:51+00:00"
+   "last_new_at": "2026-12-10T23:00:50+00:00"
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
-    "date": "2026.12.23 17:00",
-    "found_at": "2026-12-10T01:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 제품안전품질팀 사무지원직 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262675",
-    "date": "",
-    "found_at": "2026-12-10T01:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Module 엔지니어 경력직(정규) 영입 - 설계/제작/설치/공정 관리 포지션",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262704",
-    "date": "",
-    "found_at": "2026-12-10T01:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "AI Security 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262672",
-    "date": "",
-    "found_at": "2026-12-10T01:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Senior Data Engineer 구성원 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262690",
-    "date": "",
-    "found_at": "2026-12-10T05:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK플래닛] 변호사 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262686",
-    "date": "",
-    "found_at": "2026-12-10T07:00:52+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "광고 사업 리더",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262705",
-    "date": "",
-    "found_at": "2026-12-10T07:00:52+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[엔솔브] 발전소 전기설비 관리 담당 구성원 채용 (경력)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262707",
-    "date": "",
-    "found_at": "2026-12-10T09:00:48+00:00"
-   }
-  ],
-  "alerts": [
-   {
-    "site_id": "samsungcareers-com-hr",
-    "site_name": "삼성",
-    "site_url": "https://www.samsungcareers.com/hr/list.data",
-    "site_link": "https://www.samsungcareers.com/hr/",
-    "kind": "relisted",
-    "label": "기억하던 공고와 지금 목록이 하나도 겹치지 않습니다",
-    "detail": "읽는 방식이 바뀐 것으로 보고 지금 목록을 기준으로 다시 저장했습니다. 설정을 바꾼 직후라면 정상입니다. 그런 적이 없다면 사이트 구조가 변경됐을 수 있으니 설정 화면에서 수집 예시를 확인해 주세요.",
-    "recovered": false
-   },
-   {
-    "site_id": "samsungcareers-com-hr",
-    "site_name": "삼성",
-    "site_url": "https://www.samsungcareers.com/hr/list.data",
-    "site_link": "https://www.samsungcareers.com/hr/",
-    "kind": "relisted",
-    "label": "기억하던 공고와 지금 목록이 하나도 겹치지 않습니다",
-    "detail": "다시 정상으로 확인됐습니다.",
-    "recovered": true
-   }
-  ],
-  "since": "2026-12-10T01:00:50+00:00",
-  "last_sent": "2026-12-09T23:01:02+00:00"
+  "items": [],
+  "alerts": [],
+  "since": "",
+  "last_sent": "2026-12-10T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "반도체플랜트 PJT계약직(촉탁) 모집공고('26.10)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262388",
-   "date": "",
-   "found_at": "2026-10-29T15:00:53+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21122,6 +21026,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262707",
    "date": "",
    "found_at": "2026-12-10T09:00:48+00:00"
+  },
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "title": "삼성전기 경력사원 채용(패키지 구매 부문)",
+   "url": "https://www.samsungcareers.com/hr/?no=23664",
+   "date": "2026.12.11 ~ 2026.12.24",
+   "found_at": "2026-12-10T23:00:52+00:00"
   }
  ]
 }
