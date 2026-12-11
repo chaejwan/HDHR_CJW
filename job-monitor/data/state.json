@@ -2912,17 +2912,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
      "date": "2026.12.23 17:00",
      "first_seen": "2026-12-10T01:00:39+00:00"
+    },
+    "a7b64ed63ea32b6e": {
+     "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20285",
+     "date": "2026.12.20 23:59",
+     "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-10T23:00:40+00:00",
-   "last_success": "2026-12-10T23:00:40+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-11T01:00:39+00:00",
+   "last_success": "2026-12-11T01:00:39+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 44,
-   "fingerprint": "f3b8b963e3f50b16",
+   "item_count": 45,
+   "fingerprint": "c9228e96ed612fdb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T01:00:39+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20285",
+       "date": "2026.12.20 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-10T23:00:40+00:00",
      "status": "ok",
@@ -3235,16 +3257,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 46,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3261,7 +3273,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-10T01:00:39+00:00"
+   "last_new_at": "2026-12-11T01:00:39+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7472,8 +7484,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-10T23:00:41+00:00",
-   "last_success": "2026-12-10T23:00:41+00:00",
+   "last_check": "2026-12-11T01:00:39+00:00",
+   "last_success": "2026-12-11T01:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7481,6 +7493,16 @@
    "fingerprint": "e3a37eb454f0e951",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T01:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T23:00:41+00:00",
      "status": "ok",
@@ -7769,16 +7791,6 @@
     },
     {
      "at": "2026-12-08T15:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-08T13:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12281,17 +12293,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262707",
      "date": "",
      "first_seen": "2026-12-10T09:00:43+00:00"
+    },
+    "c7caa5a5a6334ded": {
+     "title": "[나래에너지서비스(O&M) 이천/청주사업소 장애인 사원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262708",
+     "date": "",
+     "first_seen": "2026-12-11T01:00:42+00:00"
     }
    },
-   "last_check": "2026-12-10T23:00:46+00:00",
-   "last_success": "2026-12-10T23:00:46+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-11T01:00:42+00:00",
+   "last_success": "2026-12-11T01:00:42+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 158,
-   "fingerprint": "384b3e5fb7158f8a",
+   "item_count": 160,
+   "fingerprint": "1fbee802d7e90da2",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T01:00:42+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 160,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[나래에너지서비스(O&M) 이천/청주사업소 장애인 사원 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262708",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-10T23:00:46+00:00",
      "status": "ok",
@@ -12725,16 +12759,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T13:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 141,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12751,7 +12775,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-10T09:00:43+00:00"
+   "last_new_at": "2026-12-11T01:00:42+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15094,17 +15118,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=300",
      "date": "20261221",
      "first_seen": "2026-12-07T07:00:43+00:00"
+    },
+    "36af87f891598a87": {
+     "title": "[계약직] 교육행정지원 (장애인 제한경쟁)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=307",
+     "date": "20261225",
+     "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-10T23:00:48+00:00",
-   "last_success": "2026-12-10T23:00:48+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-11T01:00:43+00:00",
+   "last_success": "2026-12-11T01:00:43+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
    "item_count": 76,
-   "fingerprint": "151d53cb7d94a676",
+   "fingerprint": "836fe6775c8b9566",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T01:00:43+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 76,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] 교육행정지원 (장애인 제한경쟁)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=307",
+       "date": "20261225"
+      }
+     ]
+    },
     {
      "at": "2026-12-10T23:00:48+00:00",
      "status": "ok",
@@ -15394,16 +15440,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T13:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 77,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15420,7 +15456,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-07T07:00:43+00:00"
+   "last_new_at": "2026-12-11T01:00:43+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16199,15 +16235,25 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-10T23:00:50+00:00",
-   "last_success": "2026-12-10T23:00:50+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-11T01:00:44+00:00",
+   "last_success": "2026-12-11T01:00:44+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 2,
    "fingerprint": "47dd295e24402025",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T01:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-10T23:00:50+00:00",
      "status": "new",
@@ -16503,16 +16549,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-08T13:00:55+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16530,39 +16566,40 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20285",
+    "date": "2026.12.20 23:59",
+    "found_at": "2026-12-11T01:00:45+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[나래에너지서비스(O&M) 이천/청주사업소 장애인 사원 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262708",
+    "date": "",
+    "found_at": "2026-12-11T01:00:45+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 교육행정지원 (장애인 제한경쟁)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=307",
+    "date": "20261225",
+    "found_at": "2026-12-11T01:00:45+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-11T01:00:45+00:00",
   "last_sent": "2026-12-10T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 임상개발 경력 구성원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262390",
-   "date": "",
-   "found_at": "2026-10-30T01:00:50+00:00"
-  },
-  {
-   "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
-   "site_name": "한화오션",
-   "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
-   "title": "[경영지원] 회계결산 경력사원 채용",
-   "url": "https://recruit-hanwhaocean.com/ko/o/242591",
-   "date": "",
-   "found_at": "2026-10-30T02:41:21+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "2026년 SK가스 이사회 사무국 운영지원 포지션(계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262393",
-   "date": "",
-   "found_at": "2026-10-30T07:00:47+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21035,6 +21072,33 @@
    "url": "https://www.samsungcareers.com/hr/?no=23664",
    "date": "2026.12.11 ~ 2026.12.24",
    "found_at": "2026-12-10T23:00:52+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "2027년 상반기 대졸 신입사원 채용 (외주관리)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20285",
+   "date": "2026.12.20 23:59",
+   "found_at": "2026-12-11T01:00:45+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[나래에너지서비스(O&M) 이천/청주사업소 장애인 사원 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262708",
+   "date": "",
+   "found_at": "2026-12-11T01:00:45+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 교육행정지원 (장애인 제한경쟁)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=307",
+   "date": "20261225",
+   "found_at": "2026-12-11T01:00:45+00:00"
   }
  ]
 }

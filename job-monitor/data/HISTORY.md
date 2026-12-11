@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-11 08:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-11 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 252 · 한화 141 · 현대자동차 77 · 삼성 25 · 한화오션 5
+SK 251 · 한화 142 · 현대자동차 78 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [2027년 상반기 대졸 신입사원 채용 \(외주관리\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20285) | 2026-12-20 23:59 | 2026-12-11 10:00 |
+| SK | [\[나래에너지서비스\(O\&M\) 이천/청주사업소 장애인 사원 영입](https://www.skcareers.com/Recruit/Detail/R262708) | — | 2026-12-11 10:00 |
+| 현대자동차 | [\[계약직\] 교육행정지원 \(장애인 제한경쟁\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=307) | 2026-12-25 | 2026-12-11 10:00 |
 | 삼성 | [삼성전기 경력사원 채용\(패키지 구매 부문\)](https://www.samsungcareers.com/hr/?no=23664) | 2026-12-11 \~ 2026-12-24 | 2026-12-11 08:00 |
 | SK | [\[엔솔브\] 발전소 전기설비 관리 담당 구성원 채용 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262707) | — | 2026-12-10 18:00 |
 | SK | [\[SK플래닛\] 변호사 채용](https://www.skcareers.com/Recruit/Detail/R262686) | — | 2026-12-10 16:00 |
@@ -506,7 +509,4 @@ SK 252 · 한화 141 · 현대자동차 77 · 삼성 25 · 한화오션 5
 | 삼성 | [삼성바이오에피스 경력사원 채용\(R\&D, Medical/임상, 기술이전, Commercial, AI\)](https://www.samsungcareers.com/hr/?no=23407) | 2026-11-02 \~ 2026-11-13 | 2026-11-02 10:03 |
 | SK | [\[SK케미칼\] 의약품 생산공정관리 담당자 경력 모집](https://www.skcareers.com/Recruit/Detail/R262353) | — | 2026-11-02 00:03 |
 | SK | [2027 SK AIGEN 1기 모집](https://www.skcareers.com/Recruit/Detail/R262215) | — | 2026-11-01 10:03 |
-| SK | [2026년 SK가스 이사회 사무국 운영지원 포지션\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262393) | — | 2026-10-30 16:00 |
 | SK | [SAP BW/BDC/BI/Data Analytics 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262392) | — | 2026-10-30 16:00 |
-| 한화오션 | [\[경영지원\] 회계결산 경력사원 채용](https://recruit-hanwhaocean.com/ko/o/242591) | — | 2026-10-30 11:41 |
-| SK | [SK플라즈마 임상개발 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262390) | — | 2026-10-30 10:00 |
