@@ -2920,15 +2920,25 @@
      "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-11T12:08:14+00:00",
-   "last_success": "2026-12-11T11:00:51+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-11T15:00:42+00:00",
+   "last_success": "2026-12-11T15:00:42+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 42,
    "fingerprint": "3254c1b1b764ce85",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T15:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T12:08:14+00:00",
      "status": "error",
@@ -3247,20 +3257,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-09T03:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 46,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "[특수선사업부] 안전관리 분야 계약직 채용",
     "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
@@ -7484,15 +7484,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-11T12:09:12+00:00",
-   "last_success": "2026-12-11T12:09:12+00:00",
+   "last_check": "2026-12-11T15:00:43+00:00",
+   "last_success": "2026-12-11T15:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 17,
-   "fingerprint": "e3a37eb454f0e951",
+   "fingerprint": "d83e91a526b33f01",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T15:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T12:09:12+00:00",
      "status": "ok",
@@ -7781,16 +7791,6 @@
     },
     {
      "at": "2026-12-09T05:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T03:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12337,15 +12337,25 @@
      "first_seen": "2026-12-11T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-11T12:09:15+00:00",
-   "last_success": "2026-12-11T12:09:15+00:00",
+   "last_check": "2026-12-11T15:00:46+00:00",
+   "last_success": "2026-12-11T15:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 164,
-   "fingerprint": "66df2d01485e5d07",
+   "item_count": 163,
+   "fingerprint": "2cf591eb334c9ceb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T15:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T12:09:15+00:00",
      "status": "ok",
@@ -12811,32 +12821,16 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-09T03:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 140,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "구매 지원 담당자 (계약직)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262679",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "제조 설비OT 사업 보건관리 담당자 영입 (계약직)",
     "SK피아이씨글로벌 회계 경력사원 채용(원가/손익)",
     "Electronics and Control Engineer – Prototyping & Innovation Specialist",
     "2027 Junior Talent 채용 (반도체 PJT 촉탁)",
-    "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고"
+    "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고",
+    "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)"
    ],
    "health": {
     "issue": "",
@@ -15194,15 +15188,25 @@
      "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-11T12:09:16+00:00",
-   "last_success": "2026-12-11T12:09:16+00:00",
+   "last_check": "2026-12-11T15:00:48+00:00",
+   "last_success": "2026-12-11T15:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 76,
-   "fingerprint": "bc1cdbf2355c1f75",
+   "item_count": 75,
+   "fingerprint": "bca8d4f73c33e18b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T15:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 75,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T12:09:16+00:00",
      "status": "ok",
@@ -15498,26 +15502,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-09T03:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 76,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 수원하이테크센터 고객응대 및 수납",
     "[계약직] 포항하이테크센터 파츠딜리버리",
     "[계약직] 청주하이테크센터 고객응대 및 수납",
     "[계약직] 북부하이테크센터 고객응대 및 수납",
-    "[계약직] 군산하이테크센터 고객응대 및 수납"
+    "[계약직] 군산하이테크센터 고객응대 및 수납",
+    "[계약직] 광주하이테크센터 파츠딜리버리"
    ],
    "health": {
     "issue": "",
@@ -16303,15 +16297,25 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-11T12:09:18+00:00",
-   "last_success": "2026-12-11T12:09:18+00:00",
+   "last_check": "2026-12-11T15:00:50+00:00",
+   "last_success": "2026-12-11T15:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 2,
-   "fingerprint": "47dd295e24402025",
+   "fingerprint": "50644502a9520a1f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T15:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T12:09:18+00:00",
      "status": "ok",
@@ -16600,16 +16604,6 @@
     },
     {
      "at": "2026-12-09T05:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T03:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
