@@ -1,20 +1,20 @@
 {
- "at": "2026-12-11T05:00:49+00:00",
+ "at": "2026-12-11T07:00:50+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 5,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 3건 · 점검 0건). 12-14 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 8건 · 점검 0건). 12-14 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 3,
+  "items": 8,
   "alerts": 0,
   "since": "2026-12-11T01:00:45+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48717437315",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/48732790559",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +22,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 45,
+   "item_count": 43,
    "method": "json",
    "note": "",
    "error": "",
@@ -45,12 +45,38 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 159,
+   "status": "new",
+   "item_count": 163,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "2026년 행복모아(주) 구매 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262710",
+     "date": ""
+    },
+    {
+     "title": "[SK오션플랜트] 기술영업/견적/설계 구성원 모집(경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262712",
+     "date": ""
+    },
+    {
+     "title": "[SK인텔릭스] 가전 펌웨어 SW 개발 경력 인재 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262687",
+     "date": ""
+    },
+    {
+     "title": "반도체 R&D 시스템 아키텍처 설계·기술 리딩 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262709",
+     "date": ""
+    },
+    {
+     "title": "반도체 R&D 시스템 사업 PM급 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262711",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
