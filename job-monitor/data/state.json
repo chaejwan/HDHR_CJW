@@ -2920,8 +2920,8 @@
      "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-11T17:00:44+00:00",
-   "last_success": "2026-12-11T17:00:44+00:00",
+   "last_check": "2026-12-11T19:00:41+00:00",
+   "last_success": "2026-12-11T19:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2929,6 +2929,16 @@
    "fingerprint": "3254c1b1b764ce85",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T19:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T17:00:44+00:00",
      "status": "ok",
@@ -3234,27 +3244,6 @@
        "title": "경력직 채용_지속가능전략팀 (ESG 전문인력)",
        "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
        "date": "2026.12.18 17:00"
-      }
-     ]
-    },
-    {
-     "at": "2026-12-09T07:00:39+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 45,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[공고연장][판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251",
-       "date": "2026.12.13 23:59"
-      },
-      {
-       "title": "[공고연장][판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250",
-       "date": "2026.12.13 23:59"
       }
      ]
     }
@@ -7484,8 +7473,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-11T17:00:45+00:00",
-   "last_success": "2026-12-11T17:00:45+00:00",
+   "last_check": "2026-12-11T19:00:42+00:00",
+   "last_success": "2026-12-11T19:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7493,6 +7482,16 @@
    "fingerprint": "d83e91a526b33f01",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T19:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T17:00:45+00:00",
      "status": "ok",
@@ -7782,22 +7781,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-09T07:00:41+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[경영지원] 근무/근태관리 사무직 채용",
-       "url": "https://recruit-hanwhaocean.com/ko/o/247903",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -12337,8 +12320,8 @@
      "first_seen": "2026-12-11T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-11T17:00:47+00:00",
-   "last_success": "2026-12-11T17:00:47+00:00",
+   "last_check": "2026-12-11T19:00:48+00:00",
+   "last_success": "2026-12-11T19:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12346,6 +12329,16 @@
    "fingerprint": "2cf591eb334c9ceb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T19:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T17:00:47+00:00",
      "status": "ok",
@@ -12779,27 +12772,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-09T07:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 146,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "SK온 System평가팀 기술감독직 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262688",
-       "date": ""
-      },
-      {
-       "title": "[SK인텔릭스] 정수기/공기청정기 설계 경력 인재 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262687",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15167,8 +15139,8 @@
      "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-11T17:00:50+00:00",
-   "last_success": "2026-12-11T17:00:50+00:00",
+   "last_check": "2026-12-11T19:00:49+00:00",
+   "last_success": "2026-12-11T19:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15176,6 +15148,16 @@
    "fingerprint": "1069af7a431ddcb5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T19:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 75,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T17:00:50+00:00",
      "status": "ok",
@@ -15468,16 +15450,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 79,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T07:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 76,
      "error": "",
      "note": "",
      "new": []
@@ -16276,8 +16248,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-11T17:00:52+00:00",
-   "last_success": "2026-12-11T17:00:52+00:00",
+   "last_check": "2026-12-11T19:00:51+00:00",
+   "last_success": "2026-12-11T19:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16285,6 +16257,16 @@
    "fingerprint": "50644502a9520a1f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-11T19:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T17:00:52+00:00",
      "status": "ok",
@@ -16573,16 +16555,6 @@
     },
     {
      "at": "2026-12-09T09:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T07:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
