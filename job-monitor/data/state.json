@@ -2920,8 +2920,8 @@
      "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-11T23:00:37+00:00",
-   "last_success": "2026-12-11T23:00:37+00:00",
+   "last_check": "2026-12-12T01:00:38+00:00",
+   "last_success": "2026-12-12T01:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2929,6 +2929,16 @@
    "fingerprint": "3254c1b1b764ce85",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T01:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T23:00:37+00:00",
      "status": "ok",
@@ -3223,16 +3233,6 @@
     },
     {
      "at": "2026-12-09T15:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 44,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T13:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7467,8 +7467,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-11T23:00:38+00:00",
-   "last_success": "2026-12-11T23:00:38+00:00",
+   "last_check": "2026-12-12T01:00:39+00:00",
+   "last_success": "2026-12-12T01:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7476,6 +7476,16 @@
    "fingerprint": "d83e91a526b33f01",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T01:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T23:00:38+00:00",
      "status": "ok",
@@ -7758,16 +7768,6 @@
     },
     {
      "at": "2026-12-09T15:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T13:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12314,8 +12314,8 @@
      "first_seen": "2026-12-11T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-11T23:00:43+00:00",
-   "last_success": "2026-12-11T23:00:43+00:00",
+   "last_check": "2026-12-12T01:00:43+00:00",
+   "last_success": "2026-12-12T01:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12323,6 +12323,16 @@
    "fingerprint": "2cf591eb334c9ceb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T01:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T23:00:43+00:00",
      "status": "ok",
@@ -12727,42 +12737,6 @@
       {
        "title": "[SK에어코어] 토목건축 엔지니어",
        "url": "https://www.skcareers.com/Recruit/Detail/R262703",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-09T13:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 5,
-     "item_count": 151,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "용인 부속의원 전문의(안과) 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262691",
-       "date": ""
-      },
-      {
-       "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262692",
-       "date": ""
-      },
-      {
-       "title": "[SK에어코어] 기계배관 설계/시공감독",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262693",
-       "date": ""
-      },
-      {
-       "title": "[SK에어코어] 산업가스 플랜트 계장설계 및 엔지니어링",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262694",
-       "date": ""
-      },
-      {
-       "title": "[SK에어코어] 산업가스 플랜트 공정설계 및 엔지니어링",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262695",
        "date": ""
       }
      ]
@@ -15133,8 +15107,8 @@
      "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-11T23:00:44+00:00",
-   "last_success": "2026-12-11T23:00:44+00:00",
+   "last_check": "2026-12-12T01:00:44+00:00",
+   "last_success": "2026-12-12T01:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15142,6 +15116,16 @@
    "fingerprint": "1069af7a431ddcb5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T01:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 75,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T23:00:44+00:00",
      "status": "ok",
@@ -15434,16 +15418,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 78,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 79,
      "error": "",
      "note": "",
      "new": []
@@ -16242,8 +16216,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-11T23:00:46+00:00",
-   "last_success": "2026-12-11T23:00:46+00:00",
+   "last_check": "2026-12-12T01:00:46+00:00",
+   "last_success": "2026-12-12T01:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16251,6 +16225,16 @@
    "fingerprint": "50644502a9520a1f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T01:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-11T23:00:46+00:00",
      "status": "ok",
@@ -16539,16 +16523,6 @@
     },
     {
      "at": "2026-12-09T15:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-09T13:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
