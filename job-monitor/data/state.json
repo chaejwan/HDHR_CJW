@@ -2920,8 +2920,8 @@
      "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-12T15:00:48+00:00",
-   "last_success": "2026-12-12T15:00:48+00:00",
+   "last_check": "2026-12-12T17:00:37+00:00",
+   "last_success": "2026-12-12T17:00:37+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2929,6 +2929,16 @@
    "fingerprint": "3254c1b1b764ce85",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T17:00:37+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-12T15:00:48+00:00",
      "status": "ok",
@@ -3217,16 +3227,6 @@
     },
     {
      "at": "2026-12-10T07:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 45,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-10T05:00:39+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7461,8 +7461,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-12T15:00:49+00:00",
-   "last_success": "2026-12-12T15:00:49+00:00",
+   "last_check": "2026-12-12T17:00:38+00:00",
+   "last_success": "2026-12-12T17:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7470,6 +7470,16 @@
    "fingerprint": "c5d61e2b4d06329e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T17:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 17,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-12T15:00:49+00:00",
      "status": "ok",
@@ -7752,16 +7762,6 @@
     },
     {
      "at": "2026-12-10T07:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-10T05:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12308,8 +12308,8 @@
      "first_seen": "2026-12-11T09:00:44+00:00"
     }
    },
-   "last_check": "2026-12-12T15:00:50+00:00",
-   "last_success": "2026-12-12T15:00:50+00:00",
+   "last_check": "2026-12-12T17:00:42+00:00",
+   "last_success": "2026-12-12T17:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12317,6 +12317,16 @@
    "fingerprint": "d650abfb18361d73",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T17:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-12T15:00:50+00:00",
      "status": "ok",
@@ -12658,22 +12668,6 @@
       {
        "title": "광고 사업 리더",
        "url": "https://www.skcareers.com/Recruit/Detail/R262705",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-10T05:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 160,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Senior Data Engineer 구성원 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262690",
        "date": ""
       }
      ]
@@ -15044,15 +15038,25 @@
      "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-12T15:00:51+00:00",
-   "last_success": "2026-12-12T15:00:51+00:00",
+   "last_check": "2026-12-12T17:00:44+00:00",
+   "last_success": "2026-12-12T17:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 75,
-   "fingerprint": "5c42fc6c9a951858",
+   "fingerprint": "b6335df1c86c57de",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T17:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 75,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-12T15:00:51+00:00",
      "status": "ok",
@@ -15345,16 +15349,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 80,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-10T05:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 78,
      "error": "",
      "note": "",
      "new": []
@@ -16153,8 +16147,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-12T15:00:53+00:00",
-   "last_success": "2026-12-12T15:00:53+00:00",
+   "last_check": "2026-12-12T17:00:46+00:00",
+   "last_success": "2026-12-12T17:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16162,6 +16156,16 @@
    "fingerprint": "db02923c76818c29",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-12T17:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-12T15:00:53+00:00",
      "status": "ok",
@@ -16450,16 +16454,6 @@
     },
     {
      "at": "2026-12-10T07:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 1,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-10T05:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
