@@ -2920,8 +2920,8 @@
      "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-13T17:00:42+00:00",
-   "last_success": "2026-12-13T17:00:42+00:00",
+   "last_check": "2026-12-13T19:00:37+00:00",
+   "last_success": "2026-12-13T19:00:37+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2929,6 +2929,16 @@
    "fingerprint": "7ab787a2e7d8e6ac",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T19:00:37+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 35,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T17:00:42+00:00",
      "status": "ok",
@@ -3215,16 +3225,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T07:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
      "error": "",
      "note": "",
      "new": []
@@ -7455,8 +7455,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-13T17:00:43+00:00",
-   "last_success": "2026-12-13T17:00:43+00:00",
+   "last_check": "2026-12-13T19:00:38+00:00",
+   "last_success": "2026-12-13T19:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7464,6 +7464,16 @@
    "fingerprint": "7892488aa4f94e77",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T19:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T17:00:43+00:00",
      "status": "ok",
@@ -7746,16 +7756,6 @@
     },
     {
      "at": "2026-12-11T09:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T07:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12308,8 +12308,8 @@
      "first_seen": "2026-12-13T15:00:45+00:00"
     }
    },
-   "last_check": "2026-12-13T17:00:44+00:00",
-   "last_success": "2026-12-13T17:00:44+00:00",
+   "last_check": "2026-12-13T19:00:41+00:00",
+   "last_success": "2026-12-13T19:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12317,6 +12317,16 @@
    "fingerprint": "5f77d521edc06b8d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T19:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 153,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T17:00:44+00:00",
      "status": "ok",
@@ -12615,42 +12625,6 @@
       {
        "title": "[SK오션플랜트/삼강에스앤씨] 구조/도장 품질검사 구성원 모집",
        "url": "https://www.skcareers.com/Recruit/Detail/R262714",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-11T07:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 5,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "2026년 행복모아(주) 구매 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262710",
-       "date": ""
-      },
-      {
-       "title": "[SK오션플랜트] 기술영업/견적/설계 구성원 모집(경력)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262712",
-       "date": ""
-      },
-      {
-       "title": "[SK인텔릭스] 가전 펌웨어 SW 개발 경력 인재 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262687",
-       "date": ""
-      },
-      {
-       "title": "반도체 R&D 시스템 아키텍처 설계·기술 리딩 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262709",
-       "date": ""
-      },
-      {
-       "title": "반도체 R&D 시스템 사업 PM급 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262711",
        "date": ""
       }
      ]
@@ -15021,15 +14995,25 @@
      "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-13T17:00:45+00:00",
-   "last_success": "2026-12-13T17:00:45+00:00",
+   "last_check": "2026-12-13T19:00:42+00:00",
+   "last_success": "2026-12-13T19:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 70,
-   "fingerprint": "d34f8b148aa3948f",
+   "fingerprint": "2410a799ae8c8f2f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T19:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 70,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T17:00:45+00:00",
      "status": "ok",
@@ -15312,16 +15296,6 @@
     },
     {
      "at": "2026-12-11T09:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 76,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T07:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16124,8 +16098,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-13T17:00:46+00:00",
-   "last_success": "2026-12-13T17:00:46+00:00",
+   "last_check": "2026-12-13T19:00:44+00:00",
+   "last_success": "2026-12-13T19:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16133,6 +16107,16 @@
    "fingerprint": "235571f5be25628b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T19:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T17:00:46+00:00",
      "status": "ok",
@@ -16415,16 +16399,6 @@
     },
     {
      "at": "2026-12-11T09:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T07:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
