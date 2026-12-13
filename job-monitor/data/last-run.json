@@ -1,7 +1,7 @@
 {
- "at": "2026-12-13T15:00:48+00:00",
+ "at": "2026-12-13T17:00:47+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,7 +14,7 @@
   "since": "2026-12-11T01:00:45+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49124929248",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49137639388",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,18 +45,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 153,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "Gas Plant Project 배관설계 담당",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262715",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
