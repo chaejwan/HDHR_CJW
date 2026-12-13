@@ -2920,15 +2920,25 @@
      "first_seen": "2026-12-11T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-13T13:00:37+00:00",
-   "last_success": "2026-12-13T13:00:37+00:00",
+   "last_check": "2026-12-13T15:00:38+00:00",
+   "last_success": "2026-12-13T15:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 42,
-   "fingerprint": "3254c1b1b764ce85",
+   "item_count": 35,
+   "fingerprint": "7ab787a2e7d8e6ac",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T15:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 35,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T13:00:37+00:00",
      "status": "ok",
@@ -3218,26 +3228,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T03:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 45,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[특수선사업부] 안전관리 분야 계약직 채용",
-    "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
-    "[공고연장][판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
-    "[공고연장][판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
-    "[한화라이프랩] 업무지원팀 담당자 채용"
+    "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
+    "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
+    "경력직 채용_기관컨설팅2센터",
+    "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
+    "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)"
    ],
    "health": {
     "issue": "",
@@ -7455,15 +7455,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-13T13:00:38+00:00",
-   "last_success": "2026-12-13T13:00:38+00:00",
+   "last_check": "2026-12-13T15:00:39+00:00",
+   "last_success": "2026-12-13T15:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 17,
-   "fingerprint": "c5d61e2b4d06329e",
+   "item_count": 16,
+   "fingerprint": "7892488aa4f94e77",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T15:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T13:00:38+00:00",
      "status": "ok",
@@ -7753,26 +7763,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T03:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[특수선사업부] 안전관리 분야 계약직 채용",
-    "[제조총괄] 안전팀 경력사원(계약직) 채용",
-    "[경영지원] 근무/근태관리 사무직 채용",
-    "[경영지원] 외국인 근로자 정착 지원(계약직) 채용",
-    "[경영지원] 회계결산 경력사원 채용"
+    "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
+    "[인재풀 등록] Energy Plant Unit 경력사원 채용",
+    "[인재풀 등록] 상선사업부 경력사원 채용",
+    "[경영지원] 법무 경력사원(국제 변호사) 채용",
+    "[경영지원] 전략기획 경력사원 채용"
    ],
    "health": {
     "issue": "",
@@ -12300,17 +12300,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262714",
      "date": "",
      "first_seen": "2026-12-11T09:00:44+00:00"
+    },
+    "ccbecd516f92f565": {
+     "title": "Gas Plant Project 배관설계 담당",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262715",
+     "date": "",
+     "first_seen": "2026-12-13T15:00:45+00:00"
     }
    },
-   "last_check": "2026-12-13T13:00:43+00:00",
-   "last_success": "2026-12-13T13:00:43+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-13T15:00:45+00:00",
+   "last_success": "2026-12-13T15:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 163,
-   "fingerprint": "d650abfb18361d73",
+   "item_count": 153,
+   "fingerprint": "5f77d521edc06b8d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T15:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 153,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Gas Plant Project 배관설계 담당",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262715",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-13T13:00:43+00:00",
      "status": "ok",
@@ -12632,33 +12654,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T03:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 159,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "SK피아이씨글로벌 회계 경력사원 채용(원가/손익)",
-    "Electronics and Control Engineer – Prototyping & Innovation Specialist",
-    "2027 Junior Talent 채용 (반도체 PJT 촉탁)",
-    "L HOUSE 완제생산실(완제 의약품 생산) 신입/경력 계약직 사원 3차 채용 공고",
-    "[SK오션플랜트/삼강에스앤씨] 장애인 구성원 모집(재택근무)"
+    "[경력] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 경력사원 모집",
+    "[경력] SK바이오텍 품질보증 약사(제조관리자) 경력사원 모집",
+    "[신입] SK바이오텍 품질보증 약사(제조관리자) 신입사원 모집",
+    "[신입] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 신입사원 모집",
+    "임상운영 경력사원 채용"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-11T09:00:44+00:00"
+   "last_new_at": "2026-12-13T15:00:45+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15009,15 +15021,25 @@
      "first_seen": "2026-12-11T01:00:43+00:00"
     }
    },
-   "last_check": "2026-12-13T13:00:44+00:00",
-   "last_success": "2026-12-13T13:00:44+00:00",
+   "last_check": "2026-12-13T15:00:46+00:00",
+   "last_success": "2026-12-13T15:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 75,
-   "fingerprint": "81dd002abaf40900",
+   "item_count": 70,
+   "fingerprint": "cef74e8f1df1a16e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T15:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 70,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T13:00:44+00:00",
      "status": "ok",
@@ -15307,26 +15329,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T03:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 76,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 포항하이테크센터 파츠딜리버리",
-    "[계약직] 청주하이테크센터 고객응대 및 수납",
-    "[계약직] 북부하이테크센터 고객응대 및 수납",
-    "[계약직] 군산하이테크센터 고객응대 및 수납",
-    "[계약직] 광주하이테크센터 파츠딜리버리"
+    "항공추진시스템용 모터 제어 SW 개발",
+    "차량 소프트웨어 구매",
+    "지식재산(IP)법무",
+    "정책 연구",
+    "에너지 기술/시장 동향 연구"
    ],
    "health": {
     "issue": "",
@@ -16112,15 +16124,25 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-13T13:00:47+00:00",
-   "last_success": "2026-12-13T13:00:47+00:00",
+   "last_check": "2026-12-13T15:00:47+00:00",
+   "last_success": "2026-12-13T15:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 2,
-   "fingerprint": "db02923c76818c29",
+   "fingerprint": "235571f5be25628b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-13T15:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-13T13:00:47+00:00",
      "status": "ok",
@@ -16410,16 +16432,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T03:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16518,6 +16530,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262714",
     "date": "",
     "found_at": "2026-12-11T09:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Gas Plant Project 배관설계 담당",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262715",
+    "date": "",
+    "found_at": "2026-12-13T15:00:48+00:00"
    }
   ],
   "alerts": [],
@@ -16525,15 +16546,6 @@
   "last_sent": "2026-12-10T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화솔루션 큐셀] 탠덤제조공정팀 신입/경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20098",
-   "date": "2026.11.27 23:59",
-   "found_at": "2026-11-02T07:00:47+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21024,6 +21036,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262714",
    "date": "",
    "found_at": "2026-12-11T09:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Gas Plant Project 배관설계 담당",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262715",
+   "date": "",
+   "found_at": "2026-12-13T15:00:48+00:00"
   }
  ]
 }

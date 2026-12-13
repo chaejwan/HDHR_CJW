@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-13 22:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-14 00:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 253 · 한화 142 · 현대자동차 77 · 삼성 24 · 한화오션 4
+SK 254 · 한화 141 · 현대자동차 77 · 삼성 24 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Gas Plant Project 배관설계 담당](https://www.skcareers.com/Recruit/Detail/R262715) | — | 2026-12-14 00:00 |
 | SK | [\[SK오션플랜트/삼강에스앤씨\] 구조/도장 품질검사 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262714) | — | 2026-12-11 18:00 |
 | SK | [2026년 행복모아\(주\) 구매 모집](https://www.skcareers.com/Recruit/Detail/R262710) | — | 2026-12-11 16:00 |
 | SK | [\[SK오션플랜트\] 기술영업/견적/설계 구성원 모집\(경력\)](https://www.skcareers.com/Recruit/Detail/R262712) | — | 2026-12-11 16:00 |
@@ -509,4 +510,3 @@ SK 253 · 한화 142 · 현대자동차 77 · 삼성 24 · 한화오션 4
 | SK | [SK플라즈마 자금/공시 담당 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262401) | — | 2026-11-02 20:00 |
 | 한화 | [\[한화솔루션 큐셀\] 탠덤제조공정팀 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20098) | 2026-11-27 23:59 | 2026-11-02 18:00 |
 | SK | [서비스산업 컨설턴트 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262398) | — | 2026-11-02 18:00 |
-| 한화 | [\[한화솔루션 큐셀\] 탠덤제조공정팀 신입/경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20098) | 2026-11-27 23:59 | 2026-11-02 16:00 |
