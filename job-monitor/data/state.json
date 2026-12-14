@@ -2930,17 +2930,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
      "date": "2026.12.20 23:59",
      "first_seen": "2026-12-14T07:00:38+00:00"
+    },
+    "e65b6ca8bf255983": {
+     "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+     "date": "2026.12.28 23:59",
+     "first_seen": "2026-12-14T09:00:39+00:00"
     }
    },
-   "last_check": "2026-12-14T07:00:38+00:00",
-   "last_success": "2026-12-14T07:00:38+00:00",
+   "last_check": "2026-12-14T09:00:39+00:00",
+   "last_success": "2026-12-14T09:00:39+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 37,
-   "fingerprint": "418c3d69e17cff54",
+   "item_count": 38,
+   "fingerprint": "8cb877ce2f86f26c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T09:00:39+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+       "date": "2026.12.28 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-14T07:00:38+00:00",
      "status": "new",
@@ -3242,16 +3264,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3268,7 +3280,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T07:00:38+00:00"
+   "last_new_at": "2026-12-14T09:00:39+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7479,8 +7491,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-14T07:00:39+00:00",
-   "last_success": "2026-12-14T07:00:39+00:00",
+   "last_check": "2026-12-14T09:00:40+00:00",
+   "last_success": "2026-12-14T09:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7488,6 +7500,16 @@
    "fingerprint": "7892488aa4f94e77",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T09:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T07:00:39+00:00",
      "status": "ok",
@@ -7770,16 +7792,6 @@
     },
     {
      "at": "2026-12-11T23:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T21:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12342,17 +12354,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262719",
      "date": "",
      "first_seen": "2026-12-14T07:00:41+00:00"
+    },
+    "5c0e7e0236ba10df": {
+     "title": "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262721",
+     "date": "",
+     "first_seen": "2026-12-14T09:00:43+00:00"
     }
    },
-   "last_check": "2026-12-14T07:00:41+00:00",
-   "last_success": "2026-12-14T07:00:41+00:00",
+   "last_check": "2026-12-14T09:00:43+00:00",
+   "last_success": "2026-12-14T09:00:43+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 155,
-   "fingerprint": "7fe57435e9ba1d86",
+   "item_count": 156,
+   "fingerprint": "67d83610fb197764",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T09:00:43+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 156,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262721",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-14T07:00:41+00:00",
      "status": "new",
@@ -12660,16 +12694,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T21:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12686,7 +12710,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T07:00:41+00:00"
+   "last_new_at": "2026-12-14T09:00:43+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15055,15 +15079,25 @@
      "first_seen": "2026-12-14T01:00:42+00:00"
     }
    },
-   "last_check": "2026-12-14T07:00:42+00:00",
-   "last_success": "2026-12-14T07:00:42+00:00",
+   "last_check": "2026-12-14T09:00:45+00:00",
+   "last_success": "2026-12-14T09:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 73,
-   "fingerprint": "b87d29277d7aa4f4",
+   "item_count": 60,
+   "fingerprint": "acc5bd0b411fc3ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T09:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 60,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T07:00:42+00:00",
      "status": "ok",
@@ -15369,26 +15403,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T21:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "항공추진시스템용 모터 제어 SW 개발",
-    "차량 소프트웨어 구매",
-    "지식재산(IP)법무",
-    "정책 연구",
-    "에너지 기술/시장 동향 연구"
+    "[계약직] 인증 중고차 컨택센터 고객상담",
+    "[계약직] 행정지원 서무 (장애인 제한경쟁)",
+    "[계약직] 사상하이테크센터 파츠딜리버리",
+    "[계약직] 행정지원",
+    "[계약직] 파이롯트센터 행정지원"
    ],
    "health": {
     "issue": "",
@@ -16174,8 +16198,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-14T07:00:44+00:00",
-   "last_success": "2026-12-14T07:00:44+00:00",
+   "last_check": "2026-12-14T09:00:47+00:00",
+   "last_success": "2026-12-14T09:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16183,6 +16207,16 @@
    "fingerprint": "235571f5be25628b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T09:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T07:00:44+00:00",
      "status": "ok",
@@ -16472,16 +16506,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T21:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16562,6 +16586,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262719",
     "date": "",
     "found_at": "2026-12-14T07:00:45+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+    "date": "2026.12.28 23:59",
+    "found_at": "2026-12-14T09:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262721",
+    "date": "",
+    "found_at": "2026-12-14T09:00:48+00:00"
    }
   ],
   "alerts": [],
@@ -16569,24 +16611,6 @@
   "last_sent": "2026-12-13T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 개발전략 경력 구성원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262406",
-   "date": "",
-   "found_at": "2026-11-03T03:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 항함희귀전문 의약품 영업 담당자(MR) 경력사원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262407",
-   "date": "",
-   "found_at": "2026-11-03T03:00:51+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21068,6 +21092,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262719",
    "date": "",
    "found_at": "2026-12-14T07:00:45+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+   "date": "2026.12.28 23:59",
+   "found_at": "2026-12-14T09:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262721",
+   "date": "",
+   "found_at": "2026-12-14T09:00:48+00:00"
   }
  ]
 }

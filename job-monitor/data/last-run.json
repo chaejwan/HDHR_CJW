@@ -1,20 +1,20 @@
 {
- "at": "2026-12-14T07:00:45+00:00",
+ "at": "2026-12-14T09:00:48+00:00",
  "checked": 5,
  "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 7건 · 점검 0건). 12-15 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 9건 · 점검 0건). 12-15 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 7,
+  "items": 9,
   "alerts": 0,
   "since": "2026-12-14T01:00:46+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49231595768",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49249673810",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,15 +22,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 37,
+   "item_count": 38,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
-     "date": "2026.12.20 23:59"
+     "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+     "date": "2026.12.28 23:59"
     }
    ]
   },
@@ -52,14 +52,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 155,
+   "item_count": 156,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "해외 변호사 (계약)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262719",
+     "title": "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262721",
      "date": ""
     }
    ]
@@ -70,7 +70,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 73,
+   "item_count": 60,
    "method": "json",
    "note": "",
    "error": "",
