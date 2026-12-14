@@ -1,32 +1,38 @@
 {
- "at": "2026-12-14T05:00:46+00:00",
+ "at": "2026-12-14T07:00:45+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 0건). 12-15 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 7건 · 점검 0건). 12-15 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 5,
+  "items": 7,
   "alerts": 0,
   "since": "2026-12-14T01:00:46+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49216228473",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49231595768",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 36,
+   "status": "new",
+   "item_count": 37,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
+     "date": "2026.12.20 23:59"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -45,12 +51,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 154,
+   "status": "new",
+   "item_count": 155,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "해외 변호사 (계약)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262719",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",

@@ -2924,17 +2924,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20281",
      "date": "2027.01.13 15:00",
      "first_seen": "2026-12-14T01:00:37+00:00"
+    },
+    "30da7eec2f78a476": {
+     "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
+     "date": "2026.12.20 23:59",
+     "first_seen": "2026-12-14T07:00:38+00:00"
     }
    },
-   "last_check": "2026-12-14T05:00:37+00:00",
-   "last_success": "2026-12-14T05:00:37+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-14T07:00:38+00:00",
+   "last_success": "2026-12-14T07:00:38+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 36,
-   "fingerprint": "e11003874150e93f",
+   "item_count": 37,
+   "fingerprint": "418c3d69e17cff54",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T07:00:38+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
+       "date": "2026.12.20 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-14T05:00:37+00:00",
      "status": "ok",
@@ -3230,16 +3252,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T19:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3256,7 +3268,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T01:00:37+00:00"
+   "last_new_at": "2026-12-14T07:00:38+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7467,8 +7479,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-14T05:00:38+00:00",
-   "last_success": "2026-12-14T05:00:38+00:00",
+   "last_check": "2026-12-14T07:00:39+00:00",
+   "last_success": "2026-12-14T07:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7476,6 +7488,16 @@
    "fingerprint": "7892488aa4f94e77",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T07:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T05:00:38+00:00",
      "status": "ok",
@@ -7758,16 +7780,6 @@
     },
     {
      "at": "2026-12-11T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T19:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12324,17 +12336,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262716",
      "date": "",
      "first_seen": "2026-12-14T03:00:52+00:00"
+    },
+    "5b529e7d9d21bf6c": {
+     "title": "해외 변호사 (계약)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262719",
+     "date": "",
+     "first_seen": "2026-12-14T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-14T05:00:42+00:00",
-   "last_success": "2026-12-14T05:00:42+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-14T07:00:41+00:00",
+   "last_success": "2026-12-14T07:00:41+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 154,
-   "fingerprint": "cb673c280ac00036",
+   "item_count": 155,
+   "fingerprint": "7fe57435e9ba1d86",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T07:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 155,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "해외 변호사 (계약)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262719",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-14T05:00:42+00:00",
      "status": "ok",
@@ -12636,16 +12670,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T19:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12662,7 +12686,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T03:00:52+00:00"
+   "last_new_at": "2026-12-14T07:00:41+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15031,15 +15055,25 @@
      "first_seen": "2026-12-14T01:00:42+00:00"
     }
    },
-   "last_check": "2026-12-14T05:00:43+00:00",
-   "last_success": "2026-12-14T05:00:43+00:00",
+   "last_check": "2026-12-14T07:00:42+00:00",
+   "last_success": "2026-12-14T07:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 73,
-   "fingerprint": "6933372ca096d355",
+   "fingerprint": "b87d29277d7aa4f4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T07:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 73,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T05:00:43+00:00",
      "status": "ok",
@@ -15338,16 +15372,6 @@
     },
     {
      "at": "2026-12-11T21:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T19:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16150,8 +16174,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-14T05:00:45+00:00",
-   "last_success": "2026-12-14T05:00:45+00:00",
+   "last_check": "2026-12-14T07:00:44+00:00",
+   "last_success": "2026-12-14T07:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16159,6 +16183,16 @@
    "fingerprint": "235571f5be25628b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T07:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T05:00:45+00:00",
      "status": "ok",
@@ -16448,16 +16482,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T19:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16520,6 +16544,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262716",
     "date": "",
     "found_at": "2026-12-14T03:00:56+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
+    "date": "2026.12.20 23:59",
+    "found_at": "2026-12-14T07:00:45+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "해외 변호사 (계약)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262719",
+    "date": "",
+    "found_at": "2026-12-14T07:00:45+00:00"
    }
   ],
   "alerts": [],
@@ -16527,24 +16569,6 @@
   "last_sent": "2026-12-13T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "경력직 채용_대체투자RM팀",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20101",
-   "date": "2026.11.17 15:00",
-   "found_at": "2026-11-03T01:00:44+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "Backend Engineer - RP/교통",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262402",
-   "date": "",
-   "found_at": "2026-11-03T01:00:44+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21026,6 +21050,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262716",
    "date": "",
    "found_at": "2026-12-14T03:00:56+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
+   "date": "2026.12.20 23:59",
+   "found_at": "2026-12-14T07:00:45+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "해외 변호사 (계약)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262719",
+   "date": "",
+   "found_at": "2026-12-14T07:00:45+00:00"
   }
  ]
 }
