@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-14 08:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-14 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 254 · 한화 141 · 현대자동차 77 · 삼성 24 · 한화오션 4
+SK 251 · 한화 141 · 현대자동차 80 · 삼성 24 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [2027년 한화생명 신입 특별채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20281) | 2027-01-13 15:00 | 2026-12-14 10:00 |
+| 현대자동차 | [\[기술직\] 클린룸/드라이룸 시설관리](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=100) | 2026-12-23 | 2026-12-14 10:00 |
+| 현대자동차 | [\[기술직\] 배터리 셀 제조 기술인력](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=101) | 2026-12-23 | 2026-12-14 10:00 |
+| 현대자동차 | [\[계약직\] 사무환경 운영 및 행정 지원](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=309) | 2026-12-25 | 2026-12-14 10:00 |
 | SK | [Gas Plant Project 배관설계 담당](https://www.skcareers.com/Recruit/Detail/R262715) | — | 2026-12-14 00:00 |
 | SK | [\[SK오션플랜트/삼강에스앤씨\] 구조/도장 품질검사 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262714) | — | 2026-12-11 18:00 |
 | SK | [2026년 행복모아\(주\) 구매 모집](https://www.skcareers.com/Recruit/Detail/R262710) | — | 2026-12-11 16:00 |
@@ -506,7 +510,3 @@ SK 254 · 한화 141 · 현대자동차 77 · 삼성 24 · 한화오션 4
 | 한화 | [\(주\)한화 글로벌부문 여수사업장 전문직\(생산\) 신입사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20099) | 2026-11-15 23:00 | 2026-11-03 10:00 |
 | 한화 | [경력직 채용\_대체투자RM팀](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20101) | 2026-11-17 15:00 | 2026-11-03 10:00 |
 | SK | [Backend Engineer - RP/교통](https://www.skcareers.com/Recruit/Detail/R262402) | — | 2026-11-03 10:00 |
-| SK | [SK그룹 신입구성원과정 운영 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262399) | — | 2026-11-03 00:00 |
-| SK | [SK플라즈마 자금/공시 담당 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262401) | — | 2026-11-02 20:00 |
-| 한화 | [\[한화솔루션 큐셀\] 탠덤제조공정팀 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20098) | 2026-11-27 23:59 | 2026-11-02 18:00 |
-| SK | [서비스산업 컨설턴트 \(경력\)](https://www.skcareers.com/Recruit/Detail/R262398) | — | 2026-11-02 18:00 |
