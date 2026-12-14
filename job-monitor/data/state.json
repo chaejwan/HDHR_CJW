@@ -2938,15 +2938,25 @@
      "first_seen": "2026-12-14T09:00:39+00:00"
     }
    },
-   "last_check": "2026-12-14T09:00:39+00:00",
-   "last_success": "2026-12-14T09:00:39+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-14T10:51:27+00:00",
+   "last_success": "2026-12-14T10:51:27+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 38,
    "fingerprint": "8cb877ce2f86f26c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T10:51:27+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T09:00:39+00:00",
      "status": "new",
@@ -3247,16 +3257,6 @@
     },
     {
      "at": "2026-12-12T01:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T23:00:37+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7491,8 +7491,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-14T09:00:40+00:00",
-   "last_success": "2026-12-14T09:00:40+00:00",
+   "last_check": "2026-12-14T10:51:28+00:00",
+   "last_success": "2026-12-14T10:51:28+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7500,6 +7500,16 @@
    "fingerprint": "7892488aa4f94e77",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T10:51:28+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T09:00:40+00:00",
      "status": "ok",
@@ -7782,16 +7792,6 @@
     },
     {
      "at": "2026-12-12T01:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T23:00:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12360,17 +12360,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262721",
      "date": "",
      "first_seen": "2026-12-14T09:00:43+00:00"
+    },
+    "6a7300e88b223a4d": {
+     "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262723",
+     "date": "",
+     "first_seen": "2026-12-14T10:51:37+00:00"
     }
    },
-   "last_check": "2026-12-14T09:00:43+00:00",
-   "last_success": "2026-12-14T09:00:43+00:00",
+   "last_check": "2026-12-14T10:51:37+00:00",
+   "last_success": "2026-12-14T10:51:37+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 156,
-   "fingerprint": "67d83610fb197764",
+   "item_count": 157,
+   "fingerprint": "75894fde95567d2a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T10:51:37+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 157,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262723",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-14T09:00:43+00:00",
      "status": "new",
@@ -12684,16 +12706,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T23:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12710,7 +12722,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T09:00:43+00:00"
+   "last_new_at": "2026-12-14T10:51:37+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15079,15 +15091,25 @@
      "first_seen": "2026-12-14T01:00:42+00:00"
     }
    },
-   "last_check": "2026-12-14T09:00:45+00:00",
-   "last_success": "2026-12-14T09:00:45+00:00",
+   "last_check": "2026-12-14T10:51:38+00:00",
+   "last_success": "2026-12-14T10:51:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 60,
-   "fingerprint": "acc5bd0b411fc3ce",
+   "fingerprint": "126f054a571ca4e7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T10:51:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 60,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T09:00:45+00:00",
      "status": "ok",
@@ -15386,16 +15408,6 @@
     },
     {
      "at": "2026-12-12T01:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-11T23:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16198,8 +16210,8 @@
      "first_seen": "2026-12-10T23:00:50+00:00"
     }
    },
-   "last_check": "2026-12-14T09:00:47+00:00",
-   "last_success": "2026-12-14T09:00:47+00:00",
+   "last_check": "2026-12-14T10:51:40+00:00",
+   "last_success": "2026-12-14T10:51:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16207,6 +16219,16 @@
    "fingerprint": "235571f5be25628b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-14T10:51:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 2,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T09:00:47+00:00",
      "status": "ok",
@@ -16496,16 +16518,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-11T23:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16604,6 +16616,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262721",
     "date": "",
     "found_at": "2026-12-14T09:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262723",
+    "date": "",
+    "found_at": "2026-12-14T10:51:41+00:00"
    }
   ],
   "alerts": [],
@@ -16611,15 +16632,6 @@
   "last_sent": "2026-12-13T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 항암희귀전문 의약품 영업 담당자(MR) 신입(전환형 인턴) 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262408",
-   "date": "",
-   "found_at": "2026-11-03T03:00:51+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21110,6 +21122,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262721",
    "date": "",
    "found_at": "2026-12-14T09:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262723",
+   "date": "",
+   "found_at": "2026-12-14T10:51:41+00:00"
   }
  ]
 }

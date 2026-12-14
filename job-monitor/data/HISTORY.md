@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-14 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-14 19:51** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 251 · 한화 141 · 현대자동차 80 · 삼성 24 · 한화오션 4
 
@@ -10,6 +10,7 @@ SK 251 · 한화 141 · 현대자동차 80 · 삼성 24 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [SK플라즈마 해외사업개발\(Global Project\) 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262723) | — | 2026-12-14 19:51 |
 | 한화 | [\[한화생명\] 보험AI팀 'AI Project Manager' 경력채용 \(과장급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524) | 2026-12-28 23:59 | 2026-12-14 18:00 |
 | SK | [\[계약직\]SK스퀘어 경영지원/서무 업무 담당자](https://www.skcareers.com/Recruit/Detail/R262721) | — | 2026-12-14 18:00 |
 | 한화 | [한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288) | 2026-12-20 23:59 | 2026-12-14 16:00 |
@@ -506,7 +507,6 @@ SK 251 · 한화 141 · 현대자동차 80 · 삼성 24 · 한화오션 4
 | SK | [청주공장 회계 계약직 채용 \(신입/경력\)](https://www.skcareers.com/Recruit/Detail/R262413) | — | 2026-11-03 16:00 |
 | SK | [정보보안 담당 \(7년이상\)](https://www.skcareers.com/Recruit/Detail/R251763) | — | 2026-11-03 16:00 |
 | SK | [SK플라즈마 해외사업개발\(Global Project\) 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262411) | — | 2026-11-03 14:00 |
-| SK | [SK플라즈마 항암희귀전문 의약품 영업 담당자\(MR\) 신입\(전환형 인턴\) 모집](https://www.skcareers.com/Recruit/Detail/R262408) | — | 2026-11-03 12:00 |
 | SK | [생산기획 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262403) | — | 2026-11-03 12:00 |
 | SK | [SHE\(환경관리자\) 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262405) | — | 2026-11-03 12:00 |
 | SK | [사업 정산/운영 지원 담당자 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262404) | — | 2026-11-03 12:00 |

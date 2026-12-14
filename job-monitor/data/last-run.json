@@ -1,38 +1,32 @@
 {
- "at": "2026-12-14T09:00:48+00:00",
+ "at": "2026-12-14T10:51:41+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 9건 · 점검 0건). 12-15 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 10건 · 점검 0건). 12-15 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 9,
+  "items": 10,
   "alerts": 0,
   "since": "2026-12-14T01:00:46+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49249673810",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49269307380",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 38,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[한화생명] 보험AI팀 'AI Project Manager' 경력채용 (과장급)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
-     "date": "2026.12.28 23:59"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -52,14 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 156,
+   "item_count": 157,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262721",
+     "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262723",
      "date": ""
     }
    ]
