@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-14 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-14 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 251 · 한화 141 · 현대자동차 80 · 삼성 24 · 한화오션 4
+SK 252 · 한화 140 · 현대자동차 80 · 삼성 24 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [AI DC사업 공사\(건축,전기,설비\) 정규직 채용](https://www.skcareers.com/Recruit/Detail/R262716) | — | 2026-12-14 12:00 |
 | 한화 | [2027년 한화생명 신입 특별채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20281) | 2027-01-13 15:00 | 2026-12-14 10:00 |
 | 현대자동차 | [\[기술직\] 클린룸/드라이룸 시설관리](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=100) | 2026-12-23 | 2026-12-14 10:00 |
 | 현대자동차 | [\[기술직\] 배터리 셀 제조 기술인력](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=101) | 2026-12-23 | 2026-12-14 10:00 |
@@ -507,6 +508,5 @@ SK 251 · 한화 141 · 현대자동차 80 · 삼성 24 · 한화오션 4
 | SK | [생산기획 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262403) | — | 2026-11-03 12:00 |
 | SK | [SHE\(환경관리자\) 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262405) | — | 2026-11-03 12:00 |
 | SK | [사업 정산/운영 지원 담당자 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262404) | — | 2026-11-03 12:00 |
-| 한화 | [\(주\)한화 글로벌부문 여수사업장 전문직\(생산\) 신입사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20099) | 2026-11-15 23:00 | 2026-11-03 10:00 |
 | 한화 | [경력직 채용\_대체투자RM팀](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20101) | 2026-11-17 15:00 | 2026-11-03 10:00 |
 | SK | [Backend Engineer - RP/교통](https://www.skcareers.com/Recruit/Detail/R262402) | — | 2026-11-03 10:00 |
