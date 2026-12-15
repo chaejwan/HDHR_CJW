@@ -2956,8 +2956,8 @@
      "first_seen": "2026-12-15T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-15T16:52:20+00:00",
-   "last_success": "2026-12-15T16:52:20+00:00",
+   "last_check": "2026-12-15T19:00:42+00:00",
+   "last_success": "2026-12-15T19:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2965,6 +2965,16 @@
    "fingerprint": "87656c332364bb16",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T19:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 41,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T16:52:20+00:00",
      "status": "ok",
@@ -3283,16 +3293,6 @@
     },
     {
      "at": "2026-12-13T09:00:35+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T07:00:36+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7527,15 +7527,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-15T16:52:21+00:00",
+   "last_check": "2026-12-15T19:00:42+00:00",
    "last_success": "2026-12-15T16:52:21+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
    "last_method": "pattern",
    "item_count": 16,
    "fingerprint": "3f35b0fd5f9071c4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T19:00:42+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T16:52:21+00:00",
      "status": "ok",
@@ -7825,20 +7835,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-13T07:00:37+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
     "[인재풀 등록] Energy Plant Unit 경력사원 채용",
@@ -12446,8 +12446,8 @@
      "first_seen": "2026-12-15T11:00:51+00:00"
     }
    },
-   "last_check": "2026-12-15T16:52:22+00:00",
-   "last_success": "2026-12-15T16:52:22+00:00",
+   "last_check": "2026-12-15T19:01:09+00:00",
+   "last_success": "2026-12-15T19:01:09+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12455,6 +12455,16 @@
    "fingerprint": "a118cc534fcc8b5a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T19:01:09+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 157,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T16:52:22+00:00",
      "status": "ok",
@@ -12806,16 +12816,6 @@
     },
     {
      "at": "2026-12-13T09:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T07:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15232,15 +15232,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-15T16:52:23+00:00",
-   "last_success": "2026-12-15T16:52:23+00:00",
+   "last_check": "2026-12-15T19:01:10+00:00",
+   "last_success": "2026-12-15T19:01:10+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 62,
-   "fingerprint": "d8ce6f130852d37d",
+   "fingerprint": "eb9b7789bb094ac2",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T19:01:10+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 62,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T16:52:23+00:00",
      "status": "ok",
@@ -15561,16 +15571,6 @@
     },
     {
      "at": "2026-12-13T09:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T07:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16379,8 +16379,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-15T16:52:25+00:00",
-   "last_success": "2026-12-15T16:52:25+00:00",
+   "last_check": "2026-12-15T19:01:11+00:00",
+   "last_success": "2026-12-15T19:01:11+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16388,6 +16388,16 @@
    "fingerprint": "0ef26bc1be3a6143",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T19:01:11+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T16:52:25+00:00",
      "status": "ok",
@@ -16676,16 +16686,6 @@
     },
     {
      "at": "2026-12-13T09:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T07:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
