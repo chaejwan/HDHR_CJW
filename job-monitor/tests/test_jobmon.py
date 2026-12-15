@@ -102,6 +102,13 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(result.method, "fingerprint")
         self.assertTrue(result.fingerprint)
 
+    def test_empty_list_with_item_pattern_is_not_fingerprint(self):
+        """읽는 패턴을 지정한 사이트의 목록이 비면 본문 감시로 넘어가지 않고 0건으로 본다."""
+        site = {"mode": "html", "item_pattern": r'<h3 class="title">(?P<title>[^<]*)</h3>'}
+        result = extract_mod.extract(site, fake("<div class=\"list\"></div>"))
+        self.assertEqual(result.method, "pattern")
+        self.assertEqual(result.items, [])
+
     def test_max_items_guard(self):
         html = "".join(f'<a href="/j/{i}">공고 {i}</a>' for i in range(50))
         result = extract_mod.extract({"mode": "auto", "max_items": 10}, fake(html))
@@ -500,6 +507,30 @@ class RelistedTest(unittest.TestCase):
         after = self._check(few, state)                    # 그 다음 확인
         self.assertNotEqual((after["alert"] or {}).get("kind"), "drop")
         self.assertEqual(after["status"], "ok")
+
+    def test_list_empties_then_a_new_posting_is_mailed(self):
+        """마감으로 목록이 잠시 0건이 됐다가 새 공고가 올라오면 기준을 다시 잡지 않고 알린다."""
+        state = {"sites": {}}
+        cfg = self.monitor.load_config()
+        site = cfg["sites"][0]
+
+        def check(items):
+            result = extract_mod.ExtractResult(items=items, method="pattern", fingerprint="fp")
+            self.monitor.collect = lambda _cfg, _site: (
+                FetchResult(url=site["url"], status=200, text="<html></html>",
+                            content_type="text/html"), result)
+            return self.monitor.check_site(cfg, site, state)
+
+        old = [{"id": f"old{i}", "title": f"공고 {i}", "url": f"https://example.com/{i}", "date": ""}
+               for i in range(7)]
+        check(old)                                         # 첫 확인
+        check(old)
+        emptied = check([])                                # 전부 마감
+        self.assertEqual(emptied["item_count"], 0)
+        fresh = check([{"id": "new1", "title": "새 공고", "url": "https://example.com/new1", "date": ""}])
+        self.assertFalse(fresh["relisted"])
+        self.assertEqual(fresh["status"], "new")
+        self.assertEqual([i["id"] for i in fresh["new_items"]], ["new1"])
 
     def test_normal_new_posting_is_not_treated_as_relisted(self):
         state = {"sites": {}}
