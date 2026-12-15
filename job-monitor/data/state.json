@@ -2956,8 +2956,8 @@
      "first_seen": "2026-12-15T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-15T09:00:37+00:00",
-   "last_success": "2026-12-15T09:00:37+00:00",
+   "last_check": "2026-12-15T11:00:48+00:00",
+   "last_success": "2026-12-15T11:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2965,6 +2965,16 @@
    "fingerprint": "87656c332364bb16",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T11:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 41,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T09:00:37+00:00",
      "status": "ok",
@@ -3283,16 +3293,6 @@
     },
     {
      "at": "2026-12-13T01:00:35+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T23:00:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7527,8 +7527,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-15T09:00:38+00:00",
-   "last_success": "2026-12-15T09:00:38+00:00",
+   "last_check": "2026-12-15T11:00:49+00:00",
+   "last_success": "2026-12-15T11:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7536,6 +7536,16 @@
    "fingerprint": "0ca02db238675895",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T11:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T09:00:38+00:00",
      "status": "ok",
@@ -7818,16 +7828,6 @@
     },
     {
      "at": "2026-12-13T01:00:36+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T23:00:39+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12438,17 +12438,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262729",
      "date": "",
      "first_seen": "2026-12-15T09:00:44+00:00"
+    },
+    "a54f36f7cdf4f3ec": {
+     "title": "[SK에어플러스] M17 전기/계장 설계 엔지니어",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262737",
+     "date": "",
+     "first_seen": "2026-12-15T11:00:51+00:00"
     }
    },
-   "last_check": "2026-12-15T09:00:44+00:00",
-   "last_success": "2026-12-15T09:00:44+00:00",
+   "last_check": "2026-12-15T11:00:51+00:00",
+   "last_success": "2026-12-15T11:00:51+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 157,
-   "fingerprint": "b458d86bc3af363d",
+   "item_count": 158,
+   "fingerprint": "d5ecb951660efe00",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T11:00:51+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 158,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[SK에어플러스] M17 전기/계장 설계 엔지니어",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262737",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-15T09:00:44+00:00",
      "status": "new",
@@ -12801,16 +12823,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T23:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12827,7 +12839,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T09:00:44+00:00"
+   "last_new_at": "2026-12-15T11:00:51+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15220,15 +15232,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-15T09:00:45+00:00",
-   "last_success": "2026-12-15T09:00:45+00:00",
+   "last_check": "2026-12-15T11:00:52+00:00",
+   "last_success": "2026-12-15T11:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 62,
-   "fingerprint": "c824a86436dc349c",
+   "fingerprint": "e817408898ca7394",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T11:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 62,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T09:00:45+00:00",
      "status": "ok",
@@ -15549,16 +15571,6 @@
     },
     {
      "at": "2026-12-13T01:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T23:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16367,8 +16379,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-15T09:00:47+00:00",
-   "last_success": "2026-12-15T09:00:47+00:00",
+   "last_check": "2026-12-15T11:00:53+00:00",
+   "last_success": "2026-12-15T11:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16376,6 +16388,16 @@
    "fingerprint": "95685ef34e11805f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T11:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T09:00:47+00:00",
      "status": "ok",
@@ -16671,16 +16693,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T23:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16825,6 +16837,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262729",
     "date": "",
     "found_at": "2026-12-15T09:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK에어플러스] M17 전기/계장 설계 엔지니어",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262737",
+    "date": "",
+    "found_at": "2026-12-15T11:00:54+00:00"
    }
   ],
   "alerts": [],
@@ -16832,15 +16853,6 @@
   "last_sent": "2026-12-14T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "AX 전략기획 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20107",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21331,6 +21343,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262729",
    "date": "",
    "found_at": "2026-12-15T09:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK에어플러스] M17 전기/계장 설계 엔지니어",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262737",
+   "date": "",
+   "found_at": "2026-12-15T11:00:54+00:00"
   }
  ]
 }

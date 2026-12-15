@@ -1,20 +1,20 @@
 {
- "at": "2026-12-15T09:00:48+00:00",
+ "at": "2026-12-15T11:00:54+00:00",
  "checked": 5,
- "new_total": 3,
+ "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 14건 · 점검 0건). 12-16 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-16 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 14,
+  "items": 15,
   "alerts": 0,
   "since": "2026-12-15T01:00:48+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49503066430",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49524623700",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,24 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 157,
+   "item_count": 158,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[SK에어플러스] ASU Operator 경력직",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262736",
-     "date": ""
-    },
-    {
-     "title": "2026년 집단에너지 열원설비 관리 교대직(G1) 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262720",
-     "date": ""
-    },
-    {
-     "title": "HRM 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262729",
+     "title": "[SK에어플러스] M17 전기/계장 설계 엔지니어",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262737",
      "date": ""
     }
    ]

@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-15 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-15 20:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 253 · 한화 134 · 현대자동차 84 · 삼성 25 · 한화오션 4
+SK 254 · 한화 133 · 현대자동차 84 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[SK에어플러스\] M17 전기/계장 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262737) | — | 2026-12-15 20:00 |
 | SK | [\[SK에어플러스\] ASU Operator 경력직](https://www.skcareers.com/Recruit/Detail/R262736) | — | 2026-12-15 18:00 |
 | SK | [2026년 집단에너지 열원설비 관리 교대직\(G1\) 모집](https://www.skcareers.com/Recruit/Detail/R262720) | — | 2026-12-15 18:00 |
 | SK | [HRM 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262729) | — | 2026-12-15 18:00 |
@@ -502,7 +503,6 @@ SK 253 · 한화 134 · 현대자동차 84 · 삼성 25 · 한화오션 4
 | 한화 | [영업지원 담당자 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20119) | 2026-11-15 23:59 | 2026-11-03 18:00 |
 | 한화 | [한화손보\(주\) 경력직 채용 - 방재컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 18:00 |
 | SK | [\[SK이터닉스\] 사업지원 담당 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262414) | — | 2026-11-03 18:00 |
-| 한화 | [AX 전략기획 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20107) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [온톨로지\(Ontology\) 전문가 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20106) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [제조 IT/OT 진단/컨설팅 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20105) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [RX\(Robot Transformation\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20103) | 2026-11-15 23:59 | 2026-11-03 16:00 |
