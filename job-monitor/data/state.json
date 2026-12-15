@@ -2936,17 +2936,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
      "date": "2026.12.28 23:59",
      "first_seen": "2026-12-14T09:00:39+00:00"
+    },
+    "3f28f828d603d687": {
+     "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290",
+     "date": "2026.12.28 16:59",
+     "first_seen": "2026-12-15T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-14T23:00:40+00:00",
-   "last_success": "2026-12-14T23:00:40+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-15T01:00:38+00:00",
+   "last_success": "2026-12-15T01:00:38+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 38,
-   "fingerprint": "8cb877ce2f86f26c",
+   "item_count": 39,
+   "fingerprint": "9372f3f3e6d821f9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T01:00:38+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290",
+       "date": "2026.12.28 16:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-14T23:00:40+00:00",
      "status": "ok",
@@ -3254,16 +3276,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T13:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3280,7 +3292,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T09:00:39+00:00"
+   "last_new_at": "2026-12-15T01:00:38+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7491,8 +7503,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-14T23:00:41+00:00",
-   "last_success": "2026-12-14T23:00:41+00:00",
+   "last_check": "2026-12-15T01:00:39+00:00",
+   "last_success": "2026-12-15T01:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7500,6 +7512,16 @@
    "fingerprint": "0ca02db238675895",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T01:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T23:00:41+00:00",
      "status": "ok",
@@ -7782,16 +7804,6 @@
     },
     {
      "at": "2026-12-12T15:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T13:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12368,8 +12380,8 @@
      "first_seen": "2026-12-14T10:51:37+00:00"
     }
    },
-   "last_check": "2026-12-14T23:00:46+00:00",
-   "last_success": "2026-12-14T23:00:46+00:00",
+   "last_check": "2026-12-15T01:00:43+00:00",
+   "last_success": "2026-12-15T01:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12377,6 +12389,16 @@
    "fingerprint": "34e348433fc69504",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T01:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 151,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-14T23:00:46+00:00",
      "status": "ok",
@@ -12689,16 +12711,6 @@
     },
     {
      "at": "2026-12-12T15:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T13:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15089,17 +15101,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=309",
      "date": "20261225",
      "first_seen": "2026-12-14T01:00:42+00:00"
+    },
+    "2103fdfe47901b12": {
+     "title": "R&D Recruiting Coordinator (채용 운영)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312",
+     "date": "20261229",
+     "first_seen": "2026-12-15T01:00:44+00:00"
     }
    },
-   "last_check": "2026-12-14T23:00:47+00:00",
-   "last_success": "2026-12-14T23:00:47+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-15T01:00:44+00:00",
+   "last_success": "2026-12-15T01:00:44+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 58,
-   "fingerprint": "d620410d6ced252e",
+   "item_count": 60,
+   "fingerprint": "e50bffc724655217",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T01:00:44+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 60,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "R&D Recruiting Coordinator (채용 운영)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312",
+       "date": "20261229"
+      }
+     ]
+    },
     {
      "at": "2026-12-14T23:00:47+00:00",
      "status": "ok",
@@ -15405,16 +15439,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15431,7 +15455,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T01:00:42+00:00"
+   "last_new_at": "2026-12-15T01:00:44+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16208,17 +16232,39 @@
      "url": "https://www.samsungcareers.com/hr/?no=23664",
      "date": "2026.12.11 ~ 2026.12.24",
      "first_seen": "2026-12-10T23:00:50+00:00"
+    },
+    "b93f76e64629105a": {
+     "title": "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
+     "url": "https://www.samsungcareers.com/hr/?no=23669",
+     "date": "2026.12.15 ~ 2026.12.28",
+     "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-14T23:00:49+00:00",
-   "last_success": "2026-12-14T23:00:49+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-15T01:00:46+00:00",
+   "last_success": "2026-12-15T01:00:46+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 2,
-   "fingerprint": "1e46c6adc5be353c",
+   "item_count": 3,
+   "fingerprint": "95685ef34e11805f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T01:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
+       "url": "https://www.samsungcareers.com/hr/?no=23669",
+       "date": "2026.12.15 ~ 2026.12.28"
+      }
+     ]
+    },
     {
      "at": "2026-12-14T23:00:49+00:00",
      "status": "ok",
@@ -16508,21 +16554,12 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T13:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
     "삼성전기 경력사원 채용(패키지 구매 부문)",
     "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)"
    ],
@@ -16531,43 +16568,44 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-10T23:00:50+00:00"
+   "last_new_at": "2026-12-15T01:00:46+00:00"
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290",
+    "date": "2026.12.28 16:59",
+    "found_at": "2026-12-15T01:00:48+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "R&D Recruiting Coordinator (채용 운영)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312",
+    "date": "20261229",
+    "found_at": "2026-12-15T01:00:48+00:00"
+   },
+   {
+    "site_id": "samsungcareers-com-hr",
+    "site_name": "삼성",
+    "site_link": "https://www.samsungcareers.com/hr/",
+    "title": "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
+    "url": "https://www.samsungcareers.com/hr/?no=23669",
+    "date": "2026.12.15 ~ 2026.12.28",
+    "found_at": "2026-12-15T01:00:48+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-15T01:00:48+00:00",
   "last_sent": "2026-12-14T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "생산기획 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262403",
-   "date": "",
-   "found_at": "2026-11-03T03:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SHE(환경관리자) 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262405",
-   "date": "",
-   "found_at": "2026-11-03T03:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "사업 정산/운영 지원 담당자 (계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262404",
-   "date": "",
-   "found_at": "2026-11-03T03:00:51+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21040,6 +21078,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262723",
    "date": "",
    "found_at": "2026-12-14T10:51:41+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290",
+   "date": "2026.12.28 16:59",
+   "found_at": "2026-12-15T01:00:48+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "R&D Recruiting Coordinator (채용 운영)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312",
+   "date": "20261229",
+   "found_at": "2026-12-15T01:00:48+00:00"
+  },
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "title": "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
+   "url": "https://www.samsungcareers.com/hr/?no=23669",
+   "date": "2026.12.15 ~ 2026.12.28",
+   "found_at": "2026-12-15T01:00:48+00:00"
   }
  ]
 }
