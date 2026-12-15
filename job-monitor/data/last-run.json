@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:01:13+00:00",
+ "at": "2026-12-15T21:01:08+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
@@ -14,7 +14,7 @@
   "since": "2026-12-15T01:00:48+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49621865295",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49646221352",
  "results": [
   {
    "site_id": "hanwhain",
@@ -37,7 +37,7 @@
    "item_count": 0,
    "method": "",
    "note": "",
-   "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
+   "error": "접속 실패: [Errno 101] Network is unreachable (3회 시도)",
    "new_items": []
   },
   {
