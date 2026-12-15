@@ -2,14 +2,19 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-15 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-15 14:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 248 · 한화 142 · 현대자동차 81 · 삼성 25 · 한화오션 4
+SK 248 · 한화 139 · 현대자동차 84 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화투자증권\] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294) | 2026-12-28 15:00 | 2026-12-15 14:01 |
+| SK | [SK플라즈마 사업개발 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262730) | — | 2026-12-15 14:01 |
+| 현대자동차 | [차량 SW 통합 및 사양 검증](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433) | 2027-10-30 | 2026-12-15 14:01 |
+| 현대자동차 | [차량 SW 기능 아키텍처 설계](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434) | 2027-10-30 | 2026-12-15 14:01 |
+| 현대자동차 | [차량 SW 기능 사양 개발](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435) | 2027-10-30 | 2026-12-15 14:01 |
 | 한화 | [\[한화투자증권\] 리서치센터 기업분석팀 RA\(Research Assistant\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290) | 2026-12-28 16:59 | 2026-12-15 10:00 |
 | 현대자동차 | [R\&D Recruiting Coordinator \(채용 운영\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312) | 2026-12-29 | 2026-12-15 10:00 |
 | 삼성 | [삼성E\&A 프로젝트계약직 경력사원 채용\(사업, 설계, 시공, 안전/보건, 품질\)](https://www.samsungcareers.com/hr/?no=23669) | 2026-12-15 \~ 2026-12-28 | 2026-12-15 10:00 |
@@ -491,10 +496,6 @@ SK 248 · 한화 142 · 현대자동차 81 · 삼성 25 · 한화오션 4
 | 한화 | [영업지원 담당자 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20119) | 2026-11-15 23:59 | 2026-11-03 18:00 |
 | 한화 | [한화손보\(주\) 경력직 채용 - 방재컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 18:00 |
 | SK | [\[SK이터닉스\] 사업지원 담당 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262414) | — | 2026-11-03 18:00 |
-| 한화 | [VLM Project Manager 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20118) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [AI Agent Project Manager 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20117) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [스마트팩토리 시스템 구축 분야\(계획, 생산, 공정, 품질, 설비, 통신\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20116) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [SAP CO\(관리회계/원가\) 운영/개발 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20115) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [제조서비스 인프라 운영 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20114) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [MSSQL/Oracle DBA 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20113) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [Private 클라우드 기획 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20112) | 2026-11-15 23:59 | 2026-11-03 16:00 |
@@ -509,4 +510,3 @@ SK 248 · 한화 142 · 현대자동차 81 · 삼성 25 · 한화오션 4
 | 한화 | [한화손해보험\(주\) 경력직 채용 - 방재 컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 16:00 |
 | SK | [청주공장 회계 계약직 채용 \(신입/경력\)](https://www.skcareers.com/Recruit/Detail/R262413) | — | 2026-11-03 16:00 |
 | SK | [정보보안 담당 \(7년이상\)](https://www.skcareers.com/Recruit/Detail/R251763) | — | 2026-11-03 16:00 |
-| SK | [SK플라즈마 해외사업개발\(Global Project\) 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262411) | — | 2026-11-03 14:00 |

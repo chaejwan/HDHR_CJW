@@ -2942,17 +2942,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290",
      "date": "2026.12.28 16:59",
      "first_seen": "2026-12-15T01:00:38+00:00"
+    },
+    "08f99c250ad80042": {
+     "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
+     "date": "2026.12.28 15:00",
+     "first_seen": "2026-12-15T05:00:45+00:00"
     }
    },
-   "last_check": "2026-12-15T03:00:47+00:00",
-   "last_success": "2026-12-15T03:00:47+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-15T05:00:45+00:00",
+   "last_success": "2026-12-15T05:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 39,
-   "fingerprint": "9372f3f3e6d821f9",
+   "item_count": 40,
+   "fingerprint": "35dc80aa64d631cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T05:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 40,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
+       "date": "2026.12.28 15:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-15T03:00:47+00:00",
      "status": "ok",
@@ -3266,16 +3288,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T17:00:37+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3292,7 +3304,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T01:00:38+00:00"
+   "last_new_at": "2026-12-15T05:00:45+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7503,8 +7515,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-15T03:00:48+00:00",
-   "last_success": "2026-12-15T03:00:48+00:00",
+   "last_check": "2026-12-15T05:00:46+00:00",
+   "last_success": "2026-12-15T05:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7512,6 +7524,16 @@
    "fingerprint": "0ca02db238675895",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T05:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T03:00:48+00:00",
      "status": "ok",
@@ -7794,16 +7816,6 @@
     },
     {
      "at": "2026-12-12T19:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T17:00:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12378,17 +12390,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262723",
      "date": "",
      "first_seen": "2026-12-14T10:51:37+00:00"
+    },
+    "4767632adea2b756": {
+     "title": "SK플라즈마 사업개발 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262730",
+     "date": "",
+     "first_seen": "2026-12-15T05:01:14+00:00"
     }
    },
-   "last_check": "2026-12-15T03:00:49+00:00",
-   "last_success": "2026-12-15T03:00:49+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-15T05:01:14+00:00",
+   "last_success": "2026-12-15T05:01:14+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 151,
-   "fingerprint": "34e348433fc69504",
+   "item_count": 152,
+   "fingerprint": "3492b165d86a10cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T05:01:14+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 152,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 사업개발 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262730",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-15T03:00:49+00:00",
      "status": "ok",
@@ -12708,16 +12742,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T17:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12734,7 +12758,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-14T10:51:37+00:00"
+   "last_new_at": "2026-12-15T05:01:14+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15107,17 +15131,61 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312",
      "date": "20261229",
      "first_seen": "2026-12-15T01:00:44+00:00"
+    },
+    "b8e189b426d94d9d": {
+     "title": "차량 SW 통합 및 사양 검증",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
+     "date": "20271030",
+     "first_seen": "2026-12-15T05:01:15+00:00"
+    },
+    "756c29bc93b195bb": {
+     "title": "차량 SW 기능 아키텍처 설계",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
+     "date": "20271030",
+     "first_seen": "2026-12-15T05:01:15+00:00"
+    },
+    "88d4af2a5707609f": {
+     "title": "차량 SW 기능 사양 개발",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
+     "date": "20271030",
+     "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-15T03:00:50+00:00",
-   "last_success": "2026-12-15T03:00:50+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-15T05:01:15+00:00",
+   "last_success": "2026-12-15T05:01:15+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 60,
-   "fingerprint": "4cffe3e73cd7ba8a",
+   "item_count": 63,
+   "fingerprint": "06bae9c8a44143e9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T05:01:15+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 63,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "차량 SW 통합 및 사양 검증",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
+       "date": "20271030"
+      },
+      {
+       "title": "차량 SW 기능 아키텍처 설계",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
+       "date": "20271030"
+      },
+      {
+       "title": "차량 SW 기능 사양 개발",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
+       "date": "20271030"
+      }
+     ]
+    },
     {
      "at": "2026-12-15T03:00:50+00:00",
      "status": "ok",
@@ -15429,16 +15497,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T17:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15455,7 +15513,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T01:00:44+00:00"
+   "last_new_at": "2026-12-15T05:01:15+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16240,8 +16298,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-15T03:00:51+00:00",
-   "last_success": "2026-12-15T03:00:51+00:00",
+   "last_check": "2026-12-15T05:01:18+00:00",
+   "last_success": "2026-12-15T05:01:18+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16249,6 +16307,16 @@
    "fingerprint": "95685ef34e11805f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T05:01:18+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T03:00:51+00:00",
      "status": "ok",
@@ -16544,16 +16612,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T17:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16599,6 +16657,51 @@
     "url": "https://www.samsungcareers.com/hr/?no=23669",
     "date": "2026.12.15 ~ 2026.12.28",
     "found_at": "2026-12-15T01:00:48+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
+    "date": "2026.12.28 15:00",
+    "found_at": "2026-12-15T05:01:19+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 사업개발 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262730",
+    "date": "",
+    "found_at": "2026-12-15T05:01:19+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "차량 SW 통합 및 사양 검증",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
+    "date": "20271030",
+    "found_at": "2026-12-15T05:01:19+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "차량 SW 기능 아키텍처 설계",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
+    "date": "20271030",
+    "found_at": "2026-12-15T05:01:19+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "차량 SW 기능 사양 개발",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
+    "date": "20271030",
+    "found_at": "2026-12-15T05:01:19+00:00"
    }
   ],
   "alerts": [],
@@ -16606,51 +16709,6 @@
   "last_sent": "2026-12-14T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262411",
-   "date": "",
-   "found_at": "2026-11-03T05:00:49+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "VLM Project Manager 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20118",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "AI Agent Project Manager 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20117",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "스마트팩토리 시스템 구축 분야(계획, 생산, 공정, 품질, 설비, 통신) 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20116",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "SAP CO(관리회계/원가) 운영/개발 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20115",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21105,6 +21163,51 @@
    "url": "https://www.samsungcareers.com/hr/?no=23669",
    "date": "2026.12.15 ~ 2026.12.28",
    "found_at": "2026-12-15T01:00:48+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
+   "date": "2026.12.28 15:00",
+   "found_at": "2026-12-15T05:01:19+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 사업개발 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262730",
+   "date": "",
+   "found_at": "2026-12-15T05:01:19+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "차량 SW 통합 및 사양 검증",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
+   "date": "20271030",
+   "found_at": "2026-12-15T05:01:19+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "차량 SW 기능 아키텍처 설계",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
+   "date": "20271030",
+   "found_at": "2026-12-15T05:01:19+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "차량 SW 기능 사양 개발",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
+   "date": "20271030",
+   "found_at": "2026-12-15T05:01:19+00:00"
   }
  ]
 }
