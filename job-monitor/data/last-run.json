@@ -1,20 +1,20 @@
 {
- "at": "2026-12-15T05:01:19+00:00",
+ "at": "2026-12-15T07:00:53+00:00",
  "checked": 5,
- "new_total": 5,
+ "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 8건 · 점검 0건). 12-16 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 11건 · 점검 0건). 12-16 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 8,
+  "items": 11,
   "alerts": 0,
   "since": "2026-12-15T01:00:48+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49467508106",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49484113595",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,15 +22,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 40,
+   "item_count": 41,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
-     "date": "2026.12.28 15:00"
+     "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+     "date": "2026.12.28 23:59"
     }
    ]
   },
@@ -52,14 +52,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 152,
+   "item_count": 154,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "SK플라즈마 사업개발 경력 구성원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262730",
+     "title": "[SK에어플러스] Gas Plant 생산 엔지니어",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262734",
+     "date": ""
+    },
+    {
+     "title": "SK스퀘어 회계 경력직 모집 공고",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262727",
      "date": ""
     }
    ]
@@ -69,28 +74,12 @@
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "new",
+   "status": "ok",
    "item_count": 63,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "차량 SW 통합 및 사양 검증",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
-     "date": "20271030"
-    },
-    {
-     "title": "차량 SW 기능 아키텍처 설계",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
-     "date": "20271030"
-    },
-    {
-     "title": "차량 SW 기능 사양 개발",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
-     "date": "20271030"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "samsungcareers-com-hr",

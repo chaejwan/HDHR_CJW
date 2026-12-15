@@ -2948,17 +2948,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
      "date": "2026.12.28 15:00",
      "first_seen": "2026-12-15T05:00:45+00:00"
+    },
+    "81727c616eb31246": {
+     "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+     "date": "2026.12.28 23:59",
+     "first_seen": "2026-12-15T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-15T05:00:45+00:00",
-   "last_success": "2026-12-15T05:00:45+00:00",
+   "last_check": "2026-12-15T07:00:47+00:00",
+   "last_success": "2026-12-15T07:00:47+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 40,
-   "fingerprint": "35dc80aa64d631cf",
+   "item_count": 41,
+   "fingerprint": "87656c332364bb16",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T07:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 41,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+       "date": "2026.12.28 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-15T05:00:45+00:00",
      "status": "new",
@@ -3278,16 +3300,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T19:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3304,7 +3316,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T05:00:45+00:00"
+   "last_new_at": "2026-12-15T07:00:47+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7515,8 +7527,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-15T05:00:46+00:00",
-   "last_success": "2026-12-15T05:00:46+00:00",
+   "last_check": "2026-12-15T07:00:48+00:00",
+   "last_success": "2026-12-15T07:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7524,6 +7536,16 @@
    "fingerprint": "0ca02db238675895",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T07:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T05:00:46+00:00",
      "status": "ok",
@@ -7806,16 +7828,6 @@
     },
     {
      "at": "2026-12-12T21:00:37+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T19:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12396,17 +12408,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262730",
      "date": "",
      "first_seen": "2026-12-15T05:01:14+00:00"
+    },
+    "711a4fdcc181636c": {
+     "title": "[SK에어플러스] Gas Plant 생산 엔지니어",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262734",
+     "date": "",
+     "first_seen": "2026-12-15T07:00:49+00:00"
+    },
+    "0441c0e497af0a4c": {
+     "title": "SK스퀘어 회계 경력직 모집 공고",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262727",
+     "date": "",
+     "first_seen": "2026-12-15T07:00:49+00:00"
     }
    },
-   "last_check": "2026-12-15T05:01:14+00:00",
-   "last_success": "2026-12-15T05:01:14+00:00",
+   "last_check": "2026-12-15T07:00:49+00:00",
+   "last_success": "2026-12-15T07:00:49+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 152,
-   "fingerprint": "3492b165d86a10cf",
+   "item_count": 154,
+   "fingerprint": "7a52130ba79e3f1e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T07:00:49+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 154,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[SK에어플러스] Gas Plant 생산 엔지니어",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262734",
+       "date": ""
+      },
+      {
+       "title": "SK스퀘어 회계 경력직 모집 공고",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262727",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-15T05:01:14+00:00",
      "status": "new",
@@ -12732,16 +12777,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T19:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12758,7 +12793,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T05:01:14+00:00"
+   "last_new_at": "2026-12-15T07:00:49+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15151,15 +15186,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-15T05:01:15+00:00",
-   "last_success": "2026-12-15T05:01:15+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-15T07:00:50+00:00",
+   "last_success": "2026-12-15T07:00:50+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 63,
-   "fingerprint": "06bae9c8a44143e9",
+   "fingerprint": "518d6c69b8dcbd48",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T07:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 63,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T05:01:15+00:00",
      "status": "new",
@@ -15480,16 +15525,6 @@
     },
     {
      "at": "2026-12-12T21:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-12T19:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16298,8 +16333,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-15T05:01:18+00:00",
-   "last_success": "2026-12-15T05:01:18+00:00",
+   "last_check": "2026-12-15T07:00:51+00:00",
+   "last_success": "2026-12-15T07:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16307,6 +16342,16 @@
    "fingerprint": "95685ef34e11805f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T07:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T05:01:18+00:00",
      "status": "ok",
@@ -16602,16 +16647,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-12T19:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16702,6 +16737,33 @@
     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
     "date": "20271030",
     "found_at": "2026-12-15T05:01:19+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+    "date": "2026.12.28 23:59",
+    "found_at": "2026-12-15T07:00:53+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK에어플러스] Gas Plant 생산 엔지니어",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262734",
+    "date": "",
+    "found_at": "2026-12-15T07:00:53+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK스퀘어 회계 경력직 모집 공고",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262727",
+    "date": "",
+    "found_at": "2026-12-15T07:00:53+00:00"
    }
   ],
   "alerts": [],
@@ -16709,33 +16771,6 @@
   "last_sent": "2026-12-14T23:00:51+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "제조서비스 인프라 운영 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20114",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "MSSQL/Oracle DBA 경력사원 채용 (계약직)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20113",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "Private 클라우드 기획 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20112",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21208,6 +21243,33 @@
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
    "date": "20271030",
    "found_at": "2026-12-15T05:01:19+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
+   "date": "2026.12.28 23:59",
+   "found_at": "2026-12-15T07:00:53+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK에어플러스] Gas Plant 생산 엔지니어",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262734",
+   "date": "",
+   "found_at": "2026-12-15T07:00:53+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK스퀘어 회계 경력직 모집 공고",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262727",
+   "date": "",
+   "found_at": "2026-12-15T07:00:53+00:00"
   }
  ]
 }

@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-15 14:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-15 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 248 · 한화 139 · 현대자동차 84 · 삼성 25 · 한화오션 4
+SK 250 · 한화 137 · 현대자동차 84 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화생명\] TechInfra실 'AI Project Manager' 경력채용 \(대리\~과장급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524) | 2026-12-28 23:59 | 2026-12-15 16:00 |
+| SK | [\[SK에어플러스\] Gas Plant 생산 엔지니어](https://www.skcareers.com/Recruit/Detail/R262734) | — | 2026-12-15 16:00 |
+| SK | [SK스퀘어 회계 경력직 모집 공고](https://www.skcareers.com/Recruit/Detail/R262727) | — | 2026-12-15 16:00 |
 | 한화 | [\[한화투자증권\] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294) | 2026-12-28 15:00 | 2026-12-15 14:01 |
 | SK | [SK플라즈마 사업개발 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262730) | — | 2026-12-15 14:01 |
 | 현대자동차 | [차량 SW 통합 및 사양 검증](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433) | 2027-10-30 | 2026-12-15 14:01 |
@@ -496,9 +499,6 @@ SK 248 · 한화 139 · 현대자동차 84 · 삼성 25 · 한화오션 4
 | 한화 | [영업지원 담당자 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20119) | 2026-11-15 23:59 | 2026-11-03 18:00 |
 | 한화 | [한화손보\(주\) 경력직 채용 - 방재컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 18:00 |
 | SK | [\[SK이터닉스\] 사업지원 담당 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262414) | — | 2026-11-03 18:00 |
-| 한화 | [제조서비스 인프라 운영 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20114) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [MSSQL/Oracle DBA 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20113) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [Private 클라우드 기획 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20112) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [구매시스템 PI/구축 담당자 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20110) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [Business Development \(사업개발, 수주활동 지원\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20109) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [ERP 컨설턴트 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20108) | 2026-11-15 23:59 | 2026-11-03 16:00 |
