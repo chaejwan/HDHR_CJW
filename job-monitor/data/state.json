@@ -2956,8 +2956,8 @@
      "first_seen": "2026-12-15T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-15T21:00:39+00:00",
-   "last_success": "2026-12-15T21:00:39+00:00",
+   "last_check": "2026-12-15T23:00:39+00:00",
+   "last_success": "2026-12-15T23:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -2965,6 +2965,16 @@
    "fingerprint": "87656c332364bb16",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T23:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 41,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T21:00:39+00:00",
      "status": "ok",
@@ -3283,16 +3293,6 @@
     },
     {
      "at": "2026-12-13T13:00:37+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T11:00:37+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7527,15 +7527,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-15T21:00:40+00:00",
-   "last_success": "2026-12-15T16:52:21+00:00",
-   "last_status": "error",
-   "last_error": "접속 실패: [Errno 101] Network is unreachable (3회 시도)",
+   "last_check": "2026-12-15T23:00:40+00:00",
+   "last_success": "2026-12-15T23:00:40+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "pattern",
    "item_count": 16,
    "fingerprint": "3f35b0fd5f9071c4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T23:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T21:00:40+00:00",
      "status": "error",
@@ -7825,20 +7835,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-13T11:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 17,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 2,
+   "consecutive_errors": 0,
    "sample_titles": [
     "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
     "[인재풀 등록] Energy Plant Unit 경력사원 채용",
@@ -12446,8 +12446,8 @@
      "first_seen": "2026-12-15T11:00:51+00:00"
     }
    },
-   "last_check": "2026-12-15T21:01:04+00:00",
-   "last_success": "2026-12-15T21:01:04+00:00",
+   "last_check": "2026-12-15T23:01:05+00:00",
+   "last_success": "2026-12-15T23:01:05+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12455,6 +12455,16 @@
    "fingerprint": "a118cc534fcc8b5a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T23:01:05+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 157,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T21:01:04+00:00",
      "status": "ok",
@@ -12806,16 +12816,6 @@
     },
     {
      "at": "2026-12-13T13:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T11:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15232,8 +15232,8 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-15T21:01:05+00:00",
-   "last_success": "2026-12-15T21:01:05+00:00",
+   "last_check": "2026-12-15T23:01:06+00:00",
+   "last_success": "2026-12-15T23:01:06+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15241,6 +15241,16 @@
    "fingerprint": "eb9b7789bb094ac2",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T23:01:06+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 62,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T21:01:05+00:00",
      "status": "ok",
@@ -15561,16 +15571,6 @@
     },
     {
      "at": "2026-12-13T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 75,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T11:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16379,8 +16379,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-15T21:01:07+00:00",
-   "last_success": "2026-12-15T21:01:07+00:00",
+   "last_check": "2026-12-15T23:01:09+00:00",
+   "last_success": "2026-12-15T23:01:09+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16388,6 +16388,16 @@
    "fingerprint": "0ef26bc1be3a6143",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-15T23:01:09+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-15T21:01:07+00:00",
      "status": "ok",
@@ -16683,16 +16693,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-13T11:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16711,146 +16711,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20290",
-    "date": "2026.12.28 16:59",
-    "found_at": "2026-12-15T01:00:48+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "R&D Recruiting Coordinator (채용 운영)",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=312",
-    "date": "20261229",
-    "found_at": "2026-12-15T01:00:48+00:00"
-   },
-   {
-    "site_id": "samsungcareers-com-hr",
-    "site_name": "삼성",
-    "site_link": "https://www.samsungcareers.com/hr/",
-    "title": "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
-    "url": "https://www.samsungcareers.com/hr/?no=23669",
-    "date": "2026.12.15 ~ 2026.12.28",
-    "found_at": "2026-12-15T01:00:48+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
-    "date": "2026.12.28 15:00",
-    "found_at": "2026-12-15T05:01:19+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 사업개발 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262730",
-    "date": "",
-    "found_at": "2026-12-15T05:01:19+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "차량 SW 통합 및 사양 검증",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
-    "date": "20271030",
-    "found_at": "2026-12-15T05:01:19+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "차량 SW 기능 아키텍처 설계",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
-    "date": "20271030",
-    "found_at": "2026-12-15T05:01:19+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "차량 SW 기능 사양 개발",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
-    "date": "20271030",
-    "found_at": "2026-12-15T05:01:19+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
-    "date": "2026.12.28 23:59",
-    "found_at": "2026-12-15T07:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어플러스] Gas Plant 생산 엔지니어",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262734",
-    "date": "",
-    "found_at": "2026-12-15T07:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK스퀘어 회계 경력직 모집 공고",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262727",
-    "date": "",
-    "found_at": "2026-12-15T07:00:53+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어플러스] ASU Operator 경력직",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262736",
-    "date": "",
-    "found_at": "2026-12-15T09:00:48+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "2026년 집단에너지 열원설비 관리 교대직(G1) 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262720",
-    "date": "",
-    "found_at": "2026-12-15T09:00:48+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "HRM 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262729",
-    "date": "",
-    "found_at": "2026-12-15T09:00:48+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK에어플러스] M17 전기/계장 설계 엔지니어",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262737",
-    "date": "",
-    "found_at": "2026-12-15T11:00:54+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-15T01:00:48+00:00",
-  "last_sent": "2026-12-14T23:00:51+00:00"
+  "since": "",
+  "last_sent": "2026-12-15T23:01:12+00:00"
  },
  "archive": [
   {
