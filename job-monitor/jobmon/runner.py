@@ -162,15 +162,21 @@ class Monitor:
             items=merged, method=method, fingerprint=fingerprint, note=note)
 
     @staticmethod
-    def _relisted(entry: dict, items: list) -> bool:
+    def _relisted(entry: dict, items: list, method: str = "") -> bool:
         """기억하던 공고와 이번에 읽은 공고가 하나도 겹치지 않는지.
 
         설정을 고쳐 목록을 더 정확히 읽게 되면 공고 식별자가 통째로 달라진다.
         이때 전부 새 공고로 취급하면 메일이 쏟아지므로, 그런 경우를 가려낸다.
         (원래 기억하던 것이 몇 건뿐이면 우연일 수 있어 5건 이상일 때만 본다)
+
+        바로 앞 확인이 같은 방식으로 0건이었다면 목록이 잠시 비었다가 새 공고가
+        올라온 것이다. 겹치지 않는 게 당연하므로 기준을 다시 잡지 않고 새 공고로 알린다.
         """
         seen = entry.get("seen") or {}
         if len(seen) < 5 or not items:
+            return False
+        if (entry.get("last_method") == method and not entry.get("item_count")
+                and entry.get("baseline_done")):
             return False
         return not any(item.get("id") in seen for item in items)
 
@@ -243,7 +249,7 @@ class Monitor:
                 result["note"] = (result["note"] + " " if result["note"] else "") + \
                     f"첫 확인이라 현재 {len(extracted.items)}건을 기준으로 저장했습니다(알림 없음)."
                 new_items = []
-            elif self._relisted(entry, extracted.items):
+            elif self._relisted(entry, extracted.items, extracted.method):
                 # 기억하던 공고와 이번 목록이 하나도 겹치지 않는다. 사이트가 하루아침에
                 # 전부 바뀌었을 리는 없으니, 읽는 방법이 달라진 것으로 보고 기준을 다시 잡는다.
                 # (그대로 알렸다가는 이미 있던 공고 수십·수백 건이 한꺼번에 메일로 나간다)

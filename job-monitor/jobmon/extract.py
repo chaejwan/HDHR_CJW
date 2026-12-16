@@ -519,7 +519,12 @@ def extract(site: dict, fetched) -> ExtractResult:
                 fallback = (name, found)   # 필터에 다 걸렸지만 뭔가는 읽은 방식
         if not items and fallback:
             method, items = fallback[0], fallback[1]
-        if not items:
+        if not items and site.get("item_pattern"):
+            # 읽는 패턴을 직접 지정한 사이트는 0건이면 '지금 올라온 공고가 없다' 로 본다.
+            # (마감 직후처럼 목록이 잠시 비는 일이 있다. 본문 감시로 넘어가면 다음에
+            #  공고가 다시 올라왔을 때 기억과 겹치지 않는다며 기준을 다시 잡아 새 공고를 놓친다)
+            method = "pattern"
+        elif not items:
             method = "fingerprint"
             note = "목록을 찾지 못해 페이지 내용 변경만 감시합니다."
 
