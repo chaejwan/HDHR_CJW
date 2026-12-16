@@ -2984,17 +2984,50 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
      "date": "2026.12.28 23:59",
      "first_seen": "2026-12-16T10:13:29+00:00"
+    },
+    "422fa7461ccbcf66": {
+     "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297",
+     "date": "2026.12.30 15:00",
+     "first_seen": "2026-12-16T23:00:41+00:00"
+    },
+    "42790e5b8812f4c6": {
+     "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
+     "date": "2026.12.30 15:00",
+     "first_seen": "2026-12-16T23:00:41+00:00"
     }
    },
-   "last_check": "2026-12-16T21:00:39+00:00",
-   "last_success": "2026-12-16T21:00:39+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-16T23:00:41+00:00",
+   "last_success": "2026-12-16T23:00:41+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 40,
-   "fingerprint": "27dd2c01c3c5ba7f",
+   "item_count": 42,
+   "fingerprint": "61f698fa24861bec",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T23:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297",
+       "date": "2026.12.30 15:00"
+      },
+      {
+       "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
+       "date": "2026.12.30 15:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-16T21:00:39+00:00",
      "status": "ok",
@@ -3329,16 +3362,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T10:51:27+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3355,7 +3378,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-16T10:13:29+00:00"
+   "last_new_at": "2026-12-16T23:00:41+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7566,8 +7589,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-16T21:00:41+00:00",
-   "last_success": "2026-12-16T21:00:41+00:00",
+   "last_check": "2026-12-16T23:00:42+00:00",
+   "last_success": "2026-12-16T23:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7575,6 +7598,16 @@
    "fingerprint": "62a05acf37922627",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T23:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T21:00:41+00:00",
      "status": "ok",
@@ -7857,16 +7890,6 @@
     },
     {
      "at": "2026-12-14T13:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T10:51:28+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12491,8 +12514,8 @@
      "first_seen": "2026-12-16T10:13:34+00:00"
     }
    },
-   "last_check": "2026-12-16T21:00:45+00:00",
-   "last_success": "2026-12-16T21:00:45+00:00",
+   "last_check": "2026-12-16T23:00:48+00:00",
+   "last_success": "2026-12-16T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12500,6 +12523,16 @@
    "fingerprint": "56fa99c0bf89db9c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 154,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T21:00:45+00:00",
      "status": "ok",
@@ -12834,22 +12867,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T10:51:37+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 157,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "SK플라즈마 해외사업개발(Global Project) 경력 구성원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262723",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15259,15 +15276,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-16T21:00:46+00:00",
-   "last_success": "2026-12-16T21:00:46+00:00",
+   "last_check": "2026-12-16T23:00:49+00:00",
+   "last_success": "2026-12-16T23:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 61,
-   "fingerprint": "e5e5bb9e4caa8649",
+   "fingerprint": "87a509b3a484f6c3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T23:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 61,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T21:00:46+00:00",
      "status": "ok",
@@ -15572,16 +15599,6 @@
     },
     {
      "at": "2026-12-14T13:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 60,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T10:51:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16390,8 +16407,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-16T21:00:48+00:00",
-   "last_success": "2026-12-16T21:00:48+00:00",
+   "last_check": "2026-12-16T23:00:51+00:00",
+   "last_success": "2026-12-16T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16399,6 +16416,16 @@
    "fingerprint": "753794f22227dfa4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T21:00:48+00:00",
      "status": "ok",
@@ -16694,16 +16721,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T10:51:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16722,85 +16739,12 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20301",
-    "date": "2026.12.27 15:00",
-    "found_at": "2026-12-16T09:00:46+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(서울)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20299",
-    "date": "2026.12.31 15:00",
-    "found_at": "2026-12-16T09:00:46+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충북)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20298",
-    "date": "2026.12.31 15:00",
-    "found_at": "2026-12-16T09:00:46+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(경남)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300",
-    "date": "2027.01.07 15:00",
-    "found_at": "2026-12-16T09:00:46+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
-    "date": "2026.12.28 23:59",
-    "found_at": "2026-12-16T10:13:38+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "채용 지원 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262740",
-    "date": "",
-    "found_at": "2026-12-16T10:13:38+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-16T09:00:46+00:00",
-  "last_sent": "2026-12-15T23:01:12+00:00"
+  "since": "",
+  "last_sent": "2026-12-16T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "정보보안 담당 (7년이상)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R251763",
-   "date": "",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "영업지원 담당자 경력사원 채용 (계약직)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20119",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-03T09:00:57+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21282,6 +21226,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262740",
    "date": "",
    "found_at": "2026-12-16T10:13:38+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297",
+   "date": "2026.12.30 15:00",
+   "found_at": "2026-12-16T23:00:52+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
+   "date": "2026.12.30 15:00",
+   "found_at": "2026-12-16T23:00:52+00:00"
   }
  ]
 }
