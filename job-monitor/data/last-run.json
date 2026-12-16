@@ -1,32 +1,53 @@
 {
- "at": "2026-12-16T07:03:22+00:00",
+ "at": "2026-12-16T09:00:46+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 4,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 0건). 12-17 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 4,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-16T09:00:46+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49739799756",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49759080114",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "error",
-   "item_count": 0,
-   "method": "",
+   "status": "new",
+   "item_count": 43,
+   "method": "json",
    "note": "",
-   "error": "응답 시간 초과 (45초) (3회 시도)",
-   "new_items": []
+   "error": "",
+   "new_items": [
+    {
+     "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20301",
+     "date": "2026.12.27 15:00"
+    },
+    {
+     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(서울)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20299",
+     "date": "2026.12.31 15:00"
+    },
+    {
+     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충북)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20298",
+     "date": "2026.12.31 15:00"
+    },
+    {
+     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(경남)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300",
+     "date": "2027.01.07 15:00"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",

@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-16 16:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-16 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 254 · 한화 133 · 현대자동차 84 · 삼성 25 · 한화오션 4
 
@@ -10,6 +10,10 @@ SK 254 · 한화 133 · 현대자동차 84 · 삼성 25 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [한화손보\(주\) 계약직 채용 - 전속영업부문 사무보조 채용\(경기\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20301) | 2026-12-27 15:00 | 2026-12-16 18:00 |
+| 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(서울\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20299) | 2026-12-31 15:00 | 2026-12-16 18:00 |
+| 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(충북\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20298) | 2026-12-31 15:00 | 2026-12-16 18:00 |
+| 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(경남\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300) | 2027-01-07 15:00 | 2026-12-16 18:00 |
 | SK | [\[SK에어플러스\] M17 전기/계장 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262737) | — | 2026-12-15 20:00 |
 | SK | [\[SK에어플러스\] ASU Operator 경력직](https://www.skcareers.com/Recruit/Detail/R262736) | — | 2026-12-15 18:00 |
 | SK | [2026년 집단에너지 열원설비 관리 교대직\(G1\) 모집](https://www.skcareers.com/Recruit/Detail/R262720) | — | 2026-12-15 18:00 |
@@ -503,10 +507,6 @@ SK 254 · 한화 133 · 현대자동차 84 · 삼성 25 · 한화오션 4
 | 한화 | [영업지원 담당자 경력사원 채용 \(계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20119) | 2026-11-15 23:59 | 2026-11-03 18:00 |
 | 한화 | [한화손보\(주\) 경력직 채용 - 방재컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 18:00 |
 | SK | [\[SK이터닉스\] 사업지원 담당 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262414) | — | 2026-11-03 18:00 |
-| 한화 | [온톨로지\(Ontology\) 전문가 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20106) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [제조 IT/OT 진단/컨설팅 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20105) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [RX\(Robot Transformation\) 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20103) | 2026-11-15 23:59 | 2026-11-03 16:00 |
-| 한화 | [보안진단 담당자 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20102) | 2026-11-15 23:59 | 2026-11-03 16:00 |
 | 한화 | [한화손해보험\(주\) 경력직 채용 - 방재 컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 16:00 |
 | SK | [청주공장 회계 계약직 채용 \(신입/경력\)](https://www.skcareers.com/Recruit/Detail/R262413) | — | 2026-11-03 16:00 |
 | SK | [정보보안 담당 \(7년이상\)](https://www.skcareers.com/Recruit/Detail/R251763) | — | 2026-11-03 16:00 |
