@@ -2978,17 +2978,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300",
      "date": "2027.01.07 15:00",
      "first_seen": "2026-12-16T09:00:39+00:00"
+    },
+    "33980a8a67298bbc": {
+     "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+     "date": "2026.12.28 23:59",
+     "first_seen": "2026-12-16T10:13:29+00:00"
     }
    },
-   "last_check": "2026-12-16T09:00:39+00:00",
-   "last_success": "2026-12-16T09:00:39+00:00",
+   "last_check": "2026-12-16T10:13:29+00:00",
+   "last_success": "2026-12-16T10:13:29+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 43,
-   "fingerprint": "78ce95ff9fdd5959",
+   "item_count": 42,
+   "fingerprint": "8f695be604e39d2c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T10:13:29+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+       "date": "2026.12.28 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-16T09:00:39+00:00",
      "status": "new",
@@ -3335,16 +3357,6 @@
        "date": "2027.01.13 15:00"
       }
      ]
-    },
-    {
-     "at": "2026-12-13T23:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 35,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3361,7 +3373,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-16T09:00:39+00:00"
+   "last_new_at": "2026-12-16T10:13:29+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7572,8 +7584,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-16T09:00:40+00:00",
-   "last_success": "2026-12-16T09:00:40+00:00",
+   "last_check": "2026-12-16T10:13:30+00:00",
+   "last_success": "2026-12-16T10:13:30+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7581,6 +7593,16 @@
    "fingerprint": "3f35b0fd5f9071c4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T10:13:30+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T09:00:40+00:00",
      "status": "ok",
@@ -7863,16 +7885,6 @@
     },
     {
      "at": "2026-12-14T01:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-13T23:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12489,17 +12501,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262737",
      "date": "",
      "first_seen": "2026-12-15T11:00:51+00:00"
+    },
+    "6924e5acf97d7406": {
+     "title": "채용 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262740",
+     "date": "",
+     "first_seen": "2026-12-16T10:13:34+00:00"
     }
    },
-   "last_check": "2026-12-16T09:00:42+00:00",
-   "last_success": "2026-12-16T09:00:42+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-16T10:13:34+00:00",
+   "last_success": "2026-12-16T10:13:34+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 153,
-   "fingerprint": "1a69d2c5d2624df7",
+   "item_count": 154,
+   "fingerprint": "d0f2cf1f89fccb99",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T10:13:34+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 154,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "채용 지원 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262740",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-16T09:00:42+00:00",
      "status": "ok",
@@ -12852,16 +12886,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-13T23:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 153,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12878,7 +12902,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T11:00:51+00:00"
+   "last_new_at": "2026-12-16T10:13:34+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15271,15 +15295,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-16T09:00:43+00:00",
-   "last_success": "2026-12-16T09:00:43+00:00",
+   "last_check": "2026-12-16T10:13:35+00:00",
+   "last_success": "2026-12-16T10:13:35+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 62,
-   "fingerprint": "f97436f7351f2315",
+   "fingerprint": "670965944e1f22c0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T10:13:35+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 62,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T09:00:43+00:00",
      "status": "ok",
@@ -15607,16 +15641,6 @@
        "date": "20261225"
       }
      ]
-    },
-    {
-     "at": "2026-12-13T23:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 70,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16418,8 +16442,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-16T09:00:45+00:00",
-   "last_success": "2026-12-16T09:00:45+00:00",
+   "last_check": "2026-12-16T10:13:36+00:00",
+   "last_success": "2026-12-16T10:13:36+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16427,6 +16451,16 @@
    "fingerprint": "0ef26bc1be3a6143",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-16T10:13:36+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-16T09:00:45+00:00",
      "status": "ok",
@@ -16722,16 +16756,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-13T23:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16786,6 +16810,24 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300",
     "date": "2027.01.07 15:00",
     "found_at": "2026-12-16T09:00:46+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+    "date": "2026.12.28 23:59",
+    "found_at": "2026-12-16T10:13:38+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "채용 지원 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262740",
+    "date": "",
+    "found_at": "2026-12-16T10:13:38+00:00"
    }
   ],
   "alerts": [],
@@ -16793,24 +16835,6 @@
   "last_sent": "2026-12-15T23:01:12+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화손해보험(주) 경력직 채용 - 방재 컨설팅",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111",
-   "date": "2026.11.17 15:00",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "청주공장 회계 계약직 채용 (신입/경력)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262413",
-   "date": "",
-   "found_at": "2026-11-03T07:00:47+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21292,6 +21316,24 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300",
    "date": "2027.01.07 15:00",
    "found_at": "2026-12-16T09:00:46+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+   "date": "2026.12.28 23:59",
+   "found_at": "2026-12-16T10:13:38+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "채용 지원 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262740",
+   "date": "",
+   "found_at": "2026-12-16T10:13:38+00:00"
   }
  ]
 }

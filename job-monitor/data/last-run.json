@@ -1,20 +1,20 @@
 {
- "at": "2026-12-16T09:00:46+00:00",
+ "at": "2026-12-16T10:13:38+00:00",
  "checked": 5,
- "new_total": 4,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 4건 · 점검 0건). 12-17 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 6건 · 점검 0건). 12-17 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 4,
+  "items": 6,
   "alerts": 0,
   "since": "2026-12-16T09:00:46+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49759080114",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49772434426",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,30 +22,15 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "new",
-   "item_count": 43,
+   "item_count": 42,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20301",
-     "date": "2026.12.27 15:00"
-    },
-    {
-     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(서울)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20299",
-     "date": "2026.12.31 15:00"
-    },
-    {
-     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충북)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20298",
-     "date": "2026.12.31 15:00"
-    },
-    {
-     "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(경남)",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20300",
-     "date": "2027.01.07 15:00"
+     "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+     "date": "2026.12.28 23:59"
     }
    ]
   },
@@ -66,12 +51,18 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 153,
+   "status": "new",
+   "item_count": 154,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "채용 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262740",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
