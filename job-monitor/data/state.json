@@ -3002,17 +3002,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20302",
      "date": "2026.12.27 23:59",
      "first_seen": "2026-12-17T05:00:39+00:00"
+    },
+    "9dbdc3f027154d08": {
+     "title": "[한화오션에코텍] 의장설계 신입/경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303",
+     "date": "2026.12.31 23:59",
+     "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-17T07:00:38+00:00",
-   "last_success": "2026-12-17T07:00:38+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-17T09:00:51+00:00",
+   "last_success": "2026-12-17T09:00:51+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 43,
-   "fingerprint": "bf4bcfff5b14187b",
+   "item_count": 44,
+   "fingerprint": "62f4bb59d283d33b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T09:00:51+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화오션에코텍] 의장설계 신입/경력 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303",
+       "date": "2026.12.31 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-17T07:00:38+00:00",
      "status": "ok",
@@ -3364,16 +3386,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3390,7 +3402,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-17T05:00:39+00:00"
+   "last_new_at": "2026-12-17T09:00:51+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7601,8 +7613,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T07:00:40+00:00",
-   "last_success": "2026-12-17T07:00:40+00:00",
+   "last_check": "2026-12-17T09:00:52+00:00",
+   "last_success": "2026-12-17T09:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7610,6 +7622,16 @@
    "fingerprint": "62a05acf37922627",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T09:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T07:00:40+00:00",
      "status": "ok",
@@ -7892,16 +7914,6 @@
     },
     {
      "at": "2026-12-14T23:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T21:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12550,15 +12562,25 @@
      "first_seen": "2026-12-17T07:00:44+00:00"
     }
    },
-   "last_check": "2026-12-17T07:00:44+00:00",
-   "last_success": "2026-12-17T07:00:44+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-17T09:00:53+00:00",
+   "last_success": "2026-12-17T09:00:53+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 159,
    "fingerprint": "9bd826dcac388aac",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T09:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 159,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T07:00:44+00:00",
      "status": "new",
@@ -12909,16 +12931,6 @@
     },
     {
      "at": "2026-12-14T23:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 151,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T21:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15335,15 +15347,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-17T07:00:45+00:00",
-   "last_success": "2026-12-17T07:00:45+00:00",
+   "last_check": "2026-12-17T09:00:54+00:00",
+   "last_success": "2026-12-17T09:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 64,
-   "fingerprint": "6870a1065640f24d",
+   "fingerprint": "5678a40dbdc2080d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T09:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 64,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T07:00:45+00:00",
      "status": "ok",
@@ -15655,26 +15677,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T21:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 58,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
     "[계약직] 행정지원",
-    "[계약직] 파이롯트센터 행정지원",
     "[계약직] 시화하이테크센터 고객응대 및 수납",
     "[계약직] 대구하이테크센터 고객응대 및 수납",
-    "[계약직] 남부하이테크센터 파츠딜리버리"
+    "[계약직] 남부하이테크센터 파츠딜리버리",
+    "[계약직] 남부하이테크센터 드라이버"
    ],
    "health": {
     "issue": "",
@@ -16466,8 +16478,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-17T07:00:47+00:00",
-   "last_success": "2026-12-17T07:00:47+00:00",
+   "last_check": "2026-12-17T09:00:56+00:00",
+   "last_success": "2026-12-17T09:00:56+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16475,6 +16487,16 @@
    "fingerprint": "753794f22227dfa4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T09:00:56+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T07:00:47+00:00",
      "status": "ok",
@@ -16770,16 +16792,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T21:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16843,6 +16855,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262746",
     "date": "",
     "found_at": "2026-12-17T07:00:49+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화오션에코텍] 의장설계 신입/경력 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303",
+    "date": "2026.12.31 23:59",
+    "found_at": "2026-12-17T09:00:57+00:00"
    }
   ],
   "alerts": [],
@@ -16850,15 +16871,6 @@
   "last_sent": "2026-12-16T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성물산 건설부문 경력사원 채용(건축시공/공무, 정비사업영업/주택구조, 안전)",
-   "url": "https://www.samsungcareers.com/hr/?no=23405",
-   "date": "2026.11.04 ~ 2026.11.16",
-   "found_at": "2026-11-04T01:00:47+00:00"
-  },
   {
    "site_id": "samsungcareers-com-hr",
    "site_name": "삼성",
@@ -21349,6 +21361,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262746",
    "date": "",
    "found_at": "2026-12-17T07:00:49+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화오션에코텍] 의장설계 신입/경력 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303",
+   "date": "2026.12.31 23:59",
+   "found_at": "2026-12-17T09:00:57+00:00"
   }
  ]
 }
