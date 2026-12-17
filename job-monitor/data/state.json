@@ -2998,8 +2998,8 @@
      "first_seen": "2026-12-16T23:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T01:00:37+00:00",
-   "last_success": "2026-12-17T01:00:37+00:00",
+   "last_check": "2026-12-17T03:00:42+00:00",
+   "last_success": "2026-12-17T03:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3007,6 +3007,16 @@
    "fingerprint": "61f698fa24861bec",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T03:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T01:00:37+00:00",
      "status": "ok",
@@ -3345,16 +3355,6 @@
     },
     {
      "at": "2026-12-14T17:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T15:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7589,8 +7589,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T01:00:38+00:00",
-   "last_success": "2026-12-17T01:00:38+00:00",
+   "last_check": "2026-12-17T03:00:43+00:00",
+   "last_success": "2026-12-17T03:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7598,6 +7598,16 @@
    "fingerprint": "62a05acf37922627",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T03:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T01:00:38+00:00",
      "status": "ok",
@@ -7880,16 +7890,6 @@
     },
     {
      "at": "2026-12-14T17:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T15:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12512,17 +12512,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262740",
      "date": "",
      "first_seen": "2026-12-16T10:13:34+00:00"
+    },
+    "40fc19aadf9d9f25": {
+     "title": "IP Senior 구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262744",
+     "date": "",
+     "first_seen": "2026-12-17T03:00:45+00:00"
     }
    },
-   "last_check": "2026-12-17T01:00:42+00:00",
-   "last_success": "2026-12-17T01:00:42+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-17T03:00:45+00:00",
+   "last_success": "2026-12-17T03:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 155,
-   "fingerprint": "78c4836afebc172d",
+   "item_count": 156,
+   "fingerprint": "0f545aae02a020ff",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T03:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 156,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "IP Senior 구성원 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262744",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-17T01:00:42+00:00",
      "status": "ok",
@@ -12857,16 +12879,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T15:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 151,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12883,7 +12895,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-16T10:13:34+00:00"
+   "last_new_at": "2026-12-17T03:00:45+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15276,15 +15288,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-17T01:00:43+00:00",
-   "last_success": "2026-12-17T01:00:43+00:00",
+   "last_check": "2026-12-17T03:00:46+00:00",
+   "last_success": "2026-12-17T03:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 63,
-   "fingerprint": "d0a70710a1ce5053",
+   "item_count": 64,
+   "fingerprint": "826a2fd4bb0b6a25",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T03:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 64,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T01:00:43+00:00",
      "status": "ok",
@@ -15589,16 +15611,6 @@
     },
     {
      "at": "2026-12-14T17:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 58,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T15:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16407,8 +16419,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-17T01:00:45+00:00",
-   "last_success": "2026-12-17T01:00:45+00:00",
+   "last_check": "2026-12-17T03:00:47+00:00",
+   "last_success": "2026-12-17T03:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16416,6 +16428,16 @@
    "fingerprint": "753794f22227dfa4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T03:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T01:00:45+00:00",
      "status": "ok",
@@ -16711,16 +16733,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T15:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16739,21 +16751,22 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "IP Senior 구성원 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262744",
+    "date": "",
+    "found_at": "2026-12-17T03:00:49+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-17T03:00:49+00:00",
   "last_sent": "2026-12-16T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화손보(주) 경력직 채용 - 방재컨설팅",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111",
-   "date": "2026.11.17 15:00",
-   "found_at": "2026-11-03T09:00:57+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21244,6 +21257,15 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
    "date": "2026.12.30 15:00",
    "found_at": "2026-12-16T23:00:52+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "IP Senior 구성원 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262744",
+   "date": "",
+   "found_at": "2026-12-17T03:00:49+00:00"
   }
  ]
 }

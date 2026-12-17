@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-17 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-17 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 253 · 한화 134 · 현대자동차 84 · 삼성 25 · 한화오션 4
+SK 254 · 한화 133 · 현대자동차 84 · 삼성 25 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [IP Senior 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262744) | — | 2026-12-17 12:00 |
 | 한화 | [\[한화투자증권\] 해외주식팀 Desk\(Night포함\) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297) | 2026-12-30 15:00 | 2026-12-17 08:00 |
 | 한화 | [\[한화투자증권\] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296) | 2026-12-30 15:00 | 2026-12-17 08:00 |
 | 한화 | [AX지원팀 'AI 모델링 엔지니어' 전문인력 채용\(대리급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686) | 2026-12-28 23:59 | 2026-12-16 19:13 |
@@ -508,5 +509,4 @@ SK 253 · 한화 134 · 현대자동차 84 · 삼성 25 · 한화오션 4
 | 삼성 | [삼성물산 건설부문 경력사원 채용\(하이테크 시공/공무/설계\)](https://www.samsungcareers.com/hr/?no=23389) | 2026-11-04 \~ 2026-11-16 | 2026-11-04 10:00 |
 | SK | [2026년 11월 SK핀크스 식음서비스팀 채용공고](https://www.skcareers.com/Recruit/Detail/R262400) | — | 2026-11-04 00:00 |
 | 한화 | [한화솔루션 인사이트 PLS사업부 디지털 헬스케어 서비스 기획](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20120) | 2026-11-17 17:00 | 2026-11-03 20:00 |
-| 한화 | [한화손보\(주\) 경력직 채용 - 방재컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20111) | 2026-11-17 15:00 | 2026-11-03 18:00 |
 | SK | [\[SK이터닉스\] 사업지원 담당 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262414) | — | 2026-11-03 18:00 |
