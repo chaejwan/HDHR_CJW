@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-17T15:00:40+00:00",
-   "last_success": "2026-12-17T15:00:40+00:00",
+   "last_check": "2026-12-17T17:00:40+00:00",
+   "last_success": "2026-12-17T17:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "62f4bb59d283d33b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T17:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T15:00:40+00:00",
      "status": "ok",
@@ -3362,22 +3372,6 @@
        "title": "[한화생명] TechInfra실 'AI Project Manager' 경력채용 (대리~과장급)",
        "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19524",
        "date": "2026.12.28 23:59"
-      }
-     ]
-    },
-    {
-     "at": "2026-12-15T05:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 40,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
-       "date": "2026.12.28 15:00"
       }
      ]
     }
@@ -7607,8 +7601,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T15:00:41+00:00",
-   "last_success": "2026-12-17T15:00:41+00:00",
+   "last_check": "2026-12-17T17:00:41+00:00",
+   "last_success": "2026-12-17T17:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7616,6 +7610,16 @@
    "fingerprint": "7b053fc36a8f37ba",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T17:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T15:00:41+00:00",
      "status": "ok",
@@ -7898,16 +7902,6 @@
     },
     {
      "at": "2026-12-15T07:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T05:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12562,15 +12556,25 @@
      "first_seen": "2026-12-17T15:00:55+00:00"
     }
    },
-   "last_check": "2026-12-17T15:00:55+00:00",
-   "last_success": "2026-12-17T15:00:55+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-17T17:01:05+00:00",
+   "last_success": "2026-12-17T17:01:05+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 158,
    "fingerprint": "645b36913decd93b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T17:01:05+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 158,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T15:00:55+00:00",
      "status": "new",
@@ -12925,22 +12929,6 @@
       {
        "title": "SK스퀘어 회계 경력직 모집 공고",
        "url": "https://www.skcareers.com/Recruit/Detail/R262727",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-15T05:01:14+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 152,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "SK플라즈마 사업개발 경력 구성원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262730",
        "date": ""
       }
      ]
@@ -15353,15 +15341,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-17T15:00:56+00:00",
-   "last_success": "2026-12-17T15:00:56+00:00",
+   "last_check": "2026-12-17T17:01:06+00:00",
+   "last_success": "2026-12-17T17:01:06+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 58,
-   "fingerprint": "67bd8c7455f4aaee",
+   "fingerprint": "95979f7f7750a116",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T17:01:06+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 58,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T15:00:56+00:00",
      "status": "ok",
@@ -15651,32 +15649,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-15T05:01:15+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 63,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "차량 SW 통합 및 사양 검증",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=433",
-       "date": "20271030"
-      },
-      {
-       "title": "차량 SW 기능 아키텍처 설계",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=434",
-       "date": "20271030"
-      },
-      {
-       "title": "차량 SW 기능 사양 개발",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
-       "date": "20271030"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -16478,8 +16450,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-17T15:00:58+00:00",
-   "last_success": "2026-12-17T15:00:58+00:00",
+   "last_check": "2026-12-17T17:01:08+00:00",
+   "last_success": "2026-12-17T17:01:08+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16487,6 +16459,16 @@
    "fingerprint": "ff79bb149cd883ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T17:01:08+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T15:00:58+00:00",
      "status": "ok",
@@ -16769,16 +16751,6 @@
     },
     {
      "at": "2026-12-15T07:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T05:01:18+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
