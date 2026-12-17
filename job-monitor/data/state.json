@@ -3004,15 +3004,25 @@
      "first_seen": "2026-12-17T05:00:39+00:00"
     }
    },
-   "last_check": "2026-12-17T05:00:39+00:00",
-   "last_success": "2026-12-17T05:00:39+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-17T07:00:38+00:00",
+   "last_success": "2026-12-17T07:00:38+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 43,
    "fingerprint": "bf4bcfff5b14187b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T07:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T05:00:39+00:00",
      "status": "new",
@@ -3357,16 +3367,6 @@
     },
     {
      "at": "2026-12-14T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T19:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7601,8 +7601,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T05:00:40+00:00",
-   "last_success": "2026-12-17T05:00:40+00:00",
+   "last_check": "2026-12-17T07:00:40+00:00",
+   "last_success": "2026-12-17T07:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7610,6 +7610,16 @@
    "fingerprint": "62a05acf37922627",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T07:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T05:00:40+00:00",
      "status": "ok",
@@ -7892,16 +7902,6 @@
     },
     {
      "at": "2026-12-14T21:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T19:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12536,17 +12536,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262738",
      "date": "",
      "first_seen": "2026-12-17T05:00:45+00:00"
+    },
+    "9c6cf442ba0044cd": {
+     "title": "HR Lead",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262745",
+     "date": "",
+     "first_seen": "2026-12-17T07:00:44+00:00"
+    },
+    "6b72feb989dacc26": {
+     "title": "Search Engineer",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262746",
+     "date": "",
+     "first_seen": "2026-12-17T07:00:44+00:00"
     }
    },
-   "last_check": "2026-12-17T05:00:45+00:00",
-   "last_success": "2026-12-17T05:00:45+00:00",
+   "last_check": "2026-12-17T07:00:44+00:00",
+   "last_success": "2026-12-17T07:00:44+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 157,
-   "fingerprint": "a71fd21037751405",
+   "item_count": 159,
+   "fingerprint": "9bd826dcac388aac",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T07:00:44+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 159,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "HR Lead",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262745",
+       "date": ""
+      },
+      {
+       "title": "Search Engineer",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262746",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-17T05:00:45+00:00",
      "status": "new",
@@ -12893,16 +12926,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T19:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 151,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12919,7 +12942,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-17T05:00:45+00:00"
+   "last_new_at": "2026-12-17T07:00:44+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15312,15 +15335,25 @@
      "first_seen": "2026-12-15T05:01:15+00:00"
     }
    },
-   "last_check": "2026-12-17T05:00:46+00:00",
-   "last_success": "2026-12-17T05:00:46+00:00",
+   "last_check": "2026-12-17T07:00:45+00:00",
+   "last_success": "2026-12-17T07:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 64,
-   "fingerprint": "211569265f454eb7",
+   "fingerprint": "6870a1065640f24d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T07:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 64,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T05:00:46+00:00",
      "status": "ok",
@@ -15625,16 +15658,6 @@
     },
     {
      "at": "2026-12-14T21:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 58,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-14T19:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16443,8 +16466,8 @@
      "first_seen": "2026-12-15T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-17T05:00:48+00:00",
-   "last_success": "2026-12-17T05:00:48+00:00",
+   "last_check": "2026-12-17T07:00:47+00:00",
+   "last_success": "2026-12-17T07:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16452,6 +16475,16 @@
    "fingerprint": "753794f22227dfa4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-17T07:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T05:00:48+00:00",
      "status": "ok",
@@ -16747,16 +16780,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-14T19:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 2,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16802,6 +16825,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262738",
     "date": "",
     "found_at": "2026-12-17T05:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "HR Lead",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262745",
+    "date": "",
+    "found_at": "2026-12-17T07:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Search Engineer",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262746",
+    "date": "",
+    "found_at": "2026-12-17T07:00:49+00:00"
    }
   ],
   "alerts": [],
@@ -16809,24 +16850,6 @@
   "last_sent": "2026-12-16T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "2026년 11월 SK핀크스 식음서비스팀 채용공고",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262400",
-   "date": "",
-   "found_at": "2026-11-03T15:00:54+00:00"
-  },
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성물산 건설부문 경력사원 채용(AI서비스개발, 정보기술, 데이터)",
-   "url": "https://www.samsungcareers.com/hr/?no=23409",
-   "date": "2026.11.04 ~ 2026.11.16",
-   "found_at": "2026-11-04T01:00:47+00:00"
-  },
   {
    "site_id": "samsungcareers-com-hr",
    "site_name": "삼성",
@@ -21308,6 +21331,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262738",
    "date": "",
    "found_at": "2026-12-17T05:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "HR Lead",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262745",
+   "date": "",
+   "found_at": "2026-12-17T07:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Search Engineer",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262746",
+   "date": "",
+   "found_at": "2026-12-17T07:00:49+00:00"
   }
  ]
 }
