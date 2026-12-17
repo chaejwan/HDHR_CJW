@@ -1,9 +1,9 @@
 {
- "at": "2026-12-16T23:00:52+00:00",
+ "at": "2026-12-17T01:00:46+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 0,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
   "skipped": ""
  },
@@ -14,30 +14,19 @@
   "since": "",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49926870013",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/49946652970",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 42,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297",
-     "date": "2026.12.30 15:00"
-    },
-    {
-     "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
-     "date": "2026.12.30 15:00"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -57,7 +46,7 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "ok",
-   "item_count": 154,
+   "item_count": 155,
    "method": "json",
    "note": "",
    "error": "",
@@ -69,7 +58,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 61,
+   "item_count": 63,
    "method": "json",
    "note": "",
    "error": "",
