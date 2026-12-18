@@ -1,20 +1,20 @@
 {
- "at": "2026-12-18T07:00:44+00:00",
+ "at": "2026-12-18T09:00:50+00:00",
  "checked": 5,
  "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 9건 · 점검 0건). 12-21 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 12건 · 점검 0건). 12-21 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 9,
+  "items": 12,
   "alerts": 0,
   "since": "2026-12-18T01:00:42+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50244513488",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50261952273",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +22,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 44,
+   "item_count": 43,
    "method": "json",
    "note": "",
    "error": "",
@@ -46,24 +46,24 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 163,
+   "item_count": 166,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "AI 에이전트 평가 및 사용성 개선 리서치 담당자",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262750",
+     "title": "Management Accounting(관리회계) 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262753",
      "date": ""
     },
     {
-     "title": "SK피아이씨글로벌 공정기술 신입사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262741",
+     "title": "금융 IT 인프라 운영(시스템 SW) 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262754",
      "date": ""
     },
     {
-     "title": "SK피아이씨글로벌 공정기술 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262748",
+     "title": "Machine Learning Engineer",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262757",
      "date": ""
     }
    ]
@@ -74,7 +74,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 58,
+   "item_count": 57,
    "method": "json",
    "note": "",
    "error": "",
