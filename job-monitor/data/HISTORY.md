@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-18 20:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-18 22:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 259 · 한화 131 · 현대자동차 84 · 삼성 22 · 한화오션 4
+SK 261 · 한화 129 · 현대자동차 84 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [SCM 개발/운영 및 솔루션 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262760) | — | 2026-12-18 22:00 |
+| SK | [제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 \(울산 근무\)](https://www.skcareers.com/Recruit/Detail/R262761) | — | 2026-12-18 22:00 |
+| SK | [화이트해킹/침투테스트 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262762) | — | 2026-12-18 22:00 |
 | SK | [\[경력\] SK바이오텍 설비엔지니어 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262758) | — | 2026-12-18 20:00 |
 | SK | [\[경력\] SK바이오텍 품질보증원\(QA\) 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262680) | — | 2026-12-18 20:00 |
 | SK | [Salesforce CRM 개발/운영 및 솔루션 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262759) | — | 2026-12-18 20:00 |
@@ -507,6 +510,3 @@ SK 259 · 한화 131 · 현대자동차 84 · 삼성 22 · 한화오션 4
 | SK | [AI 기반 차세대 통신 BSS/OSS\(NOVA\) 응용개발 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262417) | — | 2026-11-05 18:00 |
 | SK | [Telco. 컨택센터 Application 운영/개발 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262418) | — | 2026-11-05 18:00 |
 | SK | [통신 BSS 차세대 비즈니스 기획 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262419) | — | 2026-11-05 18:00 |
-| 한화 | [한화시스템 글로벌마케팅 및 해외영업 부문 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20133) | 2026-11-22 23:59 | 2026-11-05 14:00 |
-| 한화 | [\[판교R\&D센터\] 탠덤 태양전지용 ALD 공정 개발 연구원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20134) | 2026-11-22 23:59 | 2026-11-05 12:00 |
-| SK | [해외사업 및 기술영업 담당 \(4년이상\)](https://www.skcareers.com/Recruit/Detail/R262433) | — | 2026-11-05 12:00 |

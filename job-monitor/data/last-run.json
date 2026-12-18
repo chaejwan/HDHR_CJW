@@ -1,20 +1,20 @@
 {
- "at": "2026-12-18T11:00:50+00:00",
+ "at": "2026-12-18T13:00:51+00:00",
  "checked": 5,
  "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-21 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 18건 · 점검 0건). 12-21 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 15,
+  "items": 18,
   "alerts": 0,
   "since": "2026-12-18T01:00:42+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50281358815",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50300450888",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,24 +46,24 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 169,
+   "item_count": 172,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+     "title": "SCM 개발/운영 및 솔루션 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262760",
      "date": ""
     },
     {
-     "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262680",
+     "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262761",
      "date": ""
     },
     {
-     "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262759",
+     "title": "화이트해킹/침투테스트 분야 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262762",
      "date": ""
     }
    ]
