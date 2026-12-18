@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-18 08:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-18 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 256 · 한화 134 · 현대자동차 84 · 삼성 22 · 한화오션 4
+SK 256 · 한화 133 · 현대자동차 85 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [AI 데이터센터 기계설비 구축 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262749) | — | 2026-12-18 10:00 |
+| 현대자동차 | [\[계약직\] 사내방송 PD](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314) | 2027-01-03 | 2026-12-18 10:00 |
+| 삼성 | [삼성물산 패션부문 경력사원 채용\(컨텐츠마케팅, 온라인AMD, 홀서비스\)](https://www.samsungcareers.com/hr/?no=23722) | 2026-12-18 \~ 2027-01-04 | 2026-12-18 10:00 |
 | SK | [SK키파운드리 보상기획 경력 채용](https://www.skcareers.com/Recruit/Detail/R262743) | — | 2026-12-18 00:00 |
 | 한화 | [\[한화오션에코텍\] 의장설계 신입/경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303) | 2026-12-31 23:59 | 2026-12-17 18:00 |
 | SK | [HR Lead](https://www.skcareers.com/Recruit/Detail/R262745) | — | 2026-12-17 16:00 |
@@ -507,6 +510,3 @@ SK 256 · 한화 134 · 현대자동차 84 · 삼성 22 · 한화오션 4
 | 한화 | [대졸 신입사원 채용 \(기획\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20128) | 2026-11-11 16:59 | 2026-11-04 16:00 |
 | SK | [\[SK에어플러스\] 용인 Gas Plant 배관 시공 현장감독\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262427) | — | 2026-11-04 16:00 |
 | SK | [SK플라즈마 Global PJT 담당 기술지원 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262421) | — | 2026-11-04 14:00 |
-| 한화 | [한화커넥트 공간 콘텐츠 및 프로모션 기획/운영 경력직 채용 \(보훈대상자 우대\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20124) | 2026-11-15 23:00 | 2026-11-04 12:00 |
-| SK | [제조 AI · Data 분야 \[Data Engineer / DevOps\(k8s\)\] 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262415) | — | 2026-11-04 12:00 |
-| 삼성 | [삼성물산 건설부문 경력사원 채용\(하이테크 시공/공무/설계\)](https://www.samsungcareers.com/hr/?no=23389) | 2026-11-04 \~ 2026-11-16 | 2026-11-04 10:00 |

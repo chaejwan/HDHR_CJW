@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-17T23:01:01+00:00",
-   "last_success": "2026-12-17T23:01:01+00:00",
+   "last_check": "2026-12-18T01:00:35+00:00",
+   "last_success": "2026-12-18T01:00:35+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "62f4bb59d283d33b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T01:00:35+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 44,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T23:01:01+00:00",
      "status": "ok",
@@ -3351,16 +3361,6 @@
     },
     {
      "at": "2026-12-15T15:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 41,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T13:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7595,8 +7595,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T23:01:02+00:00",
-   "last_success": "2026-12-17T23:01:02+00:00",
+   "last_check": "2026-12-18T01:00:36+00:00",
+   "last_success": "2026-12-18T01:00:36+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7604,6 +7604,16 @@
    "fingerprint": "7b053fc36a8f37ba",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T01:00:36+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-17T23:01:02+00:00",
      "status": "ok",
@@ -7886,16 +7896,6 @@
     },
     {
      "at": "2026-12-15T15:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T13:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12548,17 +12548,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262743",
      "date": "",
      "first_seen": "2026-12-17T15:00:55+00:00"
+    },
+    "60bad3e439ca40ab": {
+     "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262749",
+     "date": "",
+     "first_seen": "2026-12-18T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-17T23:01:03+00:00",
-   "last_success": "2026-12-17T23:01:03+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-18T01:00:38+00:00",
+   "last_success": "2026-12-18T01:00:38+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
    "item_count": 158,
-   "fingerprint": "645b36913decd93b",
+   "fingerprint": "f7f42d7ac9d3e2eb",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T01:00:38+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 158,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262749",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-17T23:01:03+00:00",
      "status": "ok",
@@ -12883,16 +12905,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-15T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 158,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12909,7 +12921,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-17T15:00:55+00:00"
+   "last_new_at": "2026-12-18T01:00:38+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15300,17 +15312,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=435",
      "date": "20271030",
      "first_seen": "2026-12-15T05:01:15+00:00"
+    },
+    "93049d490c8e9a5d": {
+     "title": "[계약직] 사내방송 PD",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314",
+     "date": "20270103",
+     "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-17T23:01:04+00:00",
-   "last_success": "2026-12-17T23:01:04+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-18T01:00:39+00:00",
+   "last_success": "2026-12-18T01:00:39+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 58,
-   "fingerprint": "b13e9c9e7f533d5f",
+   "item_count": 59,
+   "fingerprint": "e8987cc33a5d2954",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T01:00:39+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 59,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] 사내방송 PD",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314",
+       "date": "20270103"
+      }
+     ]
+    },
     {
      "at": "2026-12-17T23:01:04+00:00",
      "status": "ok",
@@ -15600,16 +15634,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-15T13:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 62,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15626,7 +15650,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T05:01:15+00:00"
+   "last_new_at": "2026-12-18T01:00:39+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16409,17 +16433,39 @@
      "url": "https://www.samsungcareers.com/hr/?no=23669",
      "date": "2026.12.15 ~ 2026.12.28",
      "first_seen": "2026-12-15T01:00:46+00:00"
+    },
+    "af36960620a851f5": {
+     "title": "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
+     "url": "https://www.samsungcareers.com/hr/?no=23722",
+     "date": "2026.12.18 ~ 2027.01.04",
+     "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-17T23:01:05+00:00",
-   "last_success": "2026-12-17T23:01:05+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-18T01:00:41+00:00",
+   "last_success": "2026-12-18T01:00:41+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 3,
-   "fingerprint": "ff79bb149cd883ea",
+   "item_count": 4,
+   "fingerprint": "e9167db3b2e57475",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T01:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
+       "url": "https://www.samsungcareers.com/hr/?no=23722",
+       "date": "2026.12.18 ~ 2027.01.04"
+      }
+     ]
+    },
     {
      "at": "2026-12-17T23:01:05+00:00",
      "status": "ok",
@@ -16709,21 +16755,12 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-15T13:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
     "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
     "삼성전기 경력사원 채용(패키지 구매 부문)",
     "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)"
@@ -16733,43 +16770,44 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-15T01:00:46+00:00"
+   "last_new_at": "2026-12-18T01:00:41+00:00"
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262749",
+    "date": "",
+    "found_at": "2026-12-18T01:00:42+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 사내방송 PD",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314",
+    "date": "20270103",
+    "found_at": "2026-12-18T01:00:42+00:00"
+   },
+   {
+    "site_id": "samsungcareers-com-hr",
+    "site_name": "삼성",
+    "site_link": "https://www.samsungcareers.com/hr/",
+    "title": "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
+    "url": "https://www.samsungcareers.com/hr/?no=23722",
+    "date": "2026.12.18 ~ 2027.01.04",
+    "found_at": "2026-12-18T01:00:42+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-18T01:00:42+00:00",
   "last_sent": "2026-12-17T23:01:07+00:00"
  },
  "archive": [
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성물산 건설부문 경력사원 채용(하이테크 시공/공무/설계)",
-   "url": "https://www.samsungcareers.com/hr/?no=23389",
-   "date": "2026.11.04 ~ 2026.11.16",
-   "found_at": "2026-11-04T01:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화커넥트 공간 콘텐츠 및 프로모션 기획/운영 경력직 채용 (보훈대상자 우대)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20124",
-   "date": "2026.11.15 23:00",
-   "found_at": "2026-11-04T03:00:53+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262415",
-   "date": "",
-   "found_at": "2026-11-04T03:00:53+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21242,6 +21280,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262743",
    "date": "",
    "found_at": "2026-12-17T15:00:59+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262749",
+   "date": "",
+   "found_at": "2026-12-18T01:00:42+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 사내방송 PD",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314",
+   "date": "20270103",
+   "found_at": "2026-12-18T01:00:42+00:00"
+  },
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "title": "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
+   "url": "https://www.samsungcareers.com/hr/?no=23722",
+   "date": "2026.12.18 ~ 2027.01.04",
+   "found_at": "2026-12-18T01:00:42+00:00"
   }
  ]
 }
