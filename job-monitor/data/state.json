@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-18T09:00:41+00:00",
-   "last_success": "2026-12-18T09:00:41+00:00",
+   "last_check": "2026-12-18T11:00:43+00:00",
+   "last_success": "2026-12-18T11:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T11:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T09:00:41+00:00",
      "status": "ok",
@@ -3351,16 +3361,6 @@
     },
     {
      "at": "2026-12-16T01:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 41,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T23:00:39+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7595,8 +7595,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-18T09:00:42+00:00",
-   "last_success": "2026-12-18T09:00:42+00:00",
+   "last_check": "2026-12-18T11:00:44+00:00",
+   "last_success": "2026-12-18T11:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7604,6 +7604,16 @@
    "fingerprint": "7b053fc36a8f37ba",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T11:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T09:00:42+00:00",
      "status": "ok",
@@ -7886,16 +7896,6 @@
     },
     {
      "at": "2026-12-16T01:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T23:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12608,17 +12608,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262757",
      "date": "",
      "first_seen": "2026-12-18T09:00:45+00:00"
+    },
+    "5448292df2cc5b6c": {
+     "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+     "date": "",
+     "first_seen": "2026-12-18T11:00:46+00:00"
+    },
+    "47a86143ea31538b": {
+     "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262680",
+     "date": "",
+     "first_seen": "2026-12-18T11:00:46+00:00"
+    },
+    "fe36c4c8faadcb0d": {
+     "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262759",
+     "date": "",
+     "first_seen": "2026-12-18T11:00:46+00:00"
     }
    },
-   "last_check": "2026-12-18T09:00:45+00:00",
-   "last_success": "2026-12-18T09:00:45+00:00",
+   "last_check": "2026-12-18T11:00:46+00:00",
+   "last_success": "2026-12-18T11:00:46+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 166,
-   "fingerprint": "b40e8a7484847a01",
+   "item_count": 169,
+   "fingerprint": "4cbd0dbfb308c9ea",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T11:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+       "date": ""
+      },
+      {
+       "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262680",
+       "date": ""
+      },
+      {
+       "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262759",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-18T09:00:45+00:00",
      "status": "new",
@@ -12997,16 +13041,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-15T23:01:05+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 157,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13023,7 +13057,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-18T09:00:45+00:00"
+   "last_new_at": "2026-12-18T11:00:46+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15422,15 +15456,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-18T09:00:46+00:00",
-   "last_success": "2026-12-18T09:00:46+00:00",
+   "last_check": "2026-12-18T11:00:47+00:00",
+   "last_success": "2026-12-18T11:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
-   "fingerprint": "1c822ecf7d73ca80",
+   "fingerprint": "0725f9815323baa4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T11:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T09:00:46+00:00",
      "status": "ok",
@@ -15719,16 +15763,6 @@
     },
     {
      "at": "2026-12-16T01:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 62,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-15T23:01:06+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16543,8 +16577,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-18T09:00:48+00:00",
-   "last_success": "2026-12-18T09:00:48+00:00",
+   "last_check": "2026-12-18T11:00:49+00:00",
+   "last_success": "2026-12-18T11:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16552,6 +16586,16 @@
    "fingerprint": "e9167db3b2e57475",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T11:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T09:00:48+00:00",
      "status": "ok",
@@ -16847,16 +16891,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-15T23:01:09+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16984,6 +17018,33 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262757",
     "date": "",
     "found_at": "2026-12-18T09:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+    "date": "",
+    "found_at": "2026-12-18T11:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262680",
+    "date": "",
+    "found_at": "2026-12-18T11:00:50+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262759",
+    "date": "",
+    "found_at": "2026-12-18T11:00:50+00:00"
    }
   ],
   "alerts": [],
@@ -16991,33 +17052,6 @@
   "last_sent": "2026-12-17T23:01:07+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[엔솔브] 태양광 사업 기획 및 운영 담당 구성원 채용 (경력)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262431",
-   "date": "",
-   "found_at": "2026-11-05T01:00:44+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[신입] SK바이오텍 보관소 운전원 신입사원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262432",
-   "date": "",
-   "found_at": "2026-11-05T01:00:44+00:00"
-  },
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[계약직] 연구소 정부과제 행정업무 지원",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=253",
-   "date": "20261119",
-   "found_at": "2026-11-05T01:00:44+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21490,6 +21524,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262757",
    "date": "",
    "found_at": "2026-12-18T09:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+   "date": "",
+   "found_at": "2026-12-18T11:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262680",
+   "date": "",
+   "found_at": "2026-12-18T11:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262759",
+   "date": "",
+   "found_at": "2026-12-18T11:00:50+00:00"
   }
  ]
 }
