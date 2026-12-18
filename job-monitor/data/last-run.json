@@ -1,7 +1,7 @@
 {
- "at": "2026-12-18T01:00:42+00:00",
+ "at": "2026-12-18T02:30:14+00:00",
  "checked": 5,
- "new_total": 3,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,7 +14,7 @@
   "since": "2026-12-18T01:00:42+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50197399853",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50209825894",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,54 +45,36 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 158,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262749",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "new",
+   "status": "ok",
    "item_count": 59,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[계약직] 사내방송 PD",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314",
-     "date": "20270103"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "samsungcareers-com-hr",
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "new",
+   "status": "ok",
    "item_count": 4,
    "method": "pattern",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
-     "url": "https://www.samsungcareers.com/hr/?no=23722",
-     "date": "2026.12.18 ~ 2027.01.04"
-    }
-   ]
+   "new_items": []
   }
  ]
 }
