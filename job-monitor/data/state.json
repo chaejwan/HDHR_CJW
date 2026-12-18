@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-18T21:01:00+00:00",
-   "last_success": "2026-12-18T17:00:44+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-18T23:00:43+00:00",
+   "last_success": "2026-12-18T23:00:43+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 43,
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T23:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T21:01:00+00:00",
      "status": "error",
@@ -3331,26 +3341,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-16T10:13:29+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "AX지원팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
-       "date": "2026.12.28 23:59"
-      }
-     ]
     }
    ],
    "last_note": "",
-   "consecutive_errors": 2,
+   "consecutive_errors": 0,
    "sample_titles": [
     "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
     "2027년 상반기 대졸 신입사원 채용 (외주관리)",
@@ -7574,8 +7568,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-18T21:03:26+00:00",
-   "last_success": "2026-12-18T21:03:26+00:00",
+   "last_check": "2026-12-18T23:00:44+00:00",
+   "last_success": "2026-12-18T23:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7583,6 +7577,16 @@
    "fingerprint": "c517b8d16882d1c0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T23:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T21:03:26+00:00",
      "status": "ok",
@@ -7865,16 +7869,6 @@
     },
     {
      "at": "2026-12-16T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T10:13:30+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12625,8 +12619,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-18T21:03:28+00:00",
-   "last_success": "2026-12-18T21:03:28+00:00",
+   "last_check": "2026-12-18T23:00:48+00:00",
+   "last_success": "2026-12-18T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12634,6 +12628,16 @@
    "fingerprint": "ff458e47c9ae7d1b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T21:03:28+00:00",
      "status": "ok",
@@ -13038,22 +13042,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-16T10:13:34+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 154,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "채용 지원 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262740",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15469,15 +15457,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-18T21:03:29+00:00",
-   "last_success": "2026-12-18T21:03:29+00:00",
+   "last_check": "2026-12-18T23:00:49+00:00",
+   "last_success": "2026-12-18T23:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
-   "fingerprint": "584f547e2518a1b6",
+   "fingerprint": "73403c868bbd6c57",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T23:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T21:03:29+00:00",
      "status": "ok",
@@ -15766,16 +15764,6 @@
     },
     {
      "at": "2026-12-16T13:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 62,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T10:13:35+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16590,8 +16578,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-18T21:03:31+00:00",
-   "last_success": "2026-12-18T21:03:31+00:00",
+   "last_check": "2026-12-18T23:00:51+00:00",
+   "last_success": "2026-12-18T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16599,6 +16587,16 @@
    "fingerprint": "8418d8af0735f1ad",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-18T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-18T21:03:31+00:00",
      "status": "ok",
@@ -16887,16 +16885,6 @@
     },
     {
      "at": "2026-12-16T13:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T10:13:36+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
