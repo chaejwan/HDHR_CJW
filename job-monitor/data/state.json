@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-19T15:00:40+00:00",
-   "last_success": "2026-12-19T15:00:40+00:00",
+   "last_check": "2026-12-19T17:00:44+00:00",
+   "last_success": "2026-12-19T17:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T17:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T15:00:40+00:00",
      "status": "ok",
@@ -3314,22 +3324,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-17T05:00:39+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20302",
-       "date": "2026.12.27 23:59"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7557,8 +7551,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T15:00:41+00:00",
-   "last_success": "2026-12-19T15:00:41+00:00",
+   "last_check": "2026-12-19T17:00:45+00:00",
+   "last_success": "2026-12-19T17:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7566,6 +7560,16 @@
    "fingerprint": "88fd26347bee681a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T17:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T15:00:41+00:00",
      "status": "ok",
@@ -7848,16 +7852,6 @@
     },
     {
      "at": "2026-12-17T07:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T05:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12608,8 +12602,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-19T15:00:43+00:00",
-   "last_success": "2026-12-19T15:00:43+00:00",
+   "last_check": "2026-12-19T17:00:48+00:00",
+   "last_success": "2026-12-19T17:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12617,6 +12611,16 @@
    "fingerprint": "bfa22fc305a41fbd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T17:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T15:00:43+00:00",
      "status": "ok",
@@ -13006,22 +13010,6 @@
       {
        "title": "Search Engineer",
        "url": "https://www.skcareers.com/Recruit/Detail/R262746",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-17T05:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 157,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "에너지Infra사업 공정관리(Planner) 경력직(촉탁직) 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262738",
        "date": ""
       }
      ]
@@ -15440,15 +15428,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-19T15:00:45+00:00",
-   "last_success": "2026-12-19T15:00:45+00:00",
+   "last_check": "2026-12-19T17:00:49+00:00",
+   "last_success": "2026-12-19T17:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
-   "fingerprint": "0867748682dd71e9",
+   "fingerprint": "bcbc8c5ad2bfff82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T17:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T15:00:45+00:00",
      "status": "ok",
@@ -15737,16 +15735,6 @@
     },
     {
      "at": "2026-12-17T07:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 64,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T05:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16561,8 +16549,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T15:00:45+00:00",
-   "last_success": "2026-12-19T15:00:45+00:00",
+   "last_check": "2026-12-19T17:00:51+00:00",
+   "last_success": "2026-12-19T17:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16570,6 +16558,16 @@
    "fingerprint": "28d16263c0aceef1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T17:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T15:00:45+00:00",
      "status": "ok",
@@ -16858,16 +16856,6 @@
     },
     {
      "at": "2026-12-17T07:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T05:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
