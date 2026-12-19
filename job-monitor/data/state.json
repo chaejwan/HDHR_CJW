@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-19T09:00:38+00:00",
-   "last_success": "2026-12-19T09:00:38+00:00",
+   "last_check": "2026-12-19T11:00:41+00:00",
+   "last_success": "2026-12-19T11:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T11:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T09:00:38+00:00",
      "status": "ok",
@@ -3320,27 +3330,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-16T23:00:41+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20297",
-       "date": "2026.12.30 15:00"
-      },
-      {
-       "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
-       "date": "2026.12.30 15:00"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7568,8 +7557,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T09:00:39+00:00",
-   "last_success": "2026-12-19T09:00:39+00:00",
+   "last_check": "2026-12-19T11:00:42+00:00",
+   "last_success": "2026-12-19T11:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7577,6 +7566,16 @@
    "fingerprint": "c517b8d16882d1c0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T11:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T09:00:39+00:00",
      "status": "ok",
@@ -7859,16 +7858,6 @@
     },
     {
      "at": "2026-12-17T01:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T23:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12619,8 +12608,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-19T09:00:43+00:00",
-   "last_success": "2026-12-19T09:00:43+00:00",
+   "last_check": "2026-12-19T11:00:47+00:00",
+   "last_success": "2026-12-19T11:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12628,6 +12617,16 @@
    "fingerprint": "ff458e47c9ae7d1b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T11:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T09:00:43+00:00",
      "status": "ok",
@@ -13029,16 +13028,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 155,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T23:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 154,
      "error": "",
      "note": "",
      "new": []
@@ -15457,8 +15446,8 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-19T09:00:45+00:00",
-   "last_success": "2026-12-19T09:00:45+00:00",
+   "last_check": "2026-12-19T11:00:48+00:00",
+   "last_success": "2026-12-19T11:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15466,6 +15455,16 @@
    "fingerprint": "de54c9ae80484cb5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T11:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T09:00:45+00:00",
      "status": "ok",
@@ -15758,16 +15757,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 63,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T23:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 61,
      "error": "",
      "note": "",
      "new": []
@@ -16578,8 +16567,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T09:00:47+00:00",
-   "last_success": "2026-12-19T09:00:47+00:00",
+   "last_check": "2026-12-19T11:00:50+00:00",
+   "last_success": "2026-12-19T11:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16587,6 +16576,16 @@
    "fingerprint": "8418d8af0735f1ad",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T11:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T09:00:47+00:00",
      "status": "ok",
@@ -16875,16 +16874,6 @@
     },
     {
      "at": "2026-12-17T01:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-16T23:00:51+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
