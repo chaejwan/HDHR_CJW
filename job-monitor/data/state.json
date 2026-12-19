@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-19T13:00:37+00:00",
-   "last_success": "2026-12-19T11:00:41+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-19T15:00:40+00:00",
+   "last_success": "2026-12-19T15:00:40+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 43,
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T15:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T13:00:37+00:00",
      "status": "error",
@@ -3320,20 +3330,10 @@
        "date": "2026.12.27 23:59"
       }
      ]
-    },
-    {
-     "at": "2026-12-17T03:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
     "2027년 상반기 대졸 신입사원 채용 (외주관리)",
@@ -7557,15 +7557,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T13:03:05+00:00",
-   "last_success": "2026-12-19T13:03:05+00:00",
+   "last_check": "2026-12-19T15:00:41+00:00",
+   "last_success": "2026-12-19T15:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 16,
-   "fingerprint": "c517b8d16882d1c0",
+   "fingerprint": "88fd26347bee681a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T15:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T13:03:05+00:00",
      "status": "ok",
@@ -7848,16 +7858,6 @@
     },
     {
      "at": "2026-12-17T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T03:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12608,15 +12608,25 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-19T13:03:11+00:00",
-   "last_success": "2026-12-19T13:03:11+00:00",
+   "last_check": "2026-12-19T15:00:43+00:00",
+   "last_success": "2026-12-19T15:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 169,
-   "fingerprint": "ff458e47c9ae7d1b",
+   "fingerprint": "bfa22fc305a41fbd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T15:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T13:03:11+00:00",
      "status": "ok",
@@ -13012,22 +13022,6 @@
       {
        "title": "에너지Infra사업 공정관리(Planner) 경력직(촉탁직) 채용",
        "url": "https://www.skcareers.com/Recruit/Detail/R262738",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-17T03:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 156,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "IP Senior 구성원 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262744",
        "date": ""
       }
      ]
@@ -15446,15 +15440,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-19T13:03:12+00:00",
-   "last_success": "2026-12-19T13:03:12+00:00",
+   "last_check": "2026-12-19T15:00:45+00:00",
+   "last_success": "2026-12-19T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
-   "fingerprint": "f6e1e65ecf0cdd89",
+   "fingerprint": "0867748682dd71e9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T13:03:12+00:00",
      "status": "ok",
@@ -15743,16 +15747,6 @@
     },
     {
      "at": "2026-12-17T05:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 64,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T03:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16567,15 +16561,25 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T13:03:15+00:00",
-   "last_success": "2026-12-19T13:03:15+00:00",
+   "last_check": "2026-12-19T15:00:45+00:00",
+   "last_success": "2026-12-19T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 4,
-   "fingerprint": "8418d8af0735f1ad",
+   "fingerprint": "28d16263c0aceef1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T13:03:15+00:00",
      "status": "ok",
@@ -16864,16 +16868,6 @@
     },
     {
      "at": "2026-12-17T05:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T03:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
