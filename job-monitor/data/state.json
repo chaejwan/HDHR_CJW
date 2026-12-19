@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-19T11:00:41+00:00",
+   "last_check": "2026-12-19T13:00:37+00:00",
    "last_success": "2026-12-19T11:00:41+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 43,
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T13:00:37+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T11:00:41+00:00",
      "status": "ok",
@@ -3320,20 +3330,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-17T01:00:37+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
     "2027년 상반기 대졸 신입사원 채용 (외주관리)",
@@ -7557,8 +7557,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T11:00:42+00:00",
-   "last_success": "2026-12-19T11:00:42+00:00",
+   "last_check": "2026-12-19T13:03:05+00:00",
+   "last_success": "2026-12-19T13:03:05+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7566,6 +7566,16 @@
    "fingerprint": "c517b8d16882d1c0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T13:03:05+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T11:00:42+00:00",
      "status": "ok",
@@ -7848,16 +7858,6 @@
     },
     {
      "at": "2026-12-17T03:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T01:00:38+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12608,8 +12608,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-19T11:00:47+00:00",
-   "last_success": "2026-12-19T11:00:47+00:00",
+   "last_check": "2026-12-19T13:03:11+00:00",
+   "last_success": "2026-12-19T13:03:11+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12617,6 +12617,16 @@
    "fingerprint": "ff458e47c9ae7d1b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T13:03:11+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T11:00:47+00:00",
      "status": "ok",
@@ -13021,16 +13031,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-17T01:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 155,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15446,15 +15446,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-19T11:00:48+00:00",
-   "last_success": "2026-12-19T11:00:48+00:00",
+   "last_check": "2026-12-19T13:03:12+00:00",
+   "last_success": "2026-12-19T13:03:12+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
-   "fingerprint": "de54c9ae80484cb5",
+   "fingerprint": "f6e1e65ecf0cdd89",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T13:03:12+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T11:00:48+00:00",
      "status": "ok",
@@ -15747,16 +15757,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 64,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T01:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 63,
      "error": "",
      "note": "",
      "new": []
@@ -16567,8 +16567,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T11:00:50+00:00",
-   "last_success": "2026-12-19T11:00:50+00:00",
+   "last_check": "2026-12-19T13:03:15+00:00",
+   "last_success": "2026-12-19T13:03:15+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16576,6 +16576,16 @@
    "fingerprint": "8418d8af0735f1ad",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T13:03:15+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T11:00:50+00:00",
      "status": "ok",
@@ -16864,16 +16874,6 @@
     },
     {
      "at": "2026-12-17T03:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T01:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
