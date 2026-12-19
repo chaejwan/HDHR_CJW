@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-19T17:00:44+00:00",
-   "last_success": "2026-12-19T17:00:44+00:00",
+   "last_check": "2026-12-19T19:00:41+00:00",
+   "last_success": "2026-12-19T19:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T19:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T17:00:44+00:00",
      "status": "ok",
@@ -3314,16 +3324,6 @@
        "date": "2026.12.31 23:59"
       }
      ]
-    },
-    {
-     "at": "2026-12-17T07:00:38+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -7551,8 +7551,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T17:00:45+00:00",
-   "last_success": "2026-12-19T17:00:45+00:00",
+   "last_check": "2026-12-19T19:00:42+00:00",
+   "last_success": "2026-12-19T19:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7560,6 +7560,16 @@
    "fingerprint": "88fd26347bee681a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T19:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T17:00:45+00:00",
      "status": "ok",
@@ -7842,16 +7852,6 @@
     },
     {
      "at": "2026-12-17T09:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T07:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12602,8 +12602,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-19T17:00:48+00:00",
-   "last_success": "2026-12-19T17:00:48+00:00",
+   "last_check": "2026-12-19T19:00:57+00:00",
+   "last_success": "2026-12-19T19:00:57+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12611,6 +12611,16 @@
    "fingerprint": "bfa22fc305a41fbd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T19:00:57+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T17:00:48+00:00",
      "status": "ok",
@@ -12992,27 +13002,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-17T07:00:44+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 159,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "HR Lead",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262745",
-       "date": ""
-      },
-      {
-       "title": "Search Engineer",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262746",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15428,15 +15417,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-19T17:00:49+00:00",
-   "last_success": "2026-12-19T17:00:49+00:00",
+   "last_check": "2026-12-19T19:00:58+00:00",
+   "last_success": "2026-12-19T19:00:58+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 57,
-   "fingerprint": "bcbc8c5ad2bfff82",
+   "fingerprint": "cc7a42a678593f73",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T19:00:58+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T17:00:49+00:00",
      "status": "ok",
@@ -15725,16 +15724,6 @@
     },
     {
      "at": "2026-12-17T09:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 64,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T07:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16549,8 +16538,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T17:00:51+00:00",
-   "last_success": "2026-12-19T17:00:51+00:00",
+   "last_check": "2026-12-19T19:01:00+00:00",
+   "last_success": "2026-12-19T19:01:00+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16558,6 +16547,16 @@
    "fingerprint": "28d16263c0aceef1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T19:01:00+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T17:00:51+00:00",
      "status": "ok",
@@ -16846,16 +16845,6 @@
     },
     {
      "at": "2026-12-17T09:00:56+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T07:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
