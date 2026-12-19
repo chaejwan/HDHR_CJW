@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-19T19:00:41+00:00",
-   "last_success": "2026-12-19T19:00:41+00:00",
+   "last_check": "2026-12-19T21:00:41+00:00",
+   "last_success": "2026-12-19T21:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "e2b9731e346edc34",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T21:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 43,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T19:00:41+00:00",
      "status": "ok",
@@ -3308,22 +3318,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-17T09:00:51+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 44,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화오션에코텍] 의장설계 신입/경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303",
-       "date": "2026.12.31 23:59"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7551,15 +7545,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T19:00:42+00:00",
+   "last_check": "2026-12-19T21:00:41+00:00",
    "last_success": "2026-12-19T19:00:42+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "접속 실패: [Errno 101] Network is unreachable (3회 시도)",
    "last_method": "pattern",
    "item_count": 16,
    "fingerprint": "88fd26347bee681a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T21:00:41+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "접속 실패: [Errno 101] Network is unreachable (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T19:00:42+00:00",
      "status": "ok",
@@ -7849,20 +7853,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-17T09:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
     "[인재풀 등록] Energy Plant Unit 경력사원 채용",
@@ -12602,8 +12596,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-19T19:00:57+00:00",
-   "last_success": "2026-12-19T19:00:57+00:00",
+   "last_check": "2026-12-19T21:01:04+00:00",
+   "last_success": "2026-12-19T21:01:04+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12611,6 +12605,16 @@
    "fingerprint": "bfa22fc305a41fbd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T21:01:04+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 169,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T19:00:57+00:00",
      "status": "ok",
@@ -12990,16 +12994,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "HTTP 404 Not Found",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T09:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 159,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -15417,8 +15411,8 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-19T19:00:58+00:00",
-   "last_success": "2026-12-19T19:00:58+00:00",
+   "last_check": "2026-12-19T21:01:05+00:00",
+   "last_success": "2026-12-19T21:01:05+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15426,6 +15420,16 @@
    "fingerprint": "cc7a42a678593f73",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T21:01:05+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T19:00:58+00:00",
      "status": "ok",
@@ -15714,16 +15718,6 @@
     },
     {
      "at": "2026-12-17T11:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 64,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T09:00:54+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16538,8 +16532,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-19T19:01:00+00:00",
-   "last_success": "2026-12-19T19:01:00+00:00",
+   "last_check": "2026-12-19T21:01:07+00:00",
+   "last_success": "2026-12-19T21:01:07+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16547,6 +16541,16 @@
    "fingerprint": "28d16263c0aceef1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-19T21:01:07+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-19T19:01:00+00:00",
      "status": "ok",
@@ -16835,16 +16839,6 @@
     },
     {
      "at": "2026-12-17T11:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-17T09:00:56+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
