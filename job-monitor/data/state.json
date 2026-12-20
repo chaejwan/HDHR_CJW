@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-20T19:00:38+00:00",
-   "last_success": "2026-12-20T19:00:38+00:00",
+   "last_check": "2026-12-20T21:00:40+00:00",
+   "last_success": "2026-12-20T21:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T21:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T19:00:38+00:00",
      "status": "ok",
@@ -3301,16 +3311,6 @@
     },
     {
      "at": "2026-12-18T11:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T09:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T19:00:39+00:00",
-   "last_success": "2026-12-20T19:00:39+00:00",
+   "last_check": "2026-12-20T21:00:42+00:00",
+   "last_success": "2026-12-20T21:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T21:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T19:00:39+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T11:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T09:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12596,8 +12596,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-20T19:00:42+00:00",
-   "last_success": "2026-12-20T19:00:42+00:00",
+   "last_check": "2026-12-20T21:00:44+00:00",
+   "last_success": "2026-12-20T21:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12605,6 +12605,16 @@
    "fingerprint": "3591ed5760a1e81d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T21:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T19:00:42+00:00",
      "status": "ok",
@@ -12923,32 +12933,6 @@
       {
        "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
        "url": "https://www.skcareers.com/Recruit/Detail/R262759",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-18T09:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 166,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Management Accounting(관리회계) 경력사원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262753",
-       "date": ""
-      },
-      {
-       "title": "금융 IT 인프라 운영(시스템 SW) 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262754",
-       "date": ""
-      },
-      {
-       "title": "Machine Learning Engineer",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262757",
        "date": ""
       }
      ]
@@ -15367,8 +15351,8 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-20T19:00:43+00:00",
-   "last_success": "2026-12-20T19:00:43+00:00",
+   "last_check": "2026-12-20T21:00:45+00:00",
+   "last_success": "2026-12-20T21:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15376,6 +15360,16 @@
    "fingerprint": "029155f7761e4113",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T21:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T19:00:43+00:00",
      "status": "ok",
@@ -15658,16 +15652,6 @@
     },
     {
      "at": "2026-12-18T11:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T09:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16482,8 +16466,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T19:00:46+00:00",
-   "last_success": "2026-12-20T19:00:46+00:00",
+   "last_check": "2026-12-20T21:00:48+00:00",
+   "last_success": "2026-12-20T21:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16491,6 +16475,16 @@
    "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T21:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T19:00:46+00:00",
      "status": "ok",
@@ -16773,16 +16767,6 @@
     },
     {
      "at": "2026-12-18T11:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T09:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
