@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-20T15:00:41+00:00",
+   "last_check": "2026-12-20T17:00:40+00:00",
    "last_success": "2026-12-20T15:00:41+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 39,
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T17:00:40+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T15:00:41+00:00",
      "status": "ok",
@@ -3308,20 +3318,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T05:01:01+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 44,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
     "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T15:00:42+00:00",
-   "last_success": "2026-12-20T15:00:42+00:00",
+   "last_check": "2026-12-20T17:03:07+00:00",
+   "last_success": "2026-12-20T17:03:07+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T17:03:07+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T15:00:42+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T07:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T05:01:01+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12596,8 +12596,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-20T15:00:50+00:00",
-   "last_success": "2026-12-20T15:00:50+00:00",
+   "last_check": "2026-12-20T17:03:12+00:00",
+   "last_success": "2026-12-20T17:03:12+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12605,6 +12605,16 @@
    "fingerprint": "3591ed5760a1e81d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T17:03:12+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T15:00:50+00:00",
      "status": "ok",
@@ -12955,32 +12965,6 @@
       {
        "title": "SK피아이씨글로벌 공정기술 경력사원 채용",
        "url": "https://www.skcareers.com/Recruit/Detail/R262748",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-18T05:01:03+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 161,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "AI 에이전트 평가 및 사용성 개선 리서처",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262750",
-       "date": ""
-      },
-      {
-       "title": "정산 및 전표 처리 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262751",
-       "date": ""
-      },
-      {
-       "title": "수소충전소 O&M 담당 채용 (경력)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262724",
        "date": ""
       }
      ]
@@ -15399,15 +15383,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-20T15:00:51+00:00",
-   "last_success": "2026-12-20T15:00:51+00:00",
+   "last_check": "2026-12-20T17:03:13+00:00",
+   "last_success": "2026-12-20T17:03:13+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "a06c0a18ffda2918",
+   "fingerprint": "d929c629c4b00f82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T17:03:13+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T15:00:51+00:00",
      "status": "ok",
@@ -15694,16 +15688,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 58,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T05:01:04+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 59,
      "error": "",
      "note": "",
      "new": []
@@ -16514,8 +16498,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T15:00:52+00:00",
-   "last_success": "2026-12-20T15:00:52+00:00",
+   "last_check": "2026-12-20T17:03:15+00:00",
+   "last_success": "2026-12-20T17:03:15+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16523,6 +16507,16 @@
    "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T17:03:15+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T15:00:52+00:00",
      "status": "ok",
@@ -16805,16 +16799,6 @@
     },
     {
      "at": "2026-12-18T07:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T05:01:05+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
