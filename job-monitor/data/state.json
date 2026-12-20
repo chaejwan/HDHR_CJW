@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-20T21:00:40+00:00",
-   "last_success": "2026-12-20T21:00:40+00:00",
+   "last_check": "2026-12-20T23:00:48+00:00",
+   "last_success": "2026-12-20T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T21:00:40+00:00",
      "status": "ok",
@@ -3301,16 +3311,6 @@
     },
     {
      "at": "2026-12-18T13:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T11:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T21:00:42+00:00",
-   "last_success": "2026-12-20T21:00:42+00:00",
+   "last_check": "2026-12-20T23:00:48+00:00",
+   "last_success": "2026-12-20T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T21:00:42+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T11:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12596,8 +12596,8 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-20T21:00:44+00:00",
-   "last_success": "2026-12-20T21:00:44+00:00",
+   "last_check": "2026-12-20T23:00:50+00:00",
+   "last_success": "2026-12-20T23:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12605,6 +12605,16 @@
    "fingerprint": "3591ed5760a1e81d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T23:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T21:00:44+00:00",
      "status": "ok",
@@ -12907,32 +12917,6 @@
       {
        "title": "화이트해킹/침투테스트 분야 전문가 영입",
        "url": "https://www.skcareers.com/Recruit/Detail/R262762",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-18T11:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262758",
-       "date": ""
-      },
-      {
-       "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262680",
-       "date": ""
-      },
-      {
-       "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262759",
        "date": ""
       }
      ]
@@ -15351,15 +15335,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-20T21:00:45+00:00",
-   "last_success": "2026-12-20T21:00:45+00:00",
+   "last_check": "2026-12-20T23:00:51+00:00",
+   "last_success": "2026-12-20T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "029155f7761e4113",
+   "fingerprint": "8b969f1076eb500c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T21:00:45+00:00",
      "status": "ok",
@@ -15642,16 +15636,6 @@
     },
     {
      "at": "2026-12-18T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T11:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16466,8 +16450,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T21:00:48+00:00",
-   "last_success": "2026-12-20T21:00:48+00:00",
+   "last_check": "2026-12-20T23:00:52+00:00",
+   "last_success": "2026-12-20T23:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16475,6 +16459,16 @@
    "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T23:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T21:00:48+00:00",
      "status": "ok",
@@ -16764,16 +16758,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T11:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16793,173 +16777,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "AI 데이터센터 기계설비 구축 분야 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262749",
-    "date": "",
-    "found_at": "2026-12-18T01:00:42+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 사내방송 PD",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=314",
-    "date": "20270103",
-    "found_at": "2026-12-18T01:00:42+00:00"
-   },
-   {
-    "site_id": "samsungcareers-com-hr",
-    "site_name": "삼성",
-    "site_link": "https://www.samsungcareers.com/hr/",
-    "title": "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
-    "url": "https://www.samsungcareers.com/hr/?no=23722",
-    "date": "2026.12.18 ~ 2027.01.04",
-    "found_at": "2026-12-18T01:00:42+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "AI 에이전트 평가 및 사용성 개선 리서처",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262750",
-    "date": "",
-    "found_at": "2026-12-18T05:01:07+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "정산 및 전표 처리 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262751",
-    "date": "",
-    "found_at": "2026-12-18T05:01:07+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "수소충전소 O&M 담당 채용 (경력)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262724",
-    "date": "",
-    "found_at": "2026-12-18T05:01:07+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "AI 에이전트 평가 및 사용성 개선 리서치 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262750",
-    "date": "",
-    "found_at": "2026-12-18T07:00:44+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK피아이씨글로벌 공정기술 신입사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262741",
-    "date": "",
-    "found_at": "2026-12-18T07:00:44+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK피아이씨글로벌 공정기술 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262748",
-    "date": "",
-    "found_at": "2026-12-18T07:00:44+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Management Accounting(관리회계) 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262753",
-    "date": "",
-    "found_at": "2026-12-18T09:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "금융 IT 인프라 운영(시스템 SW) 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262754",
-    "date": "",
-    "found_at": "2026-12-18T09:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Machine Learning Engineer",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262757",
-    "date": "",
-    "found_at": "2026-12-18T09:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[경력] SK바이오텍 설비엔지니어 경력사원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262758",
-    "date": "",
-    "found_at": "2026-12-18T11:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[경력] SK바이오텍 품질보증원(QA) 경력사원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262680",
-    "date": "",
-    "found_at": "2026-12-18T11:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Salesforce CRM 개발/운영 및 솔루션 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262759",
-    "date": "",
-    "found_at": "2026-12-18T11:00:50+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SCM 개발/운영 및 솔루션 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262760",
-    "date": "",
-    "found_at": "2026-12-18T13:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262761",
-    "date": "",
-    "found_at": "2026-12-18T13:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "화이트해킹/침투테스트 분야 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262762",
-    "date": "",
-    "found_at": "2026-12-18T13:00:51+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-18T01:00:42+00:00",
-  "last_sent": "2026-12-17T23:01:07+00:00"
+  "since": "",
+  "last_sent": "2026-12-20T23:00:55+00:00"
  },
  "archive": [
   {
