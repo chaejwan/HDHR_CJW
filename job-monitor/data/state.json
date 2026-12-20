@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-20T13:00:43+00:00",
-   "last_success": "2026-12-20T11:00:41+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-20T15:00:41+00:00",
+   "last_success": "2026-12-20T15:00:41+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
-   "item_count": 43,
-   "fingerprint": "e2b9731e346edc34",
+   "item_count": 39,
+   "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T15:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T13:00:43+00:00",
      "status": "error",
@@ -3308,26 +3318,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T02:29:56+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 44,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
-    "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
-    "2027년 상반기 대졸 신입사원 채용 (외주관리)",
-    "(주)한화보은사업장 전문직(생산) 계약직 채용",
-    "[한화세미텍] 사내 변호사 (Legal Counsel) 채용",
-    "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용"
+    "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
+    "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
+    "경력직 채용_커뮤니케이션팀 (언론홍보)",
+    "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
+    "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용"
    ],
    "health": {
     "issue": "",
@@ -7545,15 +7545,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T13:03:09+00:00",
-   "last_success": "2026-12-20T13:03:09+00:00",
+   "last_check": "2026-12-20T15:00:42+00:00",
+   "last_success": "2026-12-20T15:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 16,
-   "fingerprint": "88fd26347bee681a",
+   "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T15:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T13:03:09+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T05:01:01+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T02:29:57+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12596,15 +12596,25 @@
      "first_seen": "2026-12-18T13:00:46+00:00"
     }
    },
-   "last_check": "2026-12-20T13:03:10+00:00",
-   "last_success": "2026-12-20T13:03:10+00:00",
+   "last_check": "2026-12-20T15:00:50+00:00",
+   "last_success": "2026-12-20T15:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 169,
-   "fingerprint": "bfa22fc305a41fbd",
+   "item_count": 163,
+   "fingerprint": "3591ed5760a1e81d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T15:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 163,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T13:03:10+00:00",
      "status": "ok",
@@ -12974,26 +12984,16 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-18T02:30:08+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 158,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "초대형 AI 모델 연구원",
-    "'26년 12월 건축사업 설계(건축), 공사(건축/전기/설비) 경력직(촉탁직) 채용",
-    "SK피아이씨글로벌 HR 신입사원 채용",
-    "사내 정보보호 담당자 (물리보안 및 IT보안)",
-    "[나래에너지서비스(O&M) 이천/청주사업소 장애인 사원 영입"
+    "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
+    "Digital Twin 개발 전문가 영입",
+    "보안 아키텍트 영입",
+    "Data Scientist 경력채용",
+    "AI/DT Engineer 경력채용"
    ],
    "health": {
     "issue": "",
@@ -15399,15 +15399,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-20T13:03:11+00:00",
-   "last_success": "2026-12-20T13:03:11+00:00",
+   "last_check": "2026-12-20T15:00:51+00:00",
+   "last_success": "2026-12-20T15:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 57,
-   "fingerprint": "f229ddf7dba26ba1",
+   "item_count": 55,
+   "fingerprint": "a06c0a18ffda2918",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T15:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T13:03:11+00:00",
      "status": "ok",
@@ -15697,26 +15707,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T02:30:09+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 59,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 청주하이테크센터 고객응대 및 수납",
-    "[계약직] 광주하이테크센터 파츠딜리버리",
     "[아르바이트] 연말정산 및 퇴직자 정산 사무보조 (남양연구소)",
     "[아르바이트] 건강검진 업무 보조(울산공장)",
-    "[계약직] 행정지원 (장애인 제한경쟁)"
+    "[계약직] 행정지원 (장애인 제한경쟁)",
+    "[계약직] 포항하이테크센터 고객응대 및 수납",
+    "[계약직] 작업환경측정 (울산공장)"
    ],
    "health": {
     "issue": "",
@@ -16514,15 +16514,25 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T13:03:13+00:00",
-   "last_success": "2026-12-20T13:03:13+00:00",
+   "last_check": "2026-12-20T15:00:52+00:00",
+   "last_success": "2026-12-20T15:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 4,
-   "fingerprint": "28d16263c0aceef1",
+   "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-20T15:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T13:03:13+00:00",
      "status": "ok",
@@ -16805,16 +16815,6 @@
     },
     {
      "at": "2026-12-18T05:01:05+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T02:30:13+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
