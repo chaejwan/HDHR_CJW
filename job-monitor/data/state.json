@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T09:01:00+00:00",
-   "last_success": "2026-12-21T05:00:40+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-21T11:00:40+00:00",
+   "last_success": "2026-12-21T11:00:40+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
-   "item_count": 39,
-   "fingerprint": "4b6ee5abcec95e5f",
+   "item_count": 38,
+   "fingerprint": "2065d4dbe8583777",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T11:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T09:01:00+00:00",
      "status": "error",
@@ -3308,26 +3318,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T23:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 2,
+   "consecutive_errors": 0,
    "sample_titles": [
-    "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
     "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
     "경력직 채용_커뮤니케이션팀 (언론홍보)",
     "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
-    "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용"
+    "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
+    "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용"
    ],
    "health": {
     "issue": "",
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T09:03:26+00:00",
-   "last_success": "2026-12-21T09:03:26+00:00",
+   "last_check": "2026-12-21T11:00:41+00:00",
+   "last_success": "2026-12-21T11:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T11:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T09:03:26+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-19T01:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T23:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12672,17 +12672,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262772",
      "date": "",
      "first_seen": "2026-12-21T09:03:28+00:00"
+    },
+    "b5614f2680b12df6": {
+     "title": "POI 및 주소 데이터 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262774",
+     "date": "",
+     "first_seen": "2026-12-21T11:00:43+00:00"
     }
    },
-   "last_check": "2026-12-21T09:03:28+00:00",
-   "last_success": "2026-12-21T09:03:28+00:00",
+   "last_check": "2026-12-21T11:00:43+00:00",
+   "last_success": "2026-12-21T11:00:43+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 174,
-   "fingerprint": "d37c97c87cc71faf",
+   "item_count": 175,
+   "fingerprint": "1f3d50622062a56d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T11:00:43+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 175,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "POI 및 주소 데이터 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262774",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-21T09:03:28+00:00",
      "status": "new",
@@ -13041,16 +13063,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T23:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13067,7 +13079,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T09:03:28+00:00"
+   "last_new_at": "2026-12-21T11:00:43+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15484,15 +15496,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-21T09:03:28+00:00",
-   "last_success": "2026-12-21T09:03:28+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-21T11:00:44+00:00",
+   "last_success": "2026-12-21T11:00:44+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 59,
-   "fingerprint": "7e0afc0c5d67dd85",
+   "fingerprint": "c6bb5a3d4ec9fbfd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T11:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 59,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T09:03:28+00:00",
      "status": "new",
@@ -15793,16 +15815,6 @@
     },
     {
      "at": "2026-12-19T01:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T23:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16617,8 +16629,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T09:03:29+00:00",
-   "last_success": "2026-12-21T09:03:29+00:00",
+   "last_check": "2026-12-21T11:00:47+00:00",
+   "last_success": "2026-12-21T11:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16626,6 +16638,16 @@
    "fingerprint": "9e319cdbceb3a75f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T11:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T09:03:29+00:00",
      "status": "ok",
@@ -16915,16 +16937,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T23:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17087,6 +17099,15 @@
     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
     "date": "20261229",
     "found_at": "2026-12-21T09:03:30+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "POI 및 주소 데이터 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262774",
+    "date": "",
+    "found_at": "2026-12-21T11:00:48+00:00"
    }
   ],
   "alerts": [],
@@ -17094,15 +17115,6 @@
   "last_sent": "2026-12-20T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20132",
-   "date": "2026.11.22 23:59",
-   "found_at": "2026-11-09T02:45:01+00:00"
-  },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
@@ -21593,6 +21605,15 @@
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
    "date": "20261229",
    "found_at": "2026-12-21T09:03:30+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "POI 및 주소 데이터 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262774",
+   "date": "",
+   "found_at": "2026-12-21T11:00:48+00:00"
   }
  ]
 }

@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-21 18:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-21 20:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 262 · 한화 125 · 현대자동차 87 · 삼성 22 · 한화오션 4
+SK 263 · 한화 124 · 현대자동차 87 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [POI 및 주소 데이터 담당자](https://www.skcareers.com/Recruit/Detail/R262774) | — | 2026-12-21 20:00 |
 | SK | [통계 및 사무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262765) | — | 2026-12-21 18:03 |
 | SK | [정산 및 통계업무 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262767) | — | 2026-12-21 18:03 |
 | SK | [정산 및 사무행정 담당자](https://www.skcareers.com/Recruit/Detail/R262768) | — | 2026-12-21 18:03 |
@@ -507,6 +508,5 @@ SK 262 · 한화 125 · 현대자동차 87 · 삼성 22 · 한화오션 4
 | 한화 | [\[한화투자증권\] 업무혁신팀 장내매매\(국내/해외주식, 파생\) 업무개발 경력 직원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20142) | 2026-11-20 23:59 | 2026-11-09 14:00 |
 | SK | [\[SK네트웍스서비스\]2026년 11월 Solution 영업 사원 채용 \(디지털인프라\)](https://www.skcareers.com/Recruit/Detail/R262444) | — | 2026-11-09 14:00 |
 | SK | [반도체 제조 기준정보 \(MDM\) 전문가 영입 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262445) | — | 2026-11-09 14:00 |
-| 한화 | [\[한화투자증권\] 해외주식팀 Desk\(Night포함\) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20132) | 2026-11-22 23:59 | 2026-11-09 11:45 |
 | 현대자동차 | [\[계약직\] 사무환경 운영 및 행정 지원 \(장애인 제한경쟁\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=254) | 2026-11-19 | 2026-11-09 11:45 |
 | 현대자동차 | [\[계약직\] Recruiting Coordinator \(채용 운영\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=41) | 2026-11-20 | 2026-11-09 11:45 |
