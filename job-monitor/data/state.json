@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T13:00:44+00:00",
-   "last_success": "2026-12-21T13:00:44+00:00",
+   "last_check": "2026-12-21T15:00:45+00:00",
+   "last_success": "2026-12-21T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 38,
-   "fingerprint": "4923621609628872",
+   "item_count": 37,
+   "fingerprint": "4bb2f137927a7dcc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T13:00:44+00:00",
      "status": "ok",
@@ -3308,26 +3318,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T03:00:43+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "접속 실패: Remote end closed connection without response (3회 시도)",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
     "경력직 채용_커뮤니케이션팀 (언론홍보)",
     "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
     "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
-    "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용"
+    "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+    "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)"
    ],
    "health": {
     "issue": "",
@@ -7545,15 +7545,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T13:00:45+00:00",
-   "last_success": "2026-12-21T13:00:45+00:00",
+   "last_check": "2026-12-21T15:00:47+00:00",
+   "last_success": "2026-12-21T15:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 16,
-   "fingerprint": "c775f682efe0289f",
+   "fingerprint": "f1a0185748a39b8c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T15:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T13:00:45+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-19T05:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T03:01:09+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12686,15 +12686,25 @@
      "first_seen": "2026-12-21T13:00:50+00:00"
     }
    },
-   "last_check": "2026-12-21T13:00:50+00:00",
-   "last_success": "2026-12-21T13:00:50+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-21T15:00:51+00:00",
+   "last_success": "2026-12-21T15:00:51+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 176,
-   "fingerprint": "9b50688cc1bb4f81",
+   "item_count": 168,
+   "fingerprint": "d84746d764651789",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T15:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 168,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T13:00:50+00:00",
      "status": "new",
@@ -13065,26 +13075,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T03:01:13+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "Digital Twin 개발 전문가 영입",
-    "보안 아키텍트 영입",
-    "Data Scientist 경력채용",
-    "AI/DT Engineer 경력채용",
-    "[신입] SK바이오텍 설비관리 운전원 신입사원 모집"
+    "용인 부속의원 전문의(안과) 채용",
+    "SCM 컨설턴트 (경력)",
+    "반도체 제조 기준정보 (MDM) 전문가 영입 (계약직)",
+    "SK온 System평가팀 기술감독직 채용",
+    "[SK오션플랜트] 기술영업/견적/설계 구성원 모집(경력)"
    ],
    "health": {
     "issue": "",
@@ -15508,15 +15508,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-21T13:00:51+00:00",
-   "last_success": "2026-12-21T13:00:51+00:00",
+   "last_check": "2026-12-21T15:00:52+00:00",
+   "last_success": "2026-12-21T15:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 59,
-   "fingerprint": "7feeb1b7974a60ed",
+   "item_count": 54,
+   "fingerprint": "694009d66a6e6c90",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T15:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 54,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T13:00:51+00:00",
      "status": "ok",
@@ -15824,26 +15834,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T03:01:14+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[아르바이트] 건강검진 업무 보조(울산공장)",
-    "[계약직] 포항하이테크센터 고객응대 및 수납",
-    "[계약직] 작업환경측정 (울산공장)",
-    "[계약직] 임상병리사(울산공장)",
-    "[계약직] 강릉하이테크센터 고객응대 및 수납"
+    "[기술직] 클린룸/드라이룸 시설관리",
+    "[기술직] 배터리 셀 제조 기술인력",
+    "[계약직] 대구하이테크센터 고객응대 및 수납",
+    "[계약직] 사무환경 운영 및 행정 지원",
+    "[계약직] 교육행정지원 (장애인 제한경쟁)"
    ],
    "health": {
     "issue": "",
@@ -16641,15 +16641,25 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T13:00:53+00:00",
-   "last_success": "2026-12-21T13:00:53+00:00",
+   "last_check": "2026-12-21T15:00:54+00:00",
+   "last_success": "2026-12-21T15:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 3,
-   "fingerprint": "9e319cdbceb3a75f",
+   "fingerprint": "dca4b9d9a71b755c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T15:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T13:00:53+00:00",
      "status": "ok",
@@ -16932,16 +16942,6 @@
     },
     {
      "at": "2026-12-19T05:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T03:01:16+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
