@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-21 08:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-21 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 261 · 한화 129 · 현대자동차 84 · 삼성 22 · 한화오션 4
 
@@ -10,6 +10,9 @@ SK 261 · 한화 129 · 현대자동차 84 · 삼성 22 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Business Strategy 경력 채용](https://www.skcareers.com/Recruit/Detail/R262752) | — | 2026-12-21 10:00 |
+| SK | [반도체 영역 중심 제조 MIS\(경영정보시스템\)/SHE 영역 DT 프로젝트 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262763) | — | 2026-12-21 10:00 |
+| SK | [반도체 영역 중심 제조 MIS\(경영정보시스템\)/ Legacy, AI Application 운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262764) | — | 2026-12-21 10:00 |
 | SK | [SCM 개발/운영 및 솔루션 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262760) | — | 2026-12-18 22:00 |
 | SK | [제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 \(울산 근무\)](https://www.skcareers.com/Recruit/Detail/R262761) | — | 2026-12-18 22:00 |
 | SK | [화이트해킹/침투테스트 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262762) | — | 2026-12-18 22:00 |
@@ -507,6 +510,3 @@ SK 261 · 한화 129 · 현대자동차 84 · 삼성 22 · 한화오션 4
 | SK | [Project Management 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262434) | — | 2026-11-06 14:00 |
 | 한화 | [\[한화에어로스페이스\] 항공사업부 전문직 신입 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20020) | 2026-11-19 17:00 | 2026-11-06 12:00 |
 | SK | [백신 원료의약품 제조공정 개발 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262435) | — | 2026-11-06 12:00 |
-| SK | [AI 기반 차세대 통신 BSS/OSS\(NOVA\) 응용개발 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262417) | — | 2026-11-05 18:00 |
-| SK | [Telco. 컨택센터 Application 운영/개발 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262418) | — | 2026-11-05 18:00 |
-| SK | [통신 BSS 차세대 비즈니스 기획 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262419) | — | 2026-11-05 18:00 |

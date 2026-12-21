@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-20T23:00:48+00:00",
-   "last_success": "2026-12-20T23:00:48+00:00",
+   "last_check": "2026-12-21T01:00:40+00:00",
+   "last_success": "2026-12-21T01:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T01:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T23:00:48+00:00",
      "status": "ok",
@@ -3301,16 +3311,6 @@
     },
     {
      "at": "2026-12-18T15:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T13:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T23:00:48+00:00",
-   "last_success": "2026-12-20T23:00:48+00:00",
+   "last_check": "2026-12-21T01:00:41+00:00",
+   "last_success": "2026-12-21T01:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T01:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T23:00:48+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T15:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T13:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12594,17 +12594,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262762",
      "date": "",
      "first_seen": "2026-12-18T13:00:46+00:00"
+    },
+    "80cbd52d5e125ff4": {
+     "title": "Business Strategy 경력 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262752",
+     "date": "",
+     "first_seen": "2026-12-21T01:00:44+00:00"
+    },
+    "da42fab08cb4ab1b": {
+     "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262763",
+     "date": "",
+     "first_seen": "2026-12-21T01:00:44+00:00"
+    },
+    "037ca12ca56b91d1": {
+     "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+     "date": "",
+     "first_seen": "2026-12-21T01:00:44+00:00"
     }
    },
-   "last_check": "2026-12-20T23:00:50+00:00",
-   "last_success": "2026-12-20T23:00:50+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-21T01:00:44+00:00",
+   "last_success": "2026-12-21T01:00:44+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 163,
-   "fingerprint": "3591ed5760a1e81d",
+   "item_count": 166,
+   "fingerprint": "72034b948972927f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T01:00:44+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 166,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Business Strategy 경력 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262752",
+       "date": ""
+      },
+      {
+       "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262763",
+       "date": ""
+      },
+      {
+       "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-20T23:00:50+00:00",
      "status": "ok",
@@ -12894,32 +12938,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T13:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 172,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "SCM 개발/운영 및 솔루션 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262760",
-       "date": ""
-      },
-      {
-       "title": "제조 에너지/화학 계열 AI/DT 및 시스템 담당자 영입 (울산 근무)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262761",
-       "date": ""
-      },
-      {
-       "title": "화이트해킹/침투테스트 분야 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262762",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -12936,7 +12954,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-18T13:00:46+00:00"
+   "last_new_at": "2026-12-21T01:00:44+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15335,15 +15353,25 @@
      "first_seen": "2026-12-18T01:00:39+00:00"
     }
    },
-   "last_check": "2026-12-20T23:00:51+00:00",
-   "last_success": "2026-12-20T23:00:51+00:00",
+   "last_check": "2026-12-21T01:00:46+00:00",
+   "last_success": "2026-12-21T01:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "8b969f1076eb500c",
+   "fingerprint": "ad4bdcc5584dc0b6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T01:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T23:00:51+00:00",
      "status": "ok",
@@ -15633,16 +15661,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T13:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15650,9 +15668,9 @@
    "sample_titles": [
     "[아르바이트] 연말정산 및 퇴직자 정산 사무보조 (남양연구소)",
     "[아르바이트] 건강검진 업무 보조(울산공장)",
-    "[계약직] 행정지원 (장애인 제한경쟁)",
     "[계약직] 포항하이테크센터 고객응대 및 수납",
-    "[계약직] 작업환경측정 (울산공장)"
+    "[계약직] 작업환경측정 (울산공장)",
+    "[계약직] 임상병리사(울산공장)"
    ],
    "health": {
     "issue": "",
@@ -16450,8 +16468,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-20T23:00:52+00:00",
-   "last_success": "2026-12-20T23:00:52+00:00",
+   "last_check": "2026-12-21T01:00:47+00:00",
+   "last_success": "2026-12-21T01:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16459,6 +16477,16 @@
    "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T01:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-20T23:00:52+00:00",
      "status": "ok",
@@ -16748,16 +16776,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T13:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16777,39 +16795,40 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Business Strategy 경력 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262752",
+    "date": "",
+    "found_at": "2026-12-21T01:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262763",
+    "date": "",
+    "found_at": "2026-12-21T01:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+    "date": "",
+    "found_at": "2026-12-21T01:00:49+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-21T01:00:49+00:00",
   "last_sent": "2026-12-20T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262417",
-   "date": "",
-   "found_at": "2026-11-05T09:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "Telco. 컨택센터 Application 운영/개발 전문가 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262418",
-   "date": "",
-   "found_at": "2026-11-05T09:00:51+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "통신 BSS 차세대 비즈니스 기획 분야 전문가 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262419",
-   "date": "",
-   "found_at": "2026-11-05T09:00:51+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21282,6 +21301,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262762",
    "date": "",
    "found_at": "2026-12-18T13:00:51+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Business Strategy 경력 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262752",
+   "date": "",
+   "found_at": "2026-12-21T01:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262763",
+   "date": "",
+   "found_at": "2026-12-21T01:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+   "date": "",
+   "found_at": "2026-12-21T01:00:49+00:00"
   }
  ]
 }
