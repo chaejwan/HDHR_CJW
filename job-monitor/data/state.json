@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T21:00:45+00:00",
-   "last_success": "2026-12-21T21:00:45+00:00",
+   "last_check": "2026-12-21T23:00:58+00:00",
+   "last_success": "2026-12-21T23:00:58+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "4bb2f137927a7dcc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T23:00:58+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T21:00:45+00:00",
      "status": "ok",
@@ -3306,16 +3316,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T11:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T21:00:46+00:00",
-   "last_success": "2026-12-21T21:00:46+00:00",
+   "last_check": "2026-12-21T23:00:59+00:00",
+   "last_success": "2026-12-21T23:00:59+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "f1a0185748a39b8c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T23:00:59+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T21:00:46+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-19T13:03:05+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T11:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12686,8 +12686,8 @@
      "first_seen": "2026-12-21T13:00:50+00:00"
     }
    },
-   "last_check": "2026-12-21T21:00:51+00:00",
-   "last_success": "2026-12-21T21:00:51+00:00",
+   "last_check": "2026-12-21T23:01:01+00:00",
+   "last_success": "2026-12-21T23:01:01+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12695,6 +12695,16 @@
    "fingerprint": "d84746d764651789",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T23:01:01+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 168,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T21:00:51+00:00",
      "status": "ok",
@@ -13058,16 +13068,6 @@
     },
     {
      "at": "2026-12-19T13:03:11+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T11:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15508,15 +15508,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-21T21:00:52+00:00",
-   "last_success": "2026-12-21T21:00:52+00:00",
+   "last_check": "2026-12-21T23:01:02+00:00",
+   "last_success": "2026-12-21T23:01:02+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 54,
-   "fingerprint": "aa3d455d0f9b8606",
+   "fingerprint": "369f84c69c9192ff",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T23:01:02+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 54,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T21:00:52+00:00",
      "status": "ok",
@@ -15817,16 +15827,6 @@
     },
     {
      "at": "2026-12-19T13:03:12+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T11:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16641,8 +16641,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T21:00:54+00:00",
-   "last_success": "2026-12-21T21:00:54+00:00",
+   "last_check": "2026-12-21T23:01:04+00:00",
+   "last_success": "2026-12-21T23:01:04+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16650,6 +16650,16 @@
    "fingerprint": "dca4b9d9a71b755c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T23:01:04+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T21:00:54+00:00",
      "status": "ok",
@@ -16939,16 +16949,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T11:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16967,173 +16967,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Business Strategy 경력 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262752",
-    "date": "",
-    "found_at": "2026-12-21T01:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262763",
-    "date": "",
-    "found_at": "2026-12-21T01:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262764",
-    "date": "",
-    "found_at": "2026-12-21T01:00:49+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[아르바이트] 전기차 보조금 신청 사무보조",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104",
-    "date": "20270103",
-    "found_at": "2026-12-21T02:21:19+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 AI Tech 담당자 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262756",
-    "date": "",
-    "found_at": "2026-12-21T05:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262758",
-    "date": "",
-    "found_at": "2026-12-21T05:00:49+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262742",
-    "date": "",
-    "found_at": "2026-12-21T07:03:14+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "차량관리실 사무지원 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262770",
-    "date": "",
-    "found_at": "2026-12-21T07:03:14+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "구매솔루션 구축/운영 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262766",
-    "date": "",
-    "found_at": "2026-12-21T07:03:14+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 주유시설 안전관리자 (야간)",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
-    "date": "20270104",
-    "found_at": "2026-12-21T07:03:14+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "통계 및 사무지원 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262765",
-    "date": "",
-    "found_at": "2026-12-21T09:03:30+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "정산 및 통계업무 지원 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262767",
-    "date": "",
-    "found_at": "2026-12-21T09:03:30+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "정산 및 사무행정 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262768",
-    "date": "",
-    "found_at": "2026-12-21T09:03:30+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "유통 제도 운영 및 정산 지원 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262769",
-    "date": "",
-    "found_at": "2026-12-21T09:03:30+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "광고 및 커머스 정산 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262772",
-    "date": "",
-    "found_at": "2026-12-21T09:03:30+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
-    "date": "20261229",
-    "found_at": "2026-12-21T09:03:30+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "POI 및 주소 데이터 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262774",
-    "date": "",
-    "found_at": "2026-12-21T11:00:48+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "제조 AI/DATA 분야 (Data Hub 개발 PL) 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262781",
-    "date": "",
-    "found_at": "2026-12-21T13:00:55+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-21T01:00:49+00:00",
-  "last_sent": "2026-12-20T23:00:55+00:00"
+  "since": "",
+  "last_sent": "2026-12-21T23:01:09+00:00"
  },
  "archive": [
   {
