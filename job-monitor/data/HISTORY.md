@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-21 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-21 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 261 · 한화 128 · 현대자동차 85 · 삼성 22 · 한화오션 4
 
@@ -10,6 +10,8 @@ SK 261 · 한화 128 · 현대자동차 85 · 삼성 22 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [SK온 AI Tech 담당자 채용](https://www.skcareers.com/Recruit/Detail/R262756) | — | 2026-12-21 14:00 |
+| SK | [\[경력\] SK바이오텍 설비엔지니어\(기계설비/Utility\) 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262758) | — | 2026-12-21 14:00 |
 | 현대자동차 | [\[아르바이트\] 전기차 보조금 신청 사무보조](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104) | 2027-01-03 | 2026-12-21 11:21 |
 | SK | [Business Strategy 경력 채용](https://www.skcareers.com/Recruit/Detail/R262752) | — | 2026-12-21 10:00 |
 | SK | [반도체 영역 중심 제조 MIS\(경영정보시스템\)/SHE 영역 DT 프로젝트 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262763) | — | 2026-12-21 10:00 |
@@ -508,5 +510,3 @@ SK 261 · 한화 128 · 현대자동차 85 · 삼성 22 · 한화오션 4
 | SK | [\[SK가스\] 어드밴스드\(PDH\) 사업부문 현장운전원 채용\(신입\)](https://www.skcareers.com/Recruit/Detail/R262396) | — | 2026-11-06 16:00 |
 | SK | [\[SK가스\] 어드밴스드\(PDH\)사업부문 환경/화학물질 관리자 채용\(경력\)](https://www.skcareers.com/Recruit/Detail/R262436) | — | 2026-11-06 16:00 |
 | SK | ['26년 11월 건축사업 설계\(건축\), 공사\(건축/전기/설비\) 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262416) | — | 2026-11-06 16:00 |
-| SK | [Project Management 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262434) | — | 2026-11-06 14:00 |
-| SK | [백신 원료의약품 제조공정 개발 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262435) | — | 2026-11-06 12:00 |

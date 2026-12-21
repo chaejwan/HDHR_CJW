@@ -3010,8 +3010,8 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T02:20:49+00:00",
-   "last_success": "2026-12-21T02:20:49+00:00",
+   "last_check": "2026-12-21T05:00:40+00:00",
+   "last_success": "2026-12-21T05:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3019,6 +3019,16 @@
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T05:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T02:20:49+00:00",
      "status": "ok",
@@ -3306,16 +3316,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T17:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T02:20:50+00:00",
-   "last_success": "2026-12-21T02:20:50+00:00",
+   "last_check": "2026-12-21T05:00:41+00:00",
+   "last_success": "2026-12-21T05:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T05:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T02:20:50+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T19:03:22+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T17:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12612,17 +12612,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262764",
      "date": "",
      "first_seen": "2026-12-21T01:00:44+00:00"
+    },
+    "232eec3776bc8478": {
+     "title": "SK온 AI Tech 담당자 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262756",
+     "date": "",
+     "first_seen": "2026-12-21T05:00:44+00:00"
+    },
+    "4085b7f692bed8f9": {
+     "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+     "date": "",
+     "first_seen": "2026-12-21T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-21T02:21:14+00:00",
-   "last_success": "2026-12-21T02:21:14+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-21T05:00:44+00:00",
+   "last_success": "2026-12-21T05:00:44+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 166,
-   "fingerprint": "72034b948972927f",
+   "item_count": 167,
+   "fingerprint": "a507e220dda375dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T05:00:44+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 167,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK온 AI Tech 담당자 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262756",
+       "date": ""
+      },
+      {
+       "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-21T02:21:14+00:00",
      "status": "ok",
@@ -12928,16 +12961,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T17:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12954,7 +12977,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T01:00:44+00:00"
+   "last_new_at": "2026-12-21T05:00:44+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15359,15 +15382,25 @@
      "first_seen": "2026-12-21T02:21:15+00:00"
     }
    },
-   "last_check": "2026-12-21T02:21:15+00:00",
-   "last_success": "2026-12-21T02:21:15+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-21T05:00:46+00:00",
+   "last_success": "2026-12-21T05:00:46+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 58,
-   "fingerprint": "012de885475684f7",
+   "fingerprint": "9ff08d356543c31d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T05:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 58,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T02:21:15+00:00",
      "status": "new",
@@ -15656,16 +15689,6 @@
     },
     {
      "at": "2026-12-18T19:03:24+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T17:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16480,8 +16503,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T02:21:18+00:00",
-   "last_success": "2026-12-21T02:21:18+00:00",
+   "last_check": "2026-12-21T05:00:47+00:00",
+   "last_success": "2026-12-21T05:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16489,6 +16512,16 @@
    "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T05:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T02:21:18+00:00",
      "status": "ok",
@@ -16778,16 +16811,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T17:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16843,6 +16866,24 @@
     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104",
     "date": "20270103",
     "found_at": "2026-12-21T02:21:19+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 AI Tech 담당자 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262756",
+    "date": "",
+    "found_at": "2026-12-21T05:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+    "date": "",
+    "found_at": "2026-12-21T05:00:49+00:00"
    }
   ],
   "alerts": [],
@@ -16850,24 +16891,6 @@
   "last_sent": "2026-12-20T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "백신 원료의약품 제조공정 개발 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262435",
-   "date": "",
-   "found_at": "2026-11-06T03:00:48+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "Project Management 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262434",
-   "date": "",
-   "found_at": "2026-11-06T05:00:51+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21349,6 +21372,24 @@
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104",
    "date": "20270103",
    "found_at": "2026-12-21T02:21:19+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 AI Tech 담당자 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262756",
+   "date": "",
+   "found_at": "2026-12-21T05:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+   "date": "",
+   "found_at": "2026-12-21T05:00:49+00:00"
   }
  ]
 }
