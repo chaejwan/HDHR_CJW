@@ -2,14 +2,20 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-21 16:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-21 18:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 261 · 한화 127 · 현대자동차 86 · 삼성 22 · 한화오션 4
+SK 262 · 한화 125 · 현대자동차 87 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [통계 및 사무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262765) | — | 2026-12-21 18:03 |
+| SK | [정산 및 통계업무 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262767) | — | 2026-12-21 18:03 |
+| SK | [정산 및 사무행정 담당자](https://www.skcareers.com/Recruit/Detail/R262768) | — | 2026-12-21 18:03 |
+| SK | [유통 제도 운영 및 정산 지원 담당자](https://www.skcareers.com/Recruit/Detail/R262769) | — | 2026-12-21 18:03 |
+| SK | [광고 및 커머스 정산 담당자](https://www.skcareers.com/Recruit/Detail/R262772) | — | 2026-12-21 18:03 |
+| 현대자동차 | [\[계약직\] SW 웹/모바일 서비스 개발 \(사내스타트업\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311) | 2026-12-29 | 2026-12-21 18:03 |
 | SK | [\[아이지이\] 플랜트 계기 담당 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262742) | — | 2026-12-21 16:03 |
 | SK | [차량관리실 사무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262770) | — | 2026-12-21 16:03 |
 | SK | [구매솔루션 구축/운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262766) | — | 2026-12-21 16:03 |
@@ -504,9 +510,3 @@ SK 261 · 한화 127 · 현대자동차 86 · 삼성 22 · 한화오션 4
 | 한화 | [\[한화투자증권\] 해외주식팀 Desk\(Night포함\) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20132) | 2026-11-22 23:59 | 2026-11-09 11:45 |
 | 현대자동차 | [\[계약직\] 사무환경 운영 및 행정 지원 \(장애인 제한경쟁\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=254) | 2026-11-19 | 2026-11-09 11:45 |
 | 현대자동차 | [\[계약직\] Recruiting Coordinator \(채용 운영\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=41) | 2026-11-20 | 2026-11-09 11:45 |
-| SK | [SK플라즈마 항암희귀전문 의약품 영업 담당자\(MR\) 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262407) | — | 2026-11-09 10:03 |
-| SK | [SK플라즈마 안동공장 인사\(HR\) 담당 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262440) | — | 2026-11-09 10:03 |
-| SK | [\[신입\] SK바이오텍 생산운전원 신입사원 모집](https://www.skcareers.com/Recruit/Detail/R262441) | — | 2026-11-09 10:03 |
-| 한화 | [\[한화세미텍\] 2027년 상반기 경력사원 채용\(R\&D/QA/재무/구매\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20137) | 2026-11-22 23:59 | 2026-11-09 00:00 |
-| 한화 | [\[한화세미텍\] 2027년 상반기 채용전제형 인턴 채용\(영업/CS\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20136) | 2026-11-23 08:00 | 2026-11-09 00:00 |
-| SK | ['26년 11월 건축사업 설계\(건축\), 공사\(건축/전기/설비\) 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262416) | — | 2026-11-06 16:00 |

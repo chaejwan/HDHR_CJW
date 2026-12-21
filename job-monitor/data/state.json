@@ -3010,7 +3010,7 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T07:00:43+00:00",
+   "last_check": "2026-12-21T09:01:00+00:00",
    "last_success": "2026-12-21T05:00:40+00:00",
    "last_status": "error",
    "last_error": "응답 시간 초과 (45초) (3회 시도)",
@@ -3019,6 +3019,16 @@
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T09:01:00+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T07:00:43+00:00",
      "status": "error",
@@ -3308,20 +3318,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T21:01:00+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "sample_titles": [
     "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
     "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T07:03:09+00:00",
-   "last_success": "2026-12-21T07:03:09+00:00",
+   "last_check": "2026-12-21T09:03:26+00:00",
+   "last_success": "2026-12-21T09:03:26+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T09:03:26+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T07:03:09+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T23:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T21:03:26+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12642,17 +12642,83 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262766",
      "date": "",
      "first_seen": "2026-12-21T07:03:10+00:00"
+    },
+    "41054346c2a255d3": {
+     "title": "통계 및 사무지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262765",
+     "date": "",
+     "first_seen": "2026-12-21T09:03:28+00:00"
+    },
+    "094634e8bdb4bf04": {
+     "title": "정산 및 통계업무 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262767",
+     "date": "",
+     "first_seen": "2026-12-21T09:03:28+00:00"
+    },
+    "62db32a71c021429": {
+     "title": "정산 및 사무행정 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262768",
+     "date": "",
+     "first_seen": "2026-12-21T09:03:28+00:00"
+    },
+    "71e3b28e9b654de8": {
+     "title": "유통 제도 운영 및 정산 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262769",
+     "date": "",
+     "first_seen": "2026-12-21T09:03:28+00:00"
+    },
+    "690ddaff08f56121": {
+     "title": "광고 및 커머스 정산 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262772",
+     "date": "",
+     "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-21T07:03:10+00:00",
-   "last_success": "2026-12-21T07:03:10+00:00",
+   "last_check": "2026-12-21T09:03:28+00:00",
+   "last_success": "2026-12-21T09:03:28+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 170,
-   "fingerprint": "dffe17c14b78d63b",
+   "item_count": 174,
+   "fingerprint": "d37c97c87cc71faf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T09:03:28+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 5,
+     "item_count": 174,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "통계 및 사무지원 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262765",
+       "date": ""
+      },
+      {
+       "title": "정산 및 통계업무 지원 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262767",
+       "date": ""
+      },
+      {
+       "title": "정산 및 사무행정 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262768",
+       "date": ""
+      },
+      {
+       "title": "유통 제도 운영 및 정산 지원 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262769",
+       "date": ""
+      },
+      {
+       "title": "광고 및 커머스 정산 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262772",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-21T07:03:10+00:00",
      "status": "new",
@@ -12985,33 +13051,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T21:03:28+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직]SK스퀘어 경영지원/서무 업무 담당자",
     "Digital Twin 개발 전문가 영입",
     "보안 아키텍트 영입",
     "Data Scientist 경력채용",
-    "AI/DT Engineer 경력채용"
+    "AI/DT Engineer 경력채용",
+    "[신입] SK바이오텍 설비관리 운전원 신입사원 모집"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T07:03:10+00:00"
+   "last_new_at": "2026-12-21T09:03:28+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15420,17 +15476,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
      "date": "20270104",
      "first_seen": "2026-12-21T07:03:11+00:00"
+    },
+    "03c34b417df5deff": {
+     "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
+     "date": "20261229",
+     "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-21T07:03:11+00:00",
-   "last_success": "2026-12-21T07:03:11+00:00",
+   "last_check": "2026-12-21T09:03:28+00:00",
+   "last_success": "2026-12-21T09:03:28+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
    "item_count": 59,
-   "fingerprint": "b538c734deae758d",
+   "fingerprint": "7e0afc0c5d67dd85",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T09:03:28+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 59,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
+       "date": "20261229"
+      }
+     ]
+    },
     {
      "at": "2026-12-21T07:03:11+00:00",
      "status": "new",
@@ -15732,33 +15810,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T21:03:29+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[아르바이트] 연말정산 및 퇴직자 정산 사무보조 (남양연구소)",
     "[아르바이트] 건강검진 업무 보조(울산공장)",
     "[계약직] 포항하이테크센터 고객응대 및 수납",
     "[계약직] 작업환경측정 (울산공장)",
-    "[계약직] 임상병리사(울산공장)"
+    "[계약직] 임상병리사(울산공장)",
+    "[계약직] 강릉하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T07:03:11+00:00"
+   "last_new_at": "2026-12-21T09:03:28+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16549,15 +16617,25 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T07:03:12+00:00",
-   "last_success": "2026-12-21T07:03:12+00:00",
+   "last_check": "2026-12-21T09:03:29+00:00",
+   "last_success": "2026-12-21T09:03:29+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 4,
-   "fingerprint": "c4c3a0e15939e3b5",
+   "item_count": 3,
+   "fingerprint": "9e319cdbceb3a75f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T09:03:29+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T07:03:12+00:00",
      "status": "ok",
@@ -16847,16 +16925,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T21:03:31+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16864,8 +16932,7 @@
    "sample_titles": [
     "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
     "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
-    "삼성전기 경력사원 채용(패키지 구매 부문)",
-    "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)"
+    "삼성전기 경력사원 채용(패키지 구매 부문)"
    ],
    "health": {
     "issue": "",
@@ -16966,6 +17033,60 @@
     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
     "date": "20270104",
     "found_at": "2026-12-21T07:03:14+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "통계 및 사무지원 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262765",
+    "date": "",
+    "found_at": "2026-12-21T09:03:30+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "정산 및 통계업무 지원 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262767",
+    "date": "",
+    "found_at": "2026-12-21T09:03:30+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "정산 및 사무행정 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262768",
+    "date": "",
+    "found_at": "2026-12-21T09:03:30+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "유통 제도 운영 및 정산 지원 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262769",
+    "date": "",
+    "found_at": "2026-12-21T09:03:30+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "광고 및 커머스 정산 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262772",
+    "date": "",
+    "found_at": "2026-12-21T09:03:30+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
+    "date": "20261229",
+    "found_at": "2026-12-21T09:03:30+00:00"
    }
   ],
   "alerts": [],
@@ -16973,60 +17094,6 @@
   "last_sent": "2026-12-20T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "'26년 11월 건축사업 설계(건축), 공사(건축/전기/설비) 경력직(촉탁직) 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262416",
-   "date": "",
-   "found_at": "2026-11-06T07:00:45+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화세미텍] 2027년 상반기 경력사원 채용(R&D/QA/재무/구매)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20137",
-   "date": "2026.11.22 23:59",
-   "found_at": "2026-11-08T15:00:47+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화세미텍] 2027년 상반기 채용전제형 인턴 채용(영업/CS)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20136",
-   "date": "2026.11.23 08:00",
-   "found_at": "2026-11-08T15:00:47+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 항암희귀전문 의약품 영업 담당자(MR) 경력사원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262407",
-   "date": "",
-   "found_at": "2026-11-09T01:03:13+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 안동공장 인사(HR) 담당 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262440",
-   "date": "",
-   "found_at": "2026-11-09T01:03:13+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[신입] SK바이오텍 생산운전원 신입사원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262441",
-   "date": "",
-   "found_at": "2026-11-09T01:03:13+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21472,6 +21539,60 @@
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
    "date": "20270104",
    "found_at": "2026-12-21T07:03:14+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "통계 및 사무지원 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262765",
+   "date": "",
+   "found_at": "2026-12-21T09:03:30+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "정산 및 통계업무 지원 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262767",
+   "date": "",
+   "found_at": "2026-12-21T09:03:30+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "정산 및 사무행정 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262768",
+   "date": "",
+   "found_at": "2026-12-21T09:03:30+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "유통 제도 운영 및 정산 지원 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262769",
+   "date": "",
+   "found_at": "2026-12-21T09:03:30+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "광고 및 커머스 정산 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262772",
+   "date": "",
+   "found_at": "2026-12-21T09:03:30+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
+   "date": "20261229",
+   "found_at": "2026-12-21T09:03:30+00:00"
   }
  ]
 }

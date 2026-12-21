@@ -1,20 +1,20 @@
 {
- "at": "2026-12-21T07:03:14+00:00",
+ "at": "2026-12-21T09:03:30+00:00",
  "checked": 5,
- "new_total": 4,
+ "new_total": 6,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 10건 · 점검 0건). 12-22 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 16건 · 점검 0건). 12-22 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 10,
+  "items": 16,
   "alerts": 0,
   "since": "2026-12-21T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50747546016",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50765377749",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,24 +46,34 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 170,
+   "item_count": 174,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262742",
+     "title": "통계 및 사무지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262765",
      "date": ""
     },
     {
-     "title": "차량관리실 사무지원 담당자",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262770",
+     "title": "정산 및 통계업무 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262767",
      "date": ""
     },
     {
-     "title": "구매솔루션 구축/운영 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262766",
+     "title": "정산 및 사무행정 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262768",
+     "date": ""
+    },
+    {
+     "title": "유통 제도 운영 및 정산 지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262769",
+     "date": ""
+    },
+    {
+     "title": "광고 및 커머스 정산 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262772",
      "date": ""
     }
    ]
@@ -80,9 +90,9 @@
    "error": "",
    "new_items": [
     {
-     "title": "[계약직] 주유시설 안전관리자 (야간)",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
-     "date": "20270104"
+     "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
+     "date": "20261229"
     }
    ]
   },
@@ -92,7 +102,7 @@
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
    "status": "ok",
-   "item_count": 4,
+   "item_count": 3,
    "method": "pattern",
    "note": "",
    "error": "",
