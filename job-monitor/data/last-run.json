@@ -1,20 +1,20 @@
 {
- "at": "2026-12-21T11:00:48+00:00",
+ "at": "2026-12-21T13:00:55+00:00",
  "checked": 5,
  "new_total": 1,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 17건 · 점검 0건). 12-22 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 18건 · 점검 0건). 12-22 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 17,
+  "items": 18,
   "alerts": 0,
   "since": "2026-12-21T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50785806097",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50806143527",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,14 +46,14 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 175,
+   "item_count": 176,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "POI 및 주소 데이터 담당자",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262774",
+     "title": "제조 AI/DATA 분야 (Data Hub 개발 PL) 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262781",
      "date": ""
     }
    ]
