@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-21 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-21 16:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 261 · 한화 128 · 현대자동차 85 · 삼성 22 · 한화오션 4
+SK 261 · 한화 127 · 현대자동차 86 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[아이지이\] 플랜트 계기 담당 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262742) | — | 2026-12-21 16:03 |
+| SK | [차량관리실 사무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262770) | — | 2026-12-21 16:03 |
+| SK | [구매솔루션 구축/운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262766) | — | 2026-12-21 16:03 |
+| 현대자동차 | [\[계약직\] 주유시설 안전관리자 \(야간\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322) | 2027-01-04 | 2026-12-21 16:03 |
 | SK | [SK온 AI Tech 담당자 채용](https://www.skcareers.com/Recruit/Detail/R262756) | — | 2026-12-21 14:00 |
 | SK | [\[경력\] SK바이오텍 설비엔지니어\(기계설비/Utility\) 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262758) | — | 2026-12-21 14:00 |
 | 현대자동차 | [\[아르바이트\] 전기차 보조금 신청 사무보조](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104) | 2027-01-03 | 2026-12-21 11:21 |
@@ -505,8 +509,4 @@ SK 261 · 한화 128 · 현대자동차 85 · 삼성 22 · 한화오션 4
 | SK | [\[신입\] SK바이오텍 생산운전원 신입사원 모집](https://www.skcareers.com/Recruit/Detail/R262441) | — | 2026-11-09 10:03 |
 | 한화 | [\[한화세미텍\] 2027년 상반기 경력사원 채용\(R\&D/QA/재무/구매\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20137) | 2026-11-22 23:59 | 2026-11-09 00:00 |
 | 한화 | [\[한화세미텍\] 2027년 상반기 채용전제형 인턴 채용\(영업/CS\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20136) | 2026-11-23 08:00 | 2026-11-09 00:00 |
-| 한화 | [\[HR실\] 해외 주재원 Payroll 담당자\(계약직\) 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20138) | 2026-11-15 23:59 | 2026-11-06 16:00 |
-| SK | [\(집단E\) 정보·물리보안/총무 경력직 영입](https://www.skcareers.com/Recruit/Detail/R262437) | — | 2026-11-06 16:00 |
-| SK | [\[SK가스\] 어드밴스드\(PDH\) 사업부문 현장운전원 채용\(신입\)](https://www.skcareers.com/Recruit/Detail/R262396) | — | 2026-11-06 16:00 |
-| SK | [\[SK가스\] 어드밴스드\(PDH\)사업부문 환경/화학물질 관리자 채용\(경력\)](https://www.skcareers.com/Recruit/Detail/R262436) | — | 2026-11-06 16:00 |
 | SK | ['26년 11월 건축사업 설계\(건축\), 공사\(건축/전기/설비\) 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262416) | — | 2026-11-06 16:00 |

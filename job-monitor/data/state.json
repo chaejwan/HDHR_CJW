@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T05:00:40+00:00",
+   "last_check": "2026-12-21T07:00:43+00:00",
    "last_success": "2026-12-21T05:00:40+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 39,
    "fingerprint": "4b6ee5abcec95e5f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T07:00:43+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T05:00:40+00:00",
      "status": "ok",
@@ -3308,20 +3318,10 @@
      "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T19:00:55+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
     "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T05:00:41+00:00",
-   "last_success": "2026-12-21T05:00:41+00:00",
+   "last_check": "2026-12-21T07:03:09+00:00",
+   "last_success": "2026-12-21T07:03:09+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "c775f682efe0289f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T07:03:09+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T05:00:41+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-18T21:03:26+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-18T19:03:22+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12624,17 +12624,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262758",
      "date": "",
      "first_seen": "2026-12-21T05:00:44+00:00"
+    },
+    "59b610b5c8f096cf": {
+     "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262742",
+     "date": "",
+     "first_seen": "2026-12-21T07:03:10+00:00"
+    },
+    "9e51300a84b024c6": {
+     "title": "차량관리실 사무지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262770",
+     "date": "",
+     "first_seen": "2026-12-21T07:03:10+00:00"
+    },
+    "7bb7b762eb0206ee": {
+     "title": "구매솔루션 구축/운영 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262766",
+     "date": "",
+     "first_seen": "2026-12-21T07:03:10+00:00"
     }
    },
-   "last_check": "2026-12-21T05:00:44+00:00",
-   "last_success": "2026-12-21T05:00:44+00:00",
+   "last_check": "2026-12-21T07:03:10+00:00",
+   "last_success": "2026-12-21T07:03:10+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 167,
-   "fingerprint": "a507e220dda375dc",
+   "item_count": 170,
+   "fingerprint": "dffe17c14b78d63b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T07:03:10+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 170,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262742",
+       "date": ""
+      },
+      {
+       "title": "차량관리실 사무지원 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262770",
+       "date": ""
+      },
+      {
+       "title": "구매솔루션 구축/운영 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262766",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-21T05:00:44+00:00",
      "status": "new",
@@ -12951,16 +12995,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T19:03:23+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -12977,7 +13011,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T05:00:44+00:00"
+   "last_new_at": "2026-12-21T07:03:10+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15380,17 +15414,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104",
      "date": "20270103",
      "first_seen": "2026-12-21T02:21:15+00:00"
+    },
+    "54294ec28e74c7e9": {
+     "title": "[계약직] 주유시설 안전관리자 (야간)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
+     "date": "20270104",
+     "first_seen": "2026-12-21T07:03:11+00:00"
     }
    },
-   "last_check": "2026-12-21T05:00:46+00:00",
-   "last_success": "2026-12-21T05:00:46+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-21T07:03:11+00:00",
+   "last_success": "2026-12-21T07:03:11+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 58,
-   "fingerprint": "9ff08d356543c31d",
+   "item_count": 59,
+   "fingerprint": "b538c734deae758d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T07:03:11+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 59,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] 주유시설 안전관리자 (야간)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
+       "date": "20270104"
+      }
+     ]
+    },
     {
      "at": "2026-12-21T05:00:46+00:00",
      "status": "ok",
@@ -15686,16 +15742,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T19:03:24+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15712,7 +15758,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T02:21:15+00:00"
+   "last_new_at": "2026-12-21T07:03:11+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16503,8 +16549,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T05:00:47+00:00",
-   "last_success": "2026-12-21T05:00:47+00:00",
+   "last_check": "2026-12-21T07:03:12+00:00",
+   "last_success": "2026-12-21T07:03:12+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16512,6 +16558,16 @@
    "fingerprint": "c4c3a0e15939e3b5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-21T07:03:12+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T05:00:47+00:00",
      "status": "ok",
@@ -16801,16 +16857,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-18T19:03:25+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16884,6 +16930,42 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262758",
     "date": "",
     "found_at": "2026-12-21T05:00:49+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262742",
+    "date": "",
+    "found_at": "2026-12-21T07:03:14+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "차량관리실 사무지원 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262770",
+    "date": "",
+    "found_at": "2026-12-21T07:03:14+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "구매솔루션 구축/운영 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262766",
+    "date": "",
+    "found_at": "2026-12-21T07:03:14+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 주유시설 안전관리자 (야간)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
+    "date": "20270104",
+    "found_at": "2026-12-21T07:03:14+00:00"
    }
   ],
   "alerts": [],
@@ -16891,42 +16973,6 @@
   "last_sent": "2026-12-20T23:00:55+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[HR실] 해외 주재원 Payroll 담당자(계약직) 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20138",
-   "date": "2026.11.15 23:59",
-   "found_at": "2026-11-06T07:00:45+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "(집단E) 정보·물리보안/총무 경력직 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262437",
-   "date": "",
-   "found_at": "2026-11-06T07:00:45+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK가스] 어드밴스드(PDH) 사업부문 현장운전원 채용(신입)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262396",
-   "date": "",
-   "found_at": "2026-11-06T07:00:45+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK가스] 어드밴스드(PDH)사업부문 환경/화학물질 관리자 채용(경력)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262436",
-   "date": "",
-   "found_at": "2026-11-06T07:00:45+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21390,6 +21436,42 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262758",
    "date": "",
    "found_at": "2026-12-21T05:00:49+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262742",
+   "date": "",
+   "found_at": "2026-12-21T07:03:14+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "차량관리실 사무지원 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262770",
+   "date": "",
+   "found_at": "2026-12-21T07:03:14+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "구매솔루션 구축/운영 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262766",
+   "date": "",
+   "found_at": "2026-12-21T07:03:14+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 주유시설 안전관리자 (야간)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
+   "date": "20270104",
+   "found_at": "2026-12-21T07:03:14+00:00"
   }
  ]
 }

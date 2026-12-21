@@ -1,31 +1,31 @@
 {
- "at": "2026-12-21T05:00:49+00:00",
+ "at": "2026-12-21T07:03:14+00:00",
  "checked": 5,
- "new_total": 2,
+ "new_total": 4,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 6건 · 점검 0건). 12-22 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 10건 · 점검 0건). 12-22 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 6,
+  "items": 10,
   "alerts": 0,
   "since": "2026-12-21T01:00:49+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50731987567",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50747546016",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 39,
-   "method": "json",
+   "status": "error",
+   "item_count": 0,
+   "method": "",
    "note": "",
-   "error": "",
+   "error": "응답 시간 초과 (45초) (3회 시도)",
    "new_items": []
   },
   {
@@ -46,19 +46,24 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 167,
+   "item_count": 170,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "SK온 AI Tech 담당자 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262756",
+     "title": "[아이지이] 플랜트 계기 담당 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262742",
      "date": ""
     },
     {
-     "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262758",
+     "title": "차량관리실 사무지원 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262770",
+     "date": ""
+    },
+    {
+     "title": "구매솔루션 구축/운영 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262766",
      "date": ""
     }
    ]
@@ -68,12 +73,18 @@
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "ok",
-   "item_count": 58,
+   "status": "new",
+   "item_count": 59,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[계약직] 주유시설 안전관리자 (야간)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=322",
+     "date": "20270104"
+    }
+   ]
   },
   {
    "site_id": "samsungcareers-com-hr",
