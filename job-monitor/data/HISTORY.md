@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-21 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-21 11:21** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 261 · 한화 129 · 현대자동차 84 · 삼성 22 · 한화오션 4
+SK 261 · 한화 128 · 현대자동차 85 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 현대자동차 | [\[아르바이트\] 전기차 보조금 신청 사무보조](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104) | 2027-01-03 | 2026-12-21 11:21 |
 | SK | [Business Strategy 경력 채용](https://www.skcareers.com/Recruit/Detail/R262752) | — | 2026-12-21 10:00 |
 | SK | [반도체 영역 중심 제조 MIS\(경영정보시스템\)/SHE 영역 DT 프로젝트 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262763) | — | 2026-12-21 10:00 |
 | SK | [반도체 영역 중심 제조 MIS\(경영정보시스템\)/ Legacy, AI Application 운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262764) | — | 2026-12-21 10:00 |
@@ -508,5 +509,4 @@ SK 261 · 한화 129 · 현대자동차 84 · 삼성 22 · 한화오션 4
 | SK | [\[SK가스\] 어드밴스드\(PDH\)사업부문 환경/화학물질 관리자 채용\(경력\)](https://www.skcareers.com/Recruit/Detail/R262436) | — | 2026-11-06 16:00 |
 | SK | ['26년 11월 건축사업 설계\(건축\), 공사\(건축/전기/설비\) 경력직\(촉탁직\) 채용](https://www.skcareers.com/Recruit/Detail/R262416) | — | 2026-11-06 16:00 |
 | SK | [Project Management 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262434) | — | 2026-11-06 14:00 |
-| 한화 | [\[한화에어로스페이스\] 항공사업부 전문직 신입 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20020) | 2026-11-19 17:00 | 2026-11-06 12:00 |
 | SK | [백신 원료의약품 제조공정 개발 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262435) | — | 2026-11-06 12:00 |
