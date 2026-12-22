@@ -3022,8 +3022,8 @@
      "first_seen": "2026-12-22T07:01:01+00:00"
     }
    },
-   "last_check": "2026-12-22T21:00:39+00:00",
-   "last_success": "2026-12-22T21:00:39+00:00",
+   "last_check": "2026-12-22T23:00:44+00:00",
+   "last_success": "2026-12-22T23:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3031,6 +3031,16 @@
    "fingerprint": "37710ee034a3dd3b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T23:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T21:00:39+00:00",
      "status": "ok",
@@ -3330,16 +3340,6 @@
      "new_count": 0,
      "item_count": 39,
      "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T13:00:43+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7569,8 +7569,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T21:00:41+00:00",
-   "last_success": "2026-12-22T21:00:41+00:00",
+   "last_check": "2026-12-22T23:00:45+00:00",
+   "last_success": "2026-12-22T23:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7578,6 +7578,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T23:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T21:00:41+00:00",
      "status": "ok",
@@ -7860,16 +7870,6 @@
     },
     {
      "at": "2026-12-20T15:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T13:03:09+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12800,8 +12800,8 @@
      "first_seen": "2026-12-22T11:00:50+00:00"
     }
    },
-   "last_check": "2026-12-22T21:00:46+00:00",
-   "last_success": "2026-12-22T21:00:46+00:00",
+   "last_check": "2026-12-22T23:00:50+00:00",
+   "last_success": "2026-12-22T23:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12809,6 +12809,16 @@
    "fingerprint": "6777bb03991d1f90",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T23:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 181,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T21:00:46+00:00",
      "status": "ok",
@@ -13255,16 +13265,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T13:03:10+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
      "error": "",
      "note": "",
      "new": []
@@ -15701,15 +15701,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-22T21:00:47+00:00",
-   "last_success": "2026-12-22T21:00:47+00:00",
+   "last_check": "2026-12-22T23:00:51+00:00",
+   "last_success": "2026-12-22T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 56,
-   "fingerprint": "ae926316f9b80e24",
+   "fingerprint": "03ec805cc471b886",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T21:00:47+00:00",
      "status": "ok",
@@ -16014,16 +16024,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T13:03:11+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
      "error": "",
      "note": "",
      "new": []
@@ -16834,8 +16834,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T21:00:49+00:00",
-   "last_success": "2026-12-22T21:00:49+00:00",
+   "last_check": "2026-12-22T23:00:53+00:00",
+   "last_success": "2026-12-22T23:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16843,6 +16843,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T23:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T21:00:49+00:00",
      "status": "ok",
@@ -17132,16 +17142,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T13:03:13+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17160,164 +17160,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "급여 및 복리후생 담당자 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262773",
-    "date": "",
-    "found_at": "2026-12-22T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "채용 및 인사운영 담당자 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262775",
-    "date": "",
-    "found_at": "2026-12-22T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "미국 변호사 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262779",
-    "date": "",
-    "found_at": "2026-12-22T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "국내 변호사 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262780",
-    "date": "",
-    "found_at": "2026-12-22T01:03:33+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SAP CO Module 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262776",
-    "date": "",
-    "found_at": "2026-12-22T01:03:33+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "(주)한화보은사업장 전문직(생산) 계약직 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20313",
-    "date": "2027.01.03 23:59",
-    "found_at": "2026-12-22T03:00:52+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화손보(주) 경력직 채용 - 방재컨설팅",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20315",
-    "date": "2027.01.05 15:00",
-    "found_at": "2026-12-22T07:01:06+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "GMP Execution System 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262771",
-    "date": "",
-    "found_at": "2026-12-22T07:01:06+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "재무회계 결산 지원 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262787",
-    "date": "",
-    "found_at": "2026-12-22T07:01:06+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "의약품 제조공정 연구개발 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262788",
-    "date": "",
-    "found_at": "2026-12-22T07:01:06+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "분석법 개발 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262789",
-    "date": "",
-    "found_at": "2026-12-22T07:01:06+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "배양·정제 공정 보조 계약직 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262790",
-    "date": "",
-    "found_at": "2026-12-22T07:01:06+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 튀르키예 주재원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262791",
-    "date": "",
-    "found_at": "2026-12-22T09:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262792",
-    "date": "",
-    "found_at": "2026-12-22T09:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "보안 운영 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262782",
-    "date": "",
-    "found_at": "2026-12-22T09:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Recruiting Coordinator (6개월 계약)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262795",
-    "date": "",
-    "found_at": "2026-12-22T11:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262794",
-    "date": "",
-    "found_at": "2026-12-22T11:00:55+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-22T01:03:33+00:00",
-  "last_sent": "2026-12-21T23:01:09+00:00"
+  "since": "",
+  "last_sent": "2026-12-22T23:00:56+00:00"
  },
  "archive": [
   {
