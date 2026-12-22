@@ -3022,15 +3022,25 @@
      "first_seen": "2026-12-22T07:01:01+00:00"
     }
    },
-   "last_check": "2026-12-22T07:01:01+00:00",
-   "last_success": "2026-12-22T07:01:01+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-22T09:00:44+00:00",
+   "last_success": "2026-12-22T09:00:44+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 39,
    "fingerprint": "37710ee034a3dd3b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T09:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T07:01:01+00:00",
      "status": "new",
@@ -3325,16 +3335,6 @@
     },
     {
      "at": "2026-12-20T01:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T23:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7569,8 +7569,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T07:01:02+00:00",
-   "last_success": "2026-12-22T07:01:02+00:00",
+   "last_check": "2026-12-22T09:00:45+00:00",
+   "last_success": "2026-12-22T09:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7578,6 +7578,16 @@
    "fingerprint": "f1a0185748a39b8c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T09:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T07:01:02+00:00",
      "status": "ok",
@@ -7860,16 +7870,6 @@
     },
     {
      "at": "2026-12-20T01:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T23:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12768,17 +12768,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262790",
      "date": "",
      "first_seen": "2026-12-22T07:01:03+00:00"
+    },
+    "967a8a6c51efda28": {
+     "title": "SK플라즈마 튀르키예 주재원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262791",
+     "date": "",
+     "first_seen": "2026-12-22T09:00:51+00:00"
+    },
+    "6c4b62f33e76885f": {
+     "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262792",
+     "date": "",
+     "first_seen": "2026-12-22T09:00:51+00:00"
+    },
+    "89ca937f4bed403e": {
+     "title": "보안 운영 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262782",
+     "date": "",
+     "first_seen": "2026-12-22T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-22T07:01:03+00:00",
-   "last_success": "2026-12-22T07:01:03+00:00",
+   "last_check": "2026-12-22T09:00:51+00:00",
+   "last_success": "2026-12-22T09:00:51+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 178,
-   "fingerprint": "f3e5b3be7c203382",
+   "item_count": 180,
+   "fingerprint": "2b5c79f1d699d1cd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T09:00:51+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 180,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 튀르키예 주재원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262791",
+       "date": ""
+      },
+      {
+       "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262792",
+       "date": ""
+      },
+      {
+       "title": "보안 운영 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262782",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-22T07:01:03+00:00",
      "status": "new",
@@ -13201,33 +13245,23 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T23:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "용인 부속의원 전문의(안과) 채용",
     "SCM 컨설턴트 (경력)",
     "반도체 제조 기준정보 (MDM) 전문가 영입 (계약직)",
     "SK온 System평가팀 기술감독직 채용",
-    "[SK오션플랜트] 기술영업/견적/설계 구성원 모집(경력)"
+    "[SK오션플랜트] 기술영업/견적/설계 구성원 모집(경력)",
+    "[SK오션플랜트/삼강에스앤씨] 구조/도장 품질검사 구성원 모집"
    ],
    "health": {
     "issue": "",
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-22T07:01:03+00:00"
+   "last_new_at": "2026-12-22T09:00:51+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15644,15 +15678,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-22T07:01:04+00:00",
-   "last_success": "2026-12-22T07:01:04+00:00",
+   "last_check": "2026-12-22T09:00:52+00:00",
+   "last_success": "2026-12-22T09:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 54,
-   "fingerprint": "5bb901e174497e57",
+   "item_count": 56,
+   "fingerprint": "0f642fd3deaaf379",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T09:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T07:01:04+00:00",
      "status": "ok",
@@ -15960,16 +16004,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T23:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15979,7 +16013,7 @@
     "[기술직] 배터리 셀 제조 기술인력",
     "[계약직] 사무환경 운영 및 행정 지원",
     "[계약직] 교육행정지원 (장애인 제한경쟁)",
-    "[계약직] 대구하이테크센터 고객응대 및 수납"
+    "[계약직] 북부하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -16777,8 +16811,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T07:01:05+00:00",
-   "last_success": "2026-12-22T07:01:05+00:00",
+   "last_check": "2026-12-22T09:00:54+00:00",
+   "last_success": "2026-12-22T09:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16786,6 +16820,16 @@
    "fingerprint": "dca4b9d9a71b755c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T09:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T07:01:05+00:00",
      "status": "ok",
@@ -17075,16 +17119,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T23:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17211,6 +17245,33 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262790",
     "date": "",
     "found_at": "2026-12-22T07:01:06+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 튀르키예 주재원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262791",
+    "date": "",
+    "found_at": "2026-12-22T09:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262792",
+    "date": "",
+    "found_at": "2026-12-22T09:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "보안 운영 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262782",
+    "date": "",
+    "found_at": "2026-12-22T09:00:55+00:00"
    }
   ],
   "alerts": [],
@@ -17218,33 +17279,6 @@
   "last_sent": "2026-12-21T23:01:09+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화시스템 해양 해외영업 경력사원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20149",
-   "date": "2026.11.24 23:59",
-   "found_at": "2026-11-10T03:00:53+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[11월] Talent hy-way (Maintenance/Operator)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262381",
-   "date": "",
-   "found_at": "2026-11-10T03:00:53+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK디앤디] 재무회계 담당 경력직 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262453",
-   "date": "",
-   "found_at": "2026-11-10T03:00:53+00:00"
-  },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
@@ -21717,6 +21751,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262790",
    "date": "",
    "found_at": "2026-12-22T07:01:06+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 튀르키예 주재원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262791",
+   "date": "",
+   "found_at": "2026-12-22T09:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262792",
+   "date": "",
+   "found_at": "2026-12-22T09:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "보안 운영 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262782",
+   "date": "",
+   "found_at": "2026-12-22T09:00:55+00:00"
   }
  ]
 }

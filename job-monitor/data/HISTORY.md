@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-22 16:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-22 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 269 · 한화 123 · 현대자동차 83 · 삼성 21 · 한화오션 4
+SK 270 · 한화 122 · 현대자동차 83 · 삼성 21 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [SK플라즈마 튀르키예 주재원 채용](https://www.skcareers.com/Recruit/Detail/R262791) | — | 2026-12-22 18:00 |
+| SK | [SK플라즈마 Global PJT 담당 QC 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262792) | — | 2026-12-22 18:00 |
+| SK | [보안 운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262782) | — | 2026-12-22 18:00 |
 | 한화 | [한화손보\(주\) 경력직 채용 - 방재컨설팅](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20315) | 2027-01-05 15:00 | 2026-12-22 16:01 |
 | SK | [GMP Execution System 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262771) | — | 2026-12-22 16:01 |
 | SK | [재무회계 결산 지원 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262787) | — | 2026-12-22 16:01 |
@@ -507,6 +510,3 @@ SK 269 · 한화 123 · 현대자동차 83 · 삼성 21 · 한화오션 4
 | SK | [2027년 상반기 SK가스 기술엔지니어\(사업기술/R\&D\) 채용연계형 인턴 모집](https://www.skcareers.com/Recruit/Detail/R262466) | — | 2026-11-10 18:00 |
 | SK | [제조 AI · Data 분야 AI Studio\(AI/ML DevOps 플랫폼\) 개발/운영 PL 영입](https://www.skcareers.com/Recruit/Detail/R262457) | — | 2026-11-10 16:00 |
 | 현대자동차 | [\[계약직\] 울산공장 연료시설 관리](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=259) | 2026-12-08 | 2026-11-10 13:40 |
-| 한화 | [한화시스템 해양 해외영업 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20149) | 2026-11-24 23:59 | 2026-11-10 12:00 |
-| SK | [\[11월\] Talent hy-way \(Maintenance/Operator\)](https://www.skcareers.com/Recruit/Detail/R262381) | — | 2026-11-10 12:00 |
-| SK | [\[SK디앤디\] 재무회계 담당 경력직 채용](https://www.skcareers.com/Recruit/Detail/R262453) | — | 2026-11-10 12:00 |

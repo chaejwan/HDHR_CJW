@@ -1,38 +1,32 @@
 {
- "at": "2026-12-22T07:01:06+00:00",
+ "at": "2026-12-22T09:00:55+00:00",
  "checked": 5,
- "new_total": 6,
+ "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 12건 · 점검 0건). 12-23 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-23 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 12,
+  "items": 15,
   "alerts": 0,
   "since": "2026-12-22T01:03:33+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50995734648",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51016881801",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 39,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "한화손보(주) 경력직 채용 - 방재컨설팅",
-     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20315",
-     "date": "2027.01.05 15:00"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -52,34 +46,24 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 178,
+   "item_count": 180,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "GMP Execution System 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262771",
+     "title": "SK플라즈마 튀르키예 주재원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262791",
      "date": ""
     },
     {
-     "title": "재무회계 결산 지원 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262787",
+     "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262792",
      "date": ""
     },
     {
-     "title": "의약품 제조공정 연구개발 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262788",
-     "date": ""
-    },
-    {
-     "title": "분석법 개발 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262789",
-     "date": ""
-    },
-    {
-     "title": "배양·정제 공정 보조 계약직 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262790",
+     "title": "보안 운영 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262782",
      "date": ""
     }
    ]
@@ -90,7 +74,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 54,
+   "item_count": 56,
    "method": "json",
    "note": "",
    "error": "",
