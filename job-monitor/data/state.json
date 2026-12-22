@@ -3010,15 +3010,25 @@
      "first_seen": "2026-12-17T09:00:51+00:00"
     }
    },
-   "last_check": "2026-12-21T23:00:58+00:00",
+   "last_check": "2026-12-22T01:01:02+00:00",
    "last_success": "2026-12-21T23:00:58+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 37,
    "fingerprint": "4bb2f137927a7dcc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T01:01:02+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T23:00:58+00:00",
      "status": "ok",
@@ -3308,20 +3318,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T13:00:37+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "경력직 채용_커뮤니케이션팀 (언론홍보)",
     "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
@@ -7545,8 +7545,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T23:00:59+00:00",
-   "last_success": "2026-12-21T23:00:59+00:00",
+   "last_check": "2026-12-22T01:03:28+00:00",
+   "last_success": "2026-12-22T01:03:28+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7554,6 +7554,16 @@
    "fingerprint": "f1a0185748a39b8c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T01:03:28+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T23:00:59+00:00",
      "status": "ok",
@@ -7836,16 +7846,6 @@
     },
     {
      "at": "2026-12-19T15:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T13:03:05+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12684,17 +12684,83 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262781",
      "date": "",
      "first_seen": "2026-12-21T13:00:50+00:00"
+    },
+    "c0dbdff449e6a34e": {
+     "title": "급여 및 복리후생 담당자 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262773",
+     "date": "",
+     "first_seen": "2026-12-22T01:03:30+00:00"
+    },
+    "88e4a0198f2909e7": {
+     "title": "채용 및 인사운영 담당자 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262775",
+     "date": "",
+     "first_seen": "2026-12-22T01:03:30+00:00"
+    },
+    "38a85d1ecdbbf25f": {
+     "title": "미국 변호사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262779",
+     "date": "",
+     "first_seen": "2026-12-22T01:03:30+00:00"
+    },
+    "2871af73194226a9": {
+     "title": "국내 변호사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262780",
+     "date": "",
+     "first_seen": "2026-12-22T01:03:30+00:00"
+    },
+    "370253f79d824fc9": {
+     "title": "SAP CO Module 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262776",
+     "date": "",
+     "first_seen": "2026-12-22T01:03:30+00:00"
     }
    },
-   "last_check": "2026-12-21T23:01:01+00:00",
-   "last_success": "2026-12-21T23:01:01+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-22T01:03:30+00:00",
+   "last_success": "2026-12-22T01:03:30+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 168,
-   "fingerprint": "d84746d764651789",
+   "item_count": 173,
+   "fingerprint": "cbe01de481ad13e4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T01:03:30+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 5,
+     "item_count": 173,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "급여 및 복리후생 담당자 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262773",
+       "date": ""
+      },
+      {
+       "title": "채용 및 인사운영 담당자 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262775",
+       "date": ""
+      },
+      {
+       "title": "미국 변호사 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262779",
+       "date": ""
+      },
+      {
+       "title": "국내 변호사 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262780",
+       "date": ""
+      },
+      {
+       "title": "SAP CO Module 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262776",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-21T23:01:01+00:00",
      "status": "ok",
@@ -13065,16 +13131,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T13:03:11+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13091,7 +13147,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T13:00:50+00:00"
+   "last_new_at": "2026-12-22T01:03:30+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15508,15 +15564,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-21T23:01:02+00:00",
-   "last_success": "2026-12-21T23:01:02+00:00",
+   "last_check": "2026-12-22T01:03:31+00:00",
+   "last_success": "2026-12-22T01:03:31+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 54,
-   "fingerprint": "369f84c69c9192ff",
+   "fingerprint": "c388732e395550ad",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T01:03:31+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 54,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T23:01:02+00:00",
      "status": "ok",
@@ -15817,16 +15883,6 @@
     },
     {
      "at": "2026-12-19T15:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-19T13:03:12+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16641,8 +16697,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-21T23:01:04+00:00",
-   "last_success": "2026-12-21T23:01:04+00:00",
+   "last_check": "2026-12-22T01:03:31+00:00",
+   "last_success": "2026-12-22T01:03:31+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16650,6 +16706,16 @@
    "fingerprint": "dca4b9d9a71b755c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T01:03:31+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-21T23:01:04+00:00",
      "status": "ok",
@@ -16939,16 +17005,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-19T13:03:15+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16967,57 +17023,58 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "급여 및 복리후생 담당자 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262773",
+    "date": "",
+    "found_at": "2026-12-22T01:03:33+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "채용 및 인사운영 담당자 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262775",
+    "date": "",
+    "found_at": "2026-12-22T01:03:33+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "미국 변호사 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262779",
+    "date": "",
+    "found_at": "2026-12-22T01:03:33+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "국내 변호사 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262780",
+    "date": "",
+    "found_at": "2026-12-22T01:03:33+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SAP CO Module 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262776",
+    "date": "",
+    "found_at": "2026-12-22T01:03:33+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-22T01:03:33+00:00",
   "last_sent": "2026-12-21T23:01:09+00:00"
  },
  "archive": [
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[계약직] Recruiting Coordinator (채용 운영)",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=41",
-   "date": "20261120",
-   "found_at": "2026-11-09T02:45:01+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] 업무혁신팀 장내매매(국내/해외주식, 파생) 업무개발 경력 직원 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20142",
-   "date": "2026.11.20 23:59",
-   "found_at": "2026-11-09T05:00:50+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK네트웍스서비스]2026년 11월 Solution 영업 사원 채용 (디지털인프라)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262444",
-   "date": "",
-   "found_at": "2026-11-09T05:00:50+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "반도체 제조 기준정보 (MDM) 전문가 영입 (계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262445",
-   "date": "",
-   "found_at": "2026-11-09T05:00:50+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20144",
-   "date": "2026.11.23 15:00",
-   "found_at": "2026-11-09T07:00:47+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21472,6 +21529,51 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262781",
    "date": "",
    "found_at": "2026-12-21T13:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "급여 및 복리후생 담당자 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262773",
+   "date": "",
+   "found_at": "2026-12-22T01:03:33+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "채용 및 인사운영 담당자 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262775",
+   "date": "",
+   "found_at": "2026-12-22T01:03:33+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "미국 변호사 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262779",
+   "date": "",
+   "found_at": "2026-12-22T01:03:33+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "국내 변호사 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262780",
+   "date": "",
+   "found_at": "2026-12-22T01:03:33+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SAP CO Module 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262776",
+   "date": "",
+   "found_at": "2026-12-22T01:03:33+00:00"
   }
  ]
 }

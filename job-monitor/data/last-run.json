@@ -1,31 +1,31 @@
 {
- "at": "2026-12-21T23:01:06+00:00",
+ "at": "2026-12-22T01:03:33+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 5,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 0건). 12-23 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 5,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-22T01:03:33+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50920358317",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/50940484848",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 37,
-   "method": "json",
+   "status": "error",
+   "item_count": 0,
+   "method": "",
    "note": "",
-   "error": "",
+   "error": "응답 시간 초과 (45초) (3회 시도)",
    "new_items": []
   },
   {
@@ -45,12 +45,38 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 168,
+   "status": "new",
+   "item_count": 173,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "급여 및 복리후생 담당자 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262773",
+     "date": ""
+    },
+    {
+     "title": "채용 및 인사운영 담당자 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262775",
+     "date": ""
+    },
+    {
+     "title": "미국 변호사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262779",
+     "date": ""
+    },
+    {
+     "title": "국내 변호사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262780",
+     "date": ""
+    },
+    {
+     "title": "SAP CO Module 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262776",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
