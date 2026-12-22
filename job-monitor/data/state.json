@@ -3022,8 +3022,8 @@
      "first_seen": "2026-12-22T07:01:01+00:00"
     }
    },
-   "last_check": "2026-12-22T09:00:44+00:00",
-   "last_success": "2026-12-22T09:00:44+00:00",
+   "last_check": "2026-12-22T11:00:45+00:00",
+   "last_success": "2026-12-22T11:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3031,6 +3031,16 @@
    "fingerprint": "37710ee034a3dd3b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T11:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T09:00:44+00:00",
      "status": "ok",
@@ -3325,16 +3335,6 @@
     },
     {
      "at": "2026-12-20T03:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 43,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T01:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7569,8 +7569,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T09:00:45+00:00",
-   "last_success": "2026-12-22T09:00:45+00:00",
+   "last_check": "2026-12-22T11:00:46+00:00",
+   "last_success": "2026-12-22T11:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7578,6 +7578,16 @@
    "fingerprint": "f1a0185748a39b8c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T11:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T09:00:45+00:00",
      "status": "ok",
@@ -7860,16 +7870,6 @@
     },
     {
      "at": "2026-12-20T03:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T01:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12786,17 +12786,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262782",
      "date": "",
      "first_seen": "2026-12-22T09:00:51+00:00"
+    },
+    "9c89afa6c0ff2420": {
+     "title": "Recruiting Coordinator (6개월 계약)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262795",
+     "date": "",
+     "first_seen": "2026-12-22T11:00:50+00:00"
+    },
+    "85d6a8eacb0775e7": {
+     "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262794",
+     "date": "",
+     "first_seen": "2026-12-22T11:00:50+00:00"
     }
    },
-   "last_check": "2026-12-22T09:00:51+00:00",
-   "last_success": "2026-12-22T09:00:51+00:00",
+   "last_check": "2026-12-22T11:00:50+00:00",
+   "last_success": "2026-12-22T11:00:50+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 180,
-   "fingerprint": "2b5c79f1d699d1cd",
+   "item_count": 182,
+   "fingerprint": "477faadeb9f8e790",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T11:00:50+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 182,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Recruiting Coordinator (6개월 계약)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262795",
+       "date": ""
+      },
+      {
+       "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262794",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-22T09:00:51+00:00",
      "status": "new",
@@ -13235,16 +13268,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T01:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 169,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13261,7 +13284,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-22T09:00:51+00:00"
+   "last_new_at": "2026-12-22T11:00:50+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15678,15 +15701,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-22T09:00:52+00:00",
-   "last_success": "2026-12-22T09:00:52+00:00",
+   "last_check": "2026-12-22T11:00:51+00:00",
+   "last_success": "2026-12-22T11:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 56,
-   "fingerprint": "0f642fd3deaaf379",
+   "fingerprint": "ebcdeaf068b6d61f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T11:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T09:00:52+00:00",
      "status": "ok",
@@ -15987,16 +16020,6 @@
     },
     {
      "at": "2026-12-20T03:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T01:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16811,8 +16834,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T09:00:54+00:00",
-   "last_success": "2026-12-22T09:00:54+00:00",
+   "last_check": "2026-12-22T11:00:53+00:00",
+   "last_success": "2026-12-22T11:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16820,6 +16843,16 @@
    "fingerprint": "dca4b9d9a71b755c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-22T11:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T09:00:54+00:00",
      "status": "ok",
@@ -17109,16 +17142,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T01:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17272,6 +17295,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262782",
     "date": "",
     "found_at": "2026-12-22T09:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Recruiting Coordinator (6개월 계약)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262795",
+    "date": "",
+    "found_at": "2026-12-22T11:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262794",
+    "date": "",
+    "found_at": "2026-12-22T11:00:55+00:00"
    }
   ],
   "alerts": [],
@@ -17279,24 +17320,6 @@
   "last_sent": "2026-12-21T23:01:09+00:00"
  },
  "archive": [
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[계약직] 울산공장 연료시설 관리",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=259",
-   "date": "20261208",
-   "found_at": "2026-11-10T04:40:27+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "제조 AI · Data 분야 AI Studio(AI/ML DevOps 플랫폼) 개발/운영 PL 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262457",
-   "date": "",
-   "found_at": "2026-11-10T07:00:47+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21778,6 +21801,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262782",
    "date": "",
    "found_at": "2026-12-22T09:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Recruiting Coordinator (6개월 계약)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262795",
+   "date": "",
+   "found_at": "2026-12-22T11:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262794",
+   "date": "",
+   "found_at": "2026-12-22T11:00:55+00:00"
   }
  ]
 }

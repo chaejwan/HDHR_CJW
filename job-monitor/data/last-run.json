@@ -1,20 +1,20 @@
 {
- "at": "2026-12-22T09:00:55+00:00",
+ "at": "2026-12-22T11:00:55+00:00",
  "checked": 5,
- "new_total": 3,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 15건 · 점검 0건). 12-23 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 17건 · 점검 0건). 12-23 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 15,
+  "items": 17,
   "alerts": 0,
   "since": "2026-12-22T01:03:33+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51016881801",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51040448329",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,24 +46,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 180,
+   "item_count": 182,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "SK플라즈마 튀르키예 주재원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262791",
+     "title": "Recruiting Coordinator (6개월 계약)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262795",
      "date": ""
     },
     {
-     "title": "SK플라즈마 Global PJT 담당 QC 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262792",
-     "date": ""
-    },
-    {
-     "title": "보안 운영 전문가 영입",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262782",
+     "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262794",
      "date": ""
     }
    ]

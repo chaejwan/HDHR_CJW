@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-22 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-22 20:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 270 · 한화 122 · 현대자동차 83 · 삼성 21 · 한화오션 4
+SK 271 · 한화 122 · 현대자동차 82 · 삼성 21 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Recruiting Coordinator \(6개월 계약\)](https://www.skcareers.com/Recruit/Detail/R262795) | — | 2026-12-22 20:00 |
+| SK | [\[엔솔브\] 태양광 발전사업 운영관리\(O\&M\) 경력 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262794) | — | 2026-12-22 20:00 |
 | SK | [SK플라즈마 튀르키예 주재원 채용](https://www.skcareers.com/Recruit/Detail/R262791) | — | 2026-12-22 18:00 |
 | SK | [SK플라즈마 Global PJT 담당 QC 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262792) | — | 2026-12-22 18:00 |
 | SK | [보안 운영 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262782) | — | 2026-12-22 18:00 |
@@ -508,5 +510,3 @@ SK 270 · 한화 122 · 현대자동차 83 · 삼성 21 · 한화오션 4
 | SK | [\[SK에어플러스\] M17 기계/배관 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262472) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어플러스\] M17 전기/계장 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262473) | — | 2026-11-10 20:00 |
 | SK | [2027년 상반기 SK가스 기술엔지니어\(사업기술/R\&D\) 채용연계형 인턴 모집](https://www.skcareers.com/Recruit/Detail/R262466) | — | 2026-11-10 18:00 |
-| SK | [제조 AI · Data 분야 AI Studio\(AI/ML DevOps 플랫폼\) 개발/운영 PL 영입](https://www.skcareers.com/Recruit/Detail/R262457) | — | 2026-11-10 16:00 |
-| 현대자동차 | [\[계약직\] 울산공장 연료시설 관리](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=259) | 2026-12-08 | 2026-11-10 13:40 |
