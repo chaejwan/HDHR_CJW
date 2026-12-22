@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-22 10:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-22 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 267 · 한화 122 · 현대자동차 85 · 삼성 22 · 한화오션 4
+SK 266 · 한화 123 · 현대자동차 85 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\(주\)한화보은사업장 전문직\(생산\) 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20313) | 2027-01-03 23:59 | 2026-12-22 12:00 |
 | SK | [급여 및 복리후생 담당자 채용](https://www.skcareers.com/Recruit/Detail/R262773) | — | 2026-12-22 10:03 |
 | SK | [채용 및 인사운영 담당자 채용](https://www.skcareers.com/Recruit/Detail/R262775) | — | 2026-12-22 10:03 |
 | SK | [미국 변호사 채용](https://www.skcareers.com/Recruit/Detail/R262779) | — | 2026-12-22 10:03 |
@@ -508,5 +509,4 @@ SK 267 · 한화 122 · 현대자동차 85 · 삼성 22 · 한화오션 4
 | 삼성 | [삼성증권 경력사원 채용\(유선 고객상담\)](https://www.samsungcareers.com/hr/?no=23435) | 2026-11-10 \~ 2026-11-17 | 2026-11-10 10:00 |
 | 한화 | [경력직 채용\_기관컨설팅1센터 \(단기 계약직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20146) | 2026-11-23 15:00 | 2026-11-09 18:00 |
 | SK | [\[경력\] SK바이오텍 원가회계∙구분회계 담당자 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262451) | — | 2026-11-09 18:00 |
-| SK | [SK플라즈마 제조관리 약사 채용](https://www.skcareers.com/Recruit/Detail/R262447) | — | 2026-11-09 16:00 |
 | SK | [\[SK케미칼\] Pharma사업 구매 담당자 경력 모집](https://www.skcareers.com/Recruit/Detail/R262448) | — | 2026-11-09 16:00 |
