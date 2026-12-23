@@ -3034,8 +3034,8 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T13:00:42+00:00",
-   "last_success": "2026-12-23T13:00:42+00:00",
+   "last_check": "2026-12-23T15:00:46+00:00",
+   "last_success": "2026-12-23T15:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3043,6 +3043,16 @@
    "fingerprint": "4b38ae3b815ed5f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T15:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T13:00:42+00:00",
      "status": "ok",
@@ -3353,16 +3363,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -7592,15 +7592,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T13:00:43+00:00",
-   "last_success": "2026-12-23T13:00:43+00:00",
+   "last_check": "2026-12-23T15:00:47+00:00",
+   "last_success": "2026-12-23T15:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 16,
-   "fingerprint": "c5613e2a78451dd3",
+   "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T15:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T13:00:43+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-21T07:03:09+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T05:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12853,15 +12853,25 @@
      "first_seen": "2026-12-23T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T13:00:47+00:00",
-   "last_success": "2026-12-23T13:00:47+00:00",
+   "last_check": "2026-12-23T15:00:53+00:00",
+   "last_success": "2026-12-23T15:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 184,
-   "fingerprint": "a5f32d7e15047229",
+   "item_count": 180,
+   "fingerprint": "054c52fe13f6c580",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T15:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 180,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T13:00:47+00:00",
      "status": "ok",
@@ -13312,37 +13322,16 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-21T05:00:44+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 167,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "SK온 AI Tech 담당자 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262756",
-       "date": ""
-      },
-      {
-       "title": "[경력] SK바이오텍 설비엔지니어(기계설비/Utility) 경력사원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262758",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "반도체 제조 기준정보 (MDM) 전문가 영입 (계약직)",
-    "SK온 System평가팀 기술감독직 채용",
-    "[SK오션플랜트] 기술영업/견적/설계 구성원 모집(경력)",
-    "[SK오션플랜트/삼강에스앤씨] 구조/도장 품질검사 구성원 모집",
-    "[SK플래닛] 변호사 채용"
+    "[SK플래닛] 변호사 채용",
+    "제조 AI · Data 분야 [Data Engineer / DevOps(k8s)] 전문가 영입",
+    "AI 기반 차세대 통신 BSS/OSS(NOVA) 응용개발 분야 전문가 영입",
+    "Telco. 컨택센터 Application 운영/개발 전문가 영입",
+    "통신 BSS 차세대 비즈니스 기획 분야 전문가 영입"
    ],
    "health": {
     "issue": "",
@@ -15772,15 +15761,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T13:00:48+00:00",
-   "last_success": "2026-12-23T13:00:48+00:00",
+   "last_check": "2026-12-23T15:00:54+00:00",
+   "last_success": "2026-12-23T15:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "246cbf104970b1ab",
+   "fingerprint": "c8c88d223ad2c3f6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T15:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T13:00:48+00:00",
      "status": "ok",
@@ -16088,16 +16087,6 @@
        "date": "20270104"
       }
      ]
-    },
-    {
-     "at": "2026-12-21T05:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 58,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16905,15 +16894,25 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T13:00:50+00:00",
-   "last_success": "2026-12-23T13:00:50+00:00",
+   "last_check": "2026-12-23T15:00:57+00:00",
+   "last_success": "2026-12-23T15:00:57+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 3,
-   "fingerprint": "693c349eb49d09ce",
+   "fingerprint": "f77490847d3c4ea8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T15:00:57+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T13:00:50+00:00",
      "status": "ok",
@@ -17196,16 +17195,6 @@
     },
     {
      "at": "2026-12-21T07:03:12+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T05:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
