@@ -3034,8 +3034,8 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T21:00:45+00:00",
-   "last_success": "2026-12-23T21:00:45+00:00",
+   "last_check": "2026-12-23T23:00:46+00:00",
+   "last_success": "2026-12-23T23:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3043,6 +3043,16 @@
    "fingerprint": "4b38ae3b815ed5f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T23:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T21:00:45+00:00",
      "status": "ok",
@@ -3352,16 +3362,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 37,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 38,
      "error": "",
      "note": "",
      "new": []
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T21:00:46+00:00",
-   "last_success": "2026-12-23T21:00:46+00:00",
+   "last_check": "2026-12-23T23:00:47+00:00",
+   "last_success": "2026-12-23T23:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T23:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T21:00:46+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-21T15:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T13:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12853,8 +12853,8 @@
      "first_seen": "2026-12-23T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T21:00:50+00:00",
-   "last_success": "2026-12-23T21:00:50+00:00",
+   "last_check": "2026-12-23T23:00:51+00:00",
+   "last_success": "2026-12-23T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12862,6 +12862,16 @@
    "fingerprint": "054c52fe13f6c580",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 180,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T21:00:50+00:00",
      "status": "ok",
@@ -13258,22 +13268,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T13:00:50+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 176,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "제조 AI/DATA 분야 (Data Hub 개발 PL) 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262781",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15713,8 +15707,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T21:00:51+00:00",
-   "last_success": "2026-12-23T21:00:51+00:00",
+   "last_check": "2026-12-23T23:00:53+00:00",
+   "last_success": "2026-12-23T23:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15722,6 +15716,16 @@
    "fingerprint": "c8c88d223ad2c3f6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T23:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T21:00:51+00:00",
      "status": "ok",
@@ -16014,16 +16018,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 54,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T13:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 59,
      "error": "",
      "note": "",
      "new": []
@@ -16834,8 +16828,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T21:00:52+00:00",
-   "last_success": "2026-12-23T21:00:52+00:00",
+   "last_check": "2026-12-23T23:00:55+00:00",
+   "last_success": "2026-12-23T23:00:55+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16843,6 +16837,16 @@
    "fingerprint": "f77490847d3c4ea8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T23:00:55+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T21:00:52+00:00",
      "status": "ok",
@@ -17132,16 +17136,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T13:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17160,83 +17154,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
-    "date": "2026.12.28 23:59",
-    "found_at": "2026-12-23T01:00:48+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
-    "date": "2027.01.04 15:00",
-    "found_at": "2026-12-23T01:00:48+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "4대보험 업무 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262783",
-    "date": "",
-    "found_at": "2026-12-23T03:00:55+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Microsoft 365 분야 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262785",
-    "date": "",
-    "found_at": "2026-12-23T07:00:51+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "사업장 보안 기획/운영 (울산공장)",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
-    "date": "20270322",
-    "found_at": "2026-12-23T07:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "2026년 행복모아(주) 제품개발 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262799",
-    "date": "",
-    "found_at": "2026-12-23T09:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK스퀘어 IR 경력직 모집 공고",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262798",
-    "date": "",
-    "found_at": "2026-12-23T09:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK스퀘어 경영기획 경력직 모집 공고",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262801",
-    "date": "",
-    "found_at": "2026-12-23T09:00:51+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-23T01:00:48+00:00",
-  "last_sent": "2026-12-22T23:00:56+00:00"
+  "since": "",
+  "last_sent": "2026-12-23T23:00:59+00:00"
  },
  "archive": [
   {

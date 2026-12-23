@@ -1,20 +1,20 @@
 {
- "at": "2026-12-23T21:00:53+00:00",
+ "at": "2026-12-23T23:00:57+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
-  "sent": false,
+  "sent": true,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 8건 · 점검 0건). 12-24 08:00 에 보냅니다."
+  "skipped": ""
  },
  "alerts": [],
  "pending": {
-  "items": 8,
+  "items": 0,
   "alerts": 0,
-  "since": "2026-12-23T01:00:48+00:00",
+  "since": "",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51436980385",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51458955092",
  "results": [
   {
    "site_id": "hanwhain",
