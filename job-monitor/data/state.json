@@ -3034,8 +3034,8 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T11:00:42+00:00",
-   "last_success": "2026-12-23T11:00:42+00:00",
+   "last_check": "2026-12-23T13:00:42+00:00",
+   "last_success": "2026-12-23T13:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3043,6 +3043,16 @@
    "fingerprint": "4b38ae3b815ed5f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T13:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T11:00:42+00:00",
      "status": "ok",
@@ -3348,16 +3358,6 @@
     },
     {
      "at": "2026-12-21T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T02:20:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T11:00:43+00:00",
-   "last_success": "2026-12-23T11:00:43+00:00",
+   "last_check": "2026-12-23T13:00:43+00:00",
+   "last_success": "2026-12-23T13:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T13:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T11:00:43+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-21T05:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T02:20:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12853,8 +12853,8 @@
      "first_seen": "2026-12-23T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T11:00:46+00:00",
-   "last_success": "2026-12-23T11:00:46+00:00",
+   "last_check": "2026-12-23T13:00:47+00:00",
+   "last_success": "2026-12-23T13:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12862,6 +12862,16 @@
    "fingerprint": "a5f32d7e15047229",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T13:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 184,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T11:00:46+00:00",
      "status": "ok",
@@ -13323,16 +13333,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-21T02:21:14+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 166,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15772,8 +15772,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T11:00:48+00:00",
-   "last_success": "2026-12-23T11:00:48+00:00",
+   "last_check": "2026-12-23T13:00:48+00:00",
+   "last_success": "2026-12-23T13:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15781,6 +15781,16 @@
    "fingerprint": "246cbf104970b1ab",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T13:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T11:00:48+00:00",
      "status": "ok",
@@ -16088,22 +16098,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T02:21:15+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 58,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[아르바이트] 전기차 보조금 신청 사무보조",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=104",
-       "date": "20270103"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -16911,8 +16905,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T11:00:49+00:00",
-   "last_success": "2026-12-23T11:00:49+00:00",
+   "last_check": "2026-12-23T13:00:50+00:00",
+   "last_success": "2026-12-23T13:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16920,6 +16914,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T13:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T11:00:49+00:00",
      "status": "ok",
@@ -17202,16 +17206,6 @@
     },
     {
      "at": "2026-12-21T05:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T02:21:18+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
