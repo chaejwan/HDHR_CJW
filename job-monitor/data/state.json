@@ -3020,17 +3020,50 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20315",
      "date": "2027.01.05 15:00",
      "first_seen": "2026-12-22T07:01:01+00:00"
+    },
+    "c68deeb8df546e3e": {
+     "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+     "date": "2026.12.28 23:59",
+     "first_seen": "2026-12-23T01:00:38+00:00"
+    },
+    "08c5daf33b8e1a35": {
+     "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+     "date": "2027.01.04 15:00",
+     "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-22T23:00:44+00:00",
-   "last_success": "2026-12-22T23:00:44+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-23T01:00:38+00:00",
+   "last_success": "2026-12-23T01:00:38+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 39,
-   "fingerprint": "37710ee034a3dd3b",
+   "item_count": 40,
+   "fingerprint": "29a2095a53673237",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T01:00:38+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 40,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+       "date": "2026.12.28 23:59"
+      },
+      {
+       "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+       "date": "2027.01.04 15:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-22T23:00:44+00:00",
      "status": "ok",
@@ -3332,16 +3365,6 @@
      "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T15:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3358,7 +3381,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-22T07:01:01+00:00"
+   "last_new_at": "2026-12-23T01:00:38+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7569,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T23:00:45+00:00",
-   "last_success": "2026-12-22T23:00:45+00:00",
+   "last_check": "2026-12-23T01:00:40+00:00",
+   "last_success": "2026-12-23T01:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7578,6 +7601,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T01:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T23:00:45+00:00",
      "status": "ok",
@@ -7860,16 +7893,6 @@
     },
     {
      "at": "2026-12-20T17:03:07+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T15:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12800,8 +12823,8 @@
      "first_seen": "2026-12-22T11:00:50+00:00"
     }
    },
-   "last_check": "2026-12-22T23:00:50+00:00",
-   "last_success": "2026-12-22T23:00:50+00:00",
+   "last_check": "2026-12-23T01:00:43+00:00",
+   "last_success": "2026-12-23T01:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12809,6 +12832,16 @@
    "fingerprint": "6777bb03991d1f90",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T01:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 181,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T23:00:50+00:00",
      "status": "ok",
@@ -13251,16 +13284,6 @@
     },
     {
      "at": "2026-12-20T17:03:12+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T15:00:50+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15701,15 +15724,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-22T23:00:51+00:00",
-   "last_success": "2026-12-22T23:00:51+00:00",
+   "last_check": "2026-12-23T01:00:44+00:00",
+   "last_success": "2026-12-23T01:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 56,
-   "fingerprint": "03ec805cc471b886",
+   "fingerprint": "f83941611a728ebf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T01:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T23:00:51+00:00",
      "status": "ok",
@@ -16010,16 +16043,6 @@
     },
     {
      "at": "2026-12-20T17:03:13+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T15:00:51+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16834,8 +16857,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-22T23:00:53+00:00",
-   "last_success": "2026-12-22T23:00:53+00:00",
+   "last_check": "2026-12-23T01:00:46+00:00",
+   "last_success": "2026-12-23T01:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16843,6 +16866,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T01:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-22T23:00:53+00:00",
      "status": "ok",
@@ -17132,16 +17165,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T15:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17160,30 +17183,31 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+    "date": "2026.12.28 23:59",
+    "found_at": "2026-12-23T01:00:48+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+    "date": "2027.01.04 15:00",
+    "found_at": "2026-12-23T01:00:48+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-23T01:00:48+00:00",
   "last_sent": "2026-12-22T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "2027년 상반기 SK가스 기술엔지니어(사업기술/R&D) 채용연계형 인턴 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262466",
-   "date": "",
-   "found_at": "2026-11-10T09:00:55+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] 기계배관 설계/시공감독",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262459",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21665,6 +21689,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262794",
    "date": "",
    "found_at": "2026-12-22T11:00:55+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+   "date": "2026.12.28 23:59",
+   "found_at": "2026-12-23T01:00:48+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+   "date": "2027.01.04 15:00",
+   "found_at": "2026-12-23T01:00:48+00:00"
   }
  ]
 }

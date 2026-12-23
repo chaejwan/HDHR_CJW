@@ -1,32 +1,43 @@
 {
- "at": "2026-12-22T23:00:54+00:00",
+ "at": "2026-12-23T01:00:48+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 2,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 12-24 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 2,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-23T01:00:48+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51192631011",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51213975906",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 39,
+   "status": "new",
+   "item_count": 40,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
+     "date": "2026.12.28 23:59"
+    },
+    {
+     "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+     "date": "2027.01.04 15:00"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
