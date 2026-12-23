@@ -3034,8 +3034,8 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T09:00:40+00:00",
-   "last_success": "2026-12-23T09:00:40+00:00",
+   "last_check": "2026-12-23T11:00:42+00:00",
+   "last_success": "2026-12-23T11:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3043,6 +3043,16 @@
    "fingerprint": "4b38ae3b815ed5f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T11:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T09:00:40+00:00",
      "status": "ok",
@@ -3348,16 +3358,6 @@
     },
     {
      "at": "2026-12-21T02:20:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T01:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T09:00:41+00:00",
-   "last_success": "2026-12-23T09:00:41+00:00",
+   "last_check": "2026-12-23T11:00:43+00:00",
+   "last_success": "2026-12-23T11:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T11:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T09:00:41+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-21T02:20:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T01:00:41+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12853,15 +12853,25 @@
      "first_seen": "2026-12-23T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T09:00:46+00:00",
-   "last_success": "2026-12-23T09:00:46+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-23T11:00:46+00:00",
+   "last_success": "2026-12-23T11:00:46+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 184,
    "fingerprint": "a5f32d7e15047229",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T11:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 184,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T09:00:46+00:00",
      "status": "new",
@@ -13323,32 +13333,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T01:00:44+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 166,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Business Strategy 경력 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262752",
-       "date": ""
-      },
-      {
-       "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262763",
-       "date": ""
-      },
-      {
-       "title": "반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262764",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15788,15 +15772,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T09:00:47+00:00",
-   "last_success": "2026-12-23T09:00:47+00:00",
+   "last_check": "2026-12-23T11:00:48+00:00",
+   "last_success": "2026-12-23T11:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "5d85e52ca0ca0e77",
+   "fingerprint": "246cbf104970b1ab",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T11:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T09:00:47+00:00",
      "status": "ok",
@@ -16110,16 +16104,6 @@
        "date": "20270103"
       }
      ]
-    },
-    {
-     "at": "2026-12-21T01:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16927,8 +16911,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T09:00:49+00:00",
-   "last_success": "2026-12-23T09:00:49+00:00",
+   "last_check": "2026-12-23T11:00:49+00:00",
+   "last_success": "2026-12-23T11:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16936,6 +16920,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T11:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T09:00:49+00:00",
      "status": "ok",
@@ -17218,16 +17212,6 @@
     },
     {
      "at": "2026-12-21T02:21:18+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T01:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,

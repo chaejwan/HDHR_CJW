@@ -1,7 +1,7 @@
 {
- "at": "2026-12-23T09:00:51+00:00",
+ "at": "2026-12-23T11:00:51+00:00",
  "checked": 5,
- "new_total": 3,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,7 +14,7 @@
   "since": "2026-12-23T01:00:48+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51292680474",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51315644768",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,28 +45,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 184,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "2026년 행복모아(주) 제품개발 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262799",
-     "date": ""
-    },
-    {
-     "title": "SK스퀘어 IR 경력직 모집 공고",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262798",
-     "date": ""
-    },
-    {
-     "title": "SK스퀘어 경영기획 경력직 모집 공고",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262801",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
