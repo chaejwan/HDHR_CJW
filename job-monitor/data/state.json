@@ -3034,15 +3034,25 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T07:00:41+00:00",
-   "last_success": "2026-12-23T07:00:41+00:00",
+   "last_check": "2026-12-23T09:00:40+00:00",
+   "last_success": "2026-12-23T09:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 40,
-   "fingerprint": "29a2095a53673237",
+   "item_count": 39,
+   "fingerprint": "4b38ae3b815ed5f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T09:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T07:00:41+00:00",
      "status": "ok",
@@ -3355,26 +3365,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T23:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "경력직 채용_커뮤니케이션팀 (언론홍보)",
     "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
     "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
     "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-    "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)"
+    "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+    "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)"
    ],
    "health": {
     "issue": "",
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T07:00:43+00:00",
-   "last_success": "2026-12-23T07:00:43+00:00",
+   "last_check": "2026-12-23T09:00:41+00:00",
+   "last_success": "2026-12-23T09:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T09:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T07:00:43+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-21T01:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T23:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12833,17 +12833,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262785",
      "date": "",
      "first_seen": "2026-12-23T07:00:46+00:00"
+    },
+    "e7d00f46a7378f4d": {
+     "title": "2026년 행복모아(주) 제품개발 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262799",
+     "date": "",
+     "first_seen": "2026-12-23T09:00:46+00:00"
+    },
+    "467794b6da26ef03": {
+     "title": "SK스퀘어 IR 경력직 모집 공고",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262798",
+     "date": "",
+     "first_seen": "2026-12-23T09:00:46+00:00"
+    },
+    "186bcf0f00865543": {
+     "title": "SK스퀘어 경영기획 경력직 모집 공고",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262801",
+     "date": "",
+     "first_seen": "2026-12-23T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T07:00:46+00:00",
-   "last_success": "2026-12-23T07:00:46+00:00",
+   "last_check": "2026-12-23T09:00:46+00:00",
+   "last_success": "2026-12-23T09:00:46+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 182,
-   "fingerprint": "639ff11c6f4d805e",
+   "item_count": 184,
+   "fingerprint": "a5f32d7e15047229",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T09:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 184,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "2026년 행복모아(주) 제품개발 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262799",
+       "date": ""
+      },
+      {
+       "title": "SK스퀘어 IR 경력직 모집 공고",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262798",
+       "date": ""
+      },
+      {
+       "title": "SK스퀘어 경영기획 경력직 모집 공고",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262801",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-23T07:00:46+00:00",
      "status": "new",
@@ -13305,16 +13349,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-20T23:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13331,7 +13365,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-23T07:00:46+00:00"
+   "last_new_at": "2026-12-23T09:00:46+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15754,15 +15788,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T07:00:47+00:00",
-   "last_success": "2026-12-23T07:00:47+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-23T09:00:47+00:00",
+   "last_success": "2026-12-23T09:00:47+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 57,
-   "fingerprint": "05ff5cf48afbd1ef",
+   "item_count": 55,
+   "fingerprint": "5d85e52ca0ca0e77",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T09:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T07:00:47+00:00",
      "status": "new",
@@ -16076,26 +16120,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T23:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[기술직] 클린룸/드라이룸 시설관리",
-    "[기술직] 배터리 셀 제조 기술인력",
     "[계약직] 사무환경 운영 및 행정 지원",
     "[계약직] 교육행정지원 (장애인 제한경쟁)",
-    "[계약직] 북부하이테크센터 고객응대 및 수납"
+    "[계약직] 북부하이테크센터 고객응대 및 수납",
+    "[계약직] 대구하이테크센터 고객응대 및 수납",
+    "[계약직] 행정지원 (장애인 제한경쟁)"
    ],
    "health": {
     "issue": "",
@@ -16893,8 +16927,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T07:00:49+00:00",
-   "last_success": "2026-12-23T07:00:49+00:00",
+   "last_check": "2026-12-23T09:00:49+00:00",
+   "last_success": "2026-12-23T09:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16902,6 +16936,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T09:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T07:00:49+00:00",
      "status": "ok",
@@ -17191,16 +17235,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T23:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17264,6 +17298,33 @@
     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
     "date": "20270322",
     "found_at": "2026-12-23T07:00:51+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "2026년 행복모아(주) 제품개발 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262799",
+    "date": "",
+    "found_at": "2026-12-23T09:00:51+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK스퀘어 IR 경력직 모집 공고",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262798",
+    "date": "",
+    "found_at": "2026-12-23T09:00:51+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK스퀘어 경영기획 경력직 모집 공고",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262801",
+    "date": "",
+    "found_at": "2026-12-23T09:00:51+00:00"
    }
   ],
   "alerts": [],
@@ -17271,33 +17332,6 @@
   "last_sent": "2026-12-22T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] 산업가스 플랜트 전기·계장(E&I) 현장 시공관리(계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262464",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] 산업가스 플랜트 토목·건축·구조(CAS) 현장 시공관리(계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262467",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] 산업가스 플랜트 토목·건축·구조 설계 및 엔지니어링(계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262468",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21770,6 +21804,33 @@
    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
    "date": "20270322",
    "found_at": "2026-12-23T07:00:51+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "2026년 행복모아(주) 제품개발 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262799",
+   "date": "",
+   "found_at": "2026-12-23T09:00:51+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK스퀘어 IR 경력직 모집 공고",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262798",
+   "date": "",
+   "found_at": "2026-12-23T09:00:51+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK스퀘어 경영기획 경력직 모집 공고",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262801",
+   "date": "",
+   "found_at": "2026-12-23T09:00:51+00:00"
   }
  ]
 }

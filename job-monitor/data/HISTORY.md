@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-23 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-23 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 268 · 한화 124 · 현대자동차 83 · 삼성 21 · 한화오션 4
 
@@ -10,6 +10,9 @@ SK 268 · 한화 124 · 현대자동차 83 · 삼성 21 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [2026년 행복모아\(주\) 제품개발 모집](https://www.skcareers.com/Recruit/Detail/R262799) | — | 2026-12-23 18:00 |
+| SK | [SK스퀘어 IR 경력직 모집 공고](https://www.skcareers.com/Recruit/Detail/R262798) | — | 2026-12-23 18:00 |
+| SK | [SK스퀘어 경영기획 경력직 모집 공고](https://www.skcareers.com/Recruit/Detail/R262801) | — | 2026-12-23 18:00 |
 | SK | [Microsoft 365 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262785) | — | 2026-12-23 16:00 |
 | 현대자동차 | [사업장 보안 기획/운영 \(울산공장\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438) | 2027-03-22 | 2026-12-23 16:00 |
 | SK | [4대보험 업무 담당자](https://www.skcareers.com/Recruit/Detail/R262783) | — | 2026-12-23 12:00 |
@@ -502,9 +505,6 @@ SK 268 · 한화 124 · 현대자동차 83 · 삼성 21 · 한화오션 4
 | 삼성 | [삼성E\&A 경력사원 채용\(안전관리, 보건관리, 중장비 기술안전, 품질관리\)](https://www.samsungcareers.com/hr/?no=23427) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(첨단산업 설계, 시공, 공무\)](https://www.samsungcareers.com/hr/?no=23426) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(화공 사업관리, 연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23428) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
-| SK | [\[SK에어코어\] 산업가스 플랜트 전기·계장\(E\&I\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262464) | — | 2026-11-10 20:00 |
-| SK | [\[SK에어코어\] 산업가스 플랜트 토목·건축·구조\(CAS\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262467) | — | 2026-11-10 20:00 |
-| SK | [\[SK에어코어\] 산업가스 플랜트 토목·건축·구조 설계 및 엔지니어링\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262468) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 계장설계 및 엔지니어링](https://www.skcareers.com/Recruit/Detail/R262469) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 공정설계 및 엔지니어링](https://www.skcareers.com/Recruit/Detail/R262470) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 전기설계 및 엔지니어링](https://www.skcareers.com/Recruit/Detail/R262471) | — | 2026-11-10 20:00 |
