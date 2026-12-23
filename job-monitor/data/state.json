@@ -3034,15 +3034,25 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T01:00:38+00:00",
-   "last_success": "2026-12-23T01:00:38+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-23T03:00:44+00:00",
+   "last_success": "2026-12-23T03:00:44+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 40,
    "fingerprint": "29a2095a53673237",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T03:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 40,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T01:00:38+00:00",
      "status": "new",
@@ -3353,16 +3363,6 @@
      "new_count": 0,
      "item_count": 39,
      "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T17:00:40+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T01:00:40+00:00",
-   "last_success": "2026-12-23T01:00:40+00:00",
+   "last_check": "2026-12-23T03:00:45+00:00",
+   "last_success": "2026-12-23T03:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T03:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T01:00:40+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-20T19:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T17:03:07+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12821,17 +12821,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262794",
      "date": "",
      "first_seen": "2026-12-22T11:00:50+00:00"
+    },
+    "eb4e9be92c6eaf6a": {
+     "title": "4대보험 업무 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262783",
+     "date": "",
+     "first_seen": "2026-12-23T03:00:50+00:00"
     }
    },
-   "last_check": "2026-12-23T01:00:43+00:00",
-   "last_success": "2026-12-23T01:00:43+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-23T03:00:50+00:00",
+   "last_success": "2026-12-23T03:00:50+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 181,
-   "fingerprint": "6777bb03991d1f90",
+   "item_count": 182,
+   "fingerprint": "eff907911766c40a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T03:00:50+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 182,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "4대보험 업무 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262783",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-23T01:00:43+00:00",
      "status": "ok",
@@ -13281,16 +13303,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T17:03:12+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13307,7 +13319,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-22T11:00:50+00:00"
+   "last_new_at": "2026-12-23T03:00:50+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15724,15 +15736,25 @@
      "first_seen": "2026-12-21T09:03:28+00:00"
     }
    },
-   "last_check": "2026-12-23T01:00:44+00:00",
-   "last_success": "2026-12-23T01:00:44+00:00",
+   "last_check": "2026-12-23T03:00:51+00:00",
+   "last_success": "2026-12-23T03:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 56,
-   "fingerprint": "f83941611a728ebf",
+   "fingerprint": "0503324f5a501a00",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T03:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 56,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T01:00:44+00:00",
      "status": "ok",
@@ -16033,16 +16055,6 @@
     },
     {
      "at": "2026-12-20T19:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T17:03:13+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16857,8 +16869,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T01:00:46+00:00",
-   "last_success": "2026-12-23T01:00:46+00:00",
+   "last_check": "2026-12-23T03:00:54+00:00",
+   "last_success": "2026-12-23T03:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16866,6 +16878,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T03:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T01:00:46+00:00",
      "status": "ok",
@@ -17155,16 +17177,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T17:03:15+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17201,6 +17213,15 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
     "date": "2027.01.04 15:00",
     "found_at": "2026-12-23T01:00:48+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "4대보험 업무 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262783",
+    "date": "",
+    "found_at": "2026-12-23T03:00:55+00:00"
    }
   ],
   "alerts": [],
@@ -17208,15 +17229,6 @@
   "last_sent": "2026-12-22T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] 프로젝트 관리 (계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262460",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21707,6 +21719,15 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
    "date": "2027.01.04 15:00",
    "found_at": "2026-12-23T01:00:48+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "4대보험 업무 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262783",
+   "date": "",
+   "found_at": "2026-12-23T03:00:55+00:00"
   }
  ]
 }
