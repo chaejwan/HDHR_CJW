@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-23 14:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-23 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 269 · 한화 124 · 현대자동차 82 · 삼성 21 · 한화오션 4
+SK 268 · 한화 124 · 현대자동차 83 · 삼성 21 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Microsoft 365 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262785) | — | 2026-12-23 16:00 |
+| 현대자동차 | [사업장 보안 기획/운영 \(울산공장\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438) | 2027-03-22 | 2026-12-23 16:00 |
 | SK | [4대보험 업무 담당자](https://www.skcareers.com/Recruit/Detail/R262783) | — | 2026-12-23 12:00 |
 | 한화 | [TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용\(대리급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686) | 2026-12-28 23:59 | 2026-12-23 10:00 |
 | 한화 | [\[한화투자증권\] 연금기획팀 퇴직연금 RK 및 운영 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307) | 2027-01-04 15:00 | 2026-12-23 10:00 |
@@ -500,8 +502,6 @@ SK 269 · 한화 124 · 현대자동차 82 · 삼성 21 · 한화오션 4
 | 삼성 | [삼성E\&A 경력사원 채용\(안전관리, 보건관리, 중장비 기술안전, 품질관리\)](https://www.samsungcareers.com/hr/?no=23427) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(첨단산업 설계, 시공, 공무\)](https://www.samsungcareers.com/hr/?no=23426) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(화공 사업관리, 연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23428) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
-| SK | [\[SK에어코어\] C3 PJT 전기/계장 엔지니어](https://www.skcareers.com/Recruit/Detail/R262461) | — | 2026-11-10 20:00 |
-| SK | [\[SK에어코어\] 산업가스 플랜트 기계설비 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262463) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 전기·계장\(E\&I\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262464) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 토목·건축·구조\(CAS\) 현장 시공관리\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262467) | — | 2026-11-10 20:00 |
 | SK | [\[SK에어코어\] 산업가스 플랜트 토목·건축·구조 설계 및 엔지니어링\(계약직\)](https://www.skcareers.com/Recruit/Detail/R262468) | — | 2026-11-10 20:00 |

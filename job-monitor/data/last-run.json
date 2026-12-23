@@ -1,20 +1,20 @@
 {
- "at": "2026-12-23T05:00:56+00:00",
+ "at": "2026-12-23T07:00:51+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 3건 · 점검 0건). 12-24 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 0건). 12-24 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 3,
+  "items": 5,
   "alerts": 0,
   "since": "2026-12-23T01:00:48+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51252074656",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51271439879",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,24 +45,36 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 181,
+   "status": "new",
+   "item_count": 182,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "Microsoft 365 분야 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262785",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "ok",
-   "item_count": 56,
+   "status": "new",
+   "item_count": 57,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "사업장 보안 기획/운영 (울산공장)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
+     "date": "20270322"
+    }
+   ]
   },
   {
    "site_id": "samsungcareers-com-hr",

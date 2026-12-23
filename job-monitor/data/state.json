@@ -3034,8 +3034,8 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T05:00:42+00:00",
-   "last_success": "2026-12-23T05:00:42+00:00",
+   "last_check": "2026-12-23T07:00:41+00:00",
+   "last_success": "2026-12-23T07:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3043,6 +3043,16 @@
    "fingerprint": "29a2095a53673237",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T07:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 40,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T05:00:42+00:00",
      "status": "ok",
@@ -3348,16 +3358,6 @@
     },
     {
      "at": "2026-12-20T23:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T21:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T05:00:42+00:00",
-   "last_success": "2026-12-23T05:00:42+00:00",
+   "last_check": "2026-12-23T07:00:43+00:00",
+   "last_success": "2026-12-23T07:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "c5613e2a78451dd3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T07:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T05:00:42+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-20T23:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-20T21:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12827,17 +12827,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262783",
      "date": "",
      "first_seen": "2026-12-23T03:00:50+00:00"
+    },
+    "8e0c2c7947ef286c": {
+     "title": "Microsoft 365 분야 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262785",
+     "date": "",
+     "first_seen": "2026-12-23T07:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T05:00:53+00:00",
-   "last_success": "2026-12-23T05:00:53+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-23T07:00:46+00:00",
+   "last_success": "2026-12-23T07:00:46+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 181,
-   "fingerprint": "f70c9f230d67e4b7",
+   "item_count": 182,
+   "fingerprint": "639ff11c6f4d805e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T07:00:46+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 182,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Microsoft 365 분야 전문가 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262785",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-23T05:00:53+00:00",
      "status": "ok",
@@ -13293,16 +13315,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T21:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 163,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13319,7 +13331,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-23T03:00:50+00:00"
+   "last_new_at": "2026-12-23T07:00:46+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15734,17 +15746,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
      "date": "20261229",
      "first_seen": "2026-12-21T09:03:28+00:00"
+    },
+    "50d4f6230b7ac539": {
+     "title": "사업장 보안 기획/운영 (울산공장)",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
+     "date": "20270322",
+     "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T05:00:54+00:00",
-   "last_success": "2026-12-23T05:00:54+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-23T07:00:47+00:00",
+   "last_success": "2026-12-23T07:00:47+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 56,
-   "fingerprint": "1845fb9900cb6af5",
+   "item_count": 57,
+   "fingerprint": "05ff5cf48afbd1ef",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T07:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 57,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "사업장 보안 기획/운영 (울산공장)",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
+       "date": "20270322"
+      }
+     ]
+    },
     {
      "at": "2026-12-23T05:00:54+00:00",
      "status": "ok",
@@ -16052,16 +16086,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T21:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16078,7 +16102,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-21T09:03:28+00:00"
+   "last_new_at": "2026-12-23T07:00:47+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16869,8 +16893,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T05:00:55+00:00",
-   "last_success": "2026-12-23T05:00:55+00:00",
+   "last_check": "2026-12-23T07:00:49+00:00",
+   "last_success": "2026-12-23T07:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16878,6 +16902,16 @@
    "fingerprint": "693c349eb49d09ce",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T07:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T05:00:55+00:00",
      "status": "ok",
@@ -17167,16 +17201,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-20T21:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17222,6 +17246,24 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262783",
     "date": "",
     "found_at": "2026-12-23T03:00:55+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Microsoft 365 분야 전문가 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262785",
+    "date": "",
+    "found_at": "2026-12-23T07:00:51+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "사업장 보안 기획/운영 (울산공장)",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
+    "date": "20270322",
+    "found_at": "2026-12-23T07:00:51+00:00"
    }
   ],
   "alerts": [],
@@ -17229,24 +17271,6 @@
   "last_sent": "2026-12-22T23:00:56+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] C3 PJT 전기/계장 엔지니어",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262461",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "[SK에어코어] 산업가스 플랜트 기계설비 현장 시공관리(계약직)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262463",
-   "date": "",
-   "found_at": "2026-11-10T11:00:52+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21728,6 +21752,24 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262783",
    "date": "",
    "found_at": "2026-12-23T03:00:55+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Microsoft 365 분야 전문가 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262785",
+   "date": "",
+   "found_at": "2026-12-23T07:00:51+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "사업장 보안 기획/운영 (울산공장)",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
+   "date": "20270322",
+   "found_at": "2026-12-23T07:00:51+00:00"
   }
  ]
 }
