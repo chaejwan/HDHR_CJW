@@ -3034,8 +3034,8 @@
      "first_seen": "2026-12-23T01:00:38+00:00"
     }
    },
-   "last_check": "2026-12-23T17:00:49+00:00",
-   "last_success": "2026-12-23T17:00:49+00:00",
+   "last_check": "2026-12-23T19:00:44+00:00",
+   "last_success": "2026-12-23T19:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3043,6 +3043,16 @@
    "fingerprint": "4b38ae3b815ed5f0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T19:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 39,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T17:00:49+00:00",
      "status": "ok",
@@ -3353,16 +3363,6 @@
      "new_count": 0,
      "item_count": 38,
      "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T09:01:00+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7592,8 +7592,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T17:00:50+00:00",
-   "last_success": "2026-12-23T17:00:50+00:00",
+   "last_check": "2026-12-23T19:00:45+00:00",
+   "last_success": "2026-12-23T19:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7601,6 +7601,16 @@
    "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T19:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T17:00:50+00:00",
      "status": "ok",
@@ -7883,16 +7893,6 @@
     },
     {
      "at": "2026-12-21T11:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T09:03:26+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12853,8 +12853,8 @@
      "first_seen": "2026-12-23T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-23T17:00:55+00:00",
-   "last_success": "2026-12-23T17:00:55+00:00",
+   "last_check": "2026-12-23T19:00:51+00:00",
+   "last_success": "2026-12-23T19:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12862,6 +12862,16 @@
    "fingerprint": "054c52fe13f6c580",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T19:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 180,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T17:00:55+00:00",
      "status": "ok",
@@ -13267,42 +13277,6 @@
       {
        "title": "POI 및 주소 데이터 담당자",
        "url": "https://www.skcareers.com/Recruit/Detail/R262774",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-21T09:03:28+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 5,
-     "item_count": 174,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "통계 및 사무지원 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262765",
-       "date": ""
-      },
-      {
-       "title": "정산 및 통계업무 지원 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262767",
-       "date": ""
-      },
-      {
-       "title": "정산 및 사무행정 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262768",
-       "date": ""
-      },
-      {
-       "title": "유통 제도 운영 및 정산 지원 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262769",
-       "date": ""
-      },
-      {
-       "title": "광고 및 커머스 정산 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262772",
        "date": ""
       }
      ]
@@ -15745,8 +15719,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-23T17:00:56+00:00",
-   "last_success": "2026-12-23T17:00:56+00:00",
+   "last_check": "2026-12-23T19:00:53+00:00",
+   "last_success": "2026-12-23T19:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15754,6 +15728,16 @@
    "fingerprint": "c8c88d223ad2c3f6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T19:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T17:00:56+00:00",
      "status": "ok",
@@ -16049,22 +16033,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T09:03:28+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 59,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=311",
-       "date": "20261229"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -16872,8 +16840,8 @@
      "first_seen": "2026-12-18T01:00:41+00:00"
     }
    },
-   "last_check": "2026-12-23T17:00:58+00:00",
-   "last_success": "2026-12-23T17:00:58+00:00",
+   "last_check": "2026-12-23T19:00:55+00:00",
+   "last_success": "2026-12-23T19:00:55+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16881,6 +16849,16 @@
    "fingerprint": "f77490847d3c4ea8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-23T19:00:55+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-23T17:00:58+00:00",
      "status": "ok",
@@ -17163,16 +17141,6 @@
     },
     {
      "at": "2026-12-21T11:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T09:03:29+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
