@@ -3052,8 +3052,8 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-24T21:00:51+00:00",
-   "last_success": "2026-12-24T21:00:51+00:00",
+   "last_check": "2026-12-24T23:00:42+00:00",
+   "last_success": "2026-12-24T23:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3061,6 +3061,16 @@
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T23:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T21:00:51+00:00",
      "status": "ok",
@@ -3376,16 +3386,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-22T11:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 39,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -7615,8 +7615,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-24T21:00:52+00:00",
-   "last_success": "2026-12-24T21:00:52+00:00",
+   "last_check": "2026-12-24T23:00:43+00:00",
+   "last_success": "2026-12-24T23:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7624,6 +7624,16 @@
    "fingerprint": "9b6d3741d1c1d81c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T23:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T21:00:52+00:00",
      "status": "ok",
@@ -7906,16 +7916,6 @@
     },
     {
      "at": "2026-12-22T13:03:22+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-22T11:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12954,8 +12954,8 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-24T21:00:53+00:00",
-   "last_success": "2026-12-24T21:00:53+00:00",
+   "last_check": "2026-12-24T23:00:48+00:00",
+   "last_success": "2026-12-24T23:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12963,6 +12963,16 @@
    "fingerprint": "1a36041437b03b1c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T23:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 190,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T21:00:53+00:00",
      "status": "ok",
@@ -13349,27 +13359,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-22T11:00:50+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 182,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Recruiting Coordinator (6개월 계약)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262795",
-       "date": ""
-      },
-      {
-       "title": "[엔솔브] 태양광 발전사업 운영관리(O&M) 경력 구성원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262794",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15809,8 +15798,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-24T21:00:54+00:00",
-   "last_success": "2026-12-24T21:00:54+00:00",
+   "last_check": "2026-12-24T23:00:49+00:00",
+   "last_success": "2026-12-24T23:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15818,6 +15807,16 @@
    "fingerprint": "b999eebc14c26473",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T23:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T21:00:54+00:00",
      "status": "ok",
@@ -16106,16 +16105,6 @@
     },
     {
      "at": "2026-12-22T13:03:25+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 56,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-22T11:00:51+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16936,8 +16925,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-24T21:00:55+00:00",
-   "last_success": "2026-12-24T21:00:55+00:00",
+   "last_check": "2026-12-24T23:00:51+00:00",
+   "last_success": "2026-12-24T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16945,6 +16934,16 @@
    "fingerprint": "78323a12fe1e22ff",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T21:00:55+00:00",
      "status": "ok",
@@ -17240,16 +17239,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-22T11:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17268,164 +17257,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "samsungcareers-com-hr",
-    "site_name": "삼성",
-    "site_link": "https://www.samsungcareers.com/hr/",
-    "title": "삼성중공업 프로젝트계약직 경력사원 채용(하이테크 공정, 설계, 지원)",
-    "url": "https://www.samsungcareers.com/hr/?no=23712",
-    "date": "2026.12.24 ~ 2027.01.13",
-    "found_at": "2026-12-24T01:00:47+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20323",
-    "date": "2027.01.04 15:00",
-    "found_at": "2026-12-24T03:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20322",
-    "date": "2027.01.04 15:00",
-    "found_at": "2026-12-24T03:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[경력] SK바이오텍 생산엔지니어 경력사원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262803",
-    "date": "",
-    "found_at": "2026-12-24T03:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[신입] SK바이오텍 생산엔지니어 신입사원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262804",
-    "date": "",
-    "found_at": "2026-12-24T03:00:51+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[경력] SK바이오텍 자동화 엔지니어 경력사원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262808",
-    "date": "",
-    "found_at": "2026-12-24T03:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
-    "date": "2027.01.04 09:00",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262809",
-    "date": "",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 제조관리 약사 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262813",
-    "date": "",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 개발전략 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262814",
-    "date": "",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 Global BD 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262815",
-    "date": "",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 기업문화실 인사운영원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262796",
-    "date": "",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 기업문화실 채용운영원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262806",
-    "date": "",
-    "found_at": "2026-12-24T05:01:09+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "QA Operation 경력사원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262817",
-    "date": "",
-    "found_at": "2026-12-24T07:00:52+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262713",
-    "date": "",
-    "found_at": "2026-12-24T09:03:26+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 관리회계 경력 구성원 모집",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262820",
-    "date": "",
-    "found_at": "2026-12-24T09:03:26+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK온 기업문화실 교육운영원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262805",
-    "date": "",
-    "found_at": "2026-12-24T09:03:26+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-24T01:00:47+00:00",
-  "last_sent": "2026-12-23T23:00:59+00:00"
+  "since": "",
+  "last_sent": "2026-12-24T23:00:54+00:00"
  },
  "archive": [
   {
