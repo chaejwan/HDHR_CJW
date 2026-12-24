@@ -3044,17 +3044,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20322",
      "date": "2027.01.04 15:00",
      "first_seen": "2026-12-24T03:00:40+00:00"
+    },
+    "bdd427cc7d83c35d": {
+     "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
+     "date": "2027.01.04 09:00",
+     "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-24T03:00:40+00:00",
-   "last_success": "2026-12-24T03:00:40+00:00",
+   "last_check": "2026-12-24T05:00:44+00:00",
+   "last_success": "2026-12-24T05:00:44+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 41,
-   "fingerprint": "6b218718e40a91e7",
+   "item_count": 42,
+   "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T05:00:44+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
+       "date": "2027.01.04 09:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-24T03:00:40+00:00",
      "status": "new",
@@ -3378,16 +3400,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T19:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 37,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3404,7 +3416,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-24T03:00:40+00:00"
+   "last_new_at": "2026-12-24T05:00:44+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7615,8 +7627,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-24T03:00:41+00:00",
-   "last_success": "2026-12-24T03:00:41+00:00",
+   "last_check": "2026-12-24T05:00:45+00:00",
+   "last_success": "2026-12-24T05:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7624,6 +7636,16 @@
    "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T05:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T03:00:41+00:00",
      "status": "ok",
@@ -7906,16 +7928,6 @@
     },
     {
      "at": "2026-12-21T21:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T19:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12892,17 +12904,94 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262808",
      "date": "",
      "first_seen": "2026-12-24T03:00:46+00:00"
+    },
+    "9a8462c0566c7dd4": {
+     "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262809",
+     "date": "",
+     "first_seen": "2026-12-24T05:01:04+00:00"
+    },
+    "cae8024c0578bd78": {
+     "title": "SK플라즈마 제조관리 약사 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262813",
+     "date": "",
+     "first_seen": "2026-12-24T05:01:04+00:00"
+    },
+    "029f11f4ca92e58c": {
+     "title": "SK플라즈마 개발전략 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262814",
+     "date": "",
+     "first_seen": "2026-12-24T05:01:04+00:00"
+    },
+    "dee2749b2ffc5f1e": {
+     "title": "SK플라즈마 Global BD 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262815",
+     "date": "",
+     "first_seen": "2026-12-24T05:01:04+00:00"
+    },
+    "31ca78dde1f17eaf": {
+     "title": "SK온 기업문화실 인사운영원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262796",
+     "date": "",
+     "first_seen": "2026-12-24T05:01:04+00:00"
+    },
+    "ccb492f74dbf23f8": {
+     "title": "SK온 기업문화실 채용운영원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262806",
+     "date": "",
+     "first_seen": "2026-12-24T05:01:04+00:00"
     }
    },
-   "last_check": "2026-12-24T03:00:46+00:00",
-   "last_success": "2026-12-24T03:00:46+00:00",
+   "last_check": "2026-12-24T05:01:04+00:00",
+   "last_success": "2026-12-24T05:01:04+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 183,
-   "fingerprint": "8a342292204af2a9",
+   "item_count": 189,
+   "fingerprint": "b29a86c9b534cb13",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T05:01:04+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 6,
+     "item_count": 189,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262809",
+       "date": ""
+      },
+      {
+       "title": "SK플라즈마 제조관리 약사 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262813",
+       "date": ""
+      },
+      {
+       "title": "SK플라즈마 개발전략 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262814",
+       "date": ""
+      },
+      {
+       "title": "SK플라즈마 Global BD 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262815",
+       "date": ""
+      },
+      {
+       "title": "SK온 기업문화실 인사운영원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262796",
+       "date": ""
+      },
+      {
+       "title": "SK온 기업문화실 채용운영원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262806",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-24T03:00:46+00:00",
      "status": "new",
@@ -13315,16 +13404,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T19:01:07+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 168,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13341,7 +13420,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-24T03:00:46+00:00"
+   "last_new_at": "2026-12-24T05:01:04+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15764,15 +15843,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-24T03:00:47+00:00",
-   "last_success": "2026-12-24T03:00:47+00:00",
+   "last_check": "2026-12-24T05:01:05+00:00",
+   "last_success": "2026-12-24T05:01:05+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "fffbd998c097ca3a",
+   "fingerprint": "b587ce3cece45ca5",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T05:01:05+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T03:00:47+00:00",
      "status": "ok",
@@ -16061,16 +16150,6 @@
     },
     {
      "at": "2026-12-21T21:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 54,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T19:01:09+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16891,8 +16970,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-24T03:00:49+00:00",
-   "last_success": "2026-12-24T03:00:49+00:00",
+   "last_check": "2026-12-24T05:01:07+00:00",
+   "last_success": "2026-12-24T05:01:07+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16900,6 +16979,16 @@
    "fingerprint": "633a60b2f2dfc40f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T05:01:07+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T03:00:49+00:00",
      "status": "ok",
@@ -17195,16 +17284,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T19:01:11+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17278,6 +17357,69 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262808",
     "date": "",
     "found_at": "2026-12-24T03:00:51+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
+    "date": "2027.01.04 09:00",
+    "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262809",
+    "date": "",
+    "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 제조관리 약사 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262813",
+    "date": "",
+    "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 개발전략 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262814",
+    "date": "",
+    "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 Global BD 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262815",
+    "date": "",
+    "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 기업문화실 인사운영원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262796",
+    "date": "",
+    "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 기업문화실 채용운영원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262806",
+    "date": "",
+    "found_at": "2026-12-24T05:01:09+00:00"
    }
   ],
   "alerts": [],
@@ -17285,69 +17427,6 @@
   "last_sent": "2026-12-23T23:00:59+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 환경/화학물질 관리자 경력 구성원 모집",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262474",
-   "date": "",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "SK플라즈마 안전관리 경력사원 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262475",
-   "date": "",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "AI Platform Ops Lead 구성원 영입",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262476",
-   "date": "",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[아르바이트] 연말정산 및 퇴직자 정산 사무보조 (울산공장)",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=&recuType=&recuCls=0",
-   "date": "20261125",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성전자 DX부문 경력사원 채용(Visual Display, Digital Appliances, 생산기술연구소, Global CS센터, Global EHS실, 한국총괄)",
-   "url": "https://www.samsungcareers.com/hr/?no=23440",
-   "date": "2026.11.11 ~ 2026.11.23",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성E&A 경력사원 채용(안전관리, 보건관리, 중장비 기술안전, 품질관리)",
-   "url": "https://www.samsungcareers.com/hr/?no=23427",
-   "date": "2026.11.11 ~ 2026.11.24",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성E&A 경력사원 채용(첨단산업 설계, 시공, 공무)",
-   "url": "https://www.samsungcareers.com/hr/?no=23426",
-   "date": "2026.11.11 ~ 2026.11.24",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
   {
    "site_id": "samsungcareers-com-hr",
    "site_name": "삼성",
@@ -21784,6 +21863,69 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262808",
    "date": "",
    "found_at": "2026-12-24T03:00:51+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
+   "date": "2027.01.04 09:00",
+   "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262809",
+   "date": "",
+   "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 제조관리 약사 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262813",
+   "date": "",
+   "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 개발전략 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262814",
+   "date": "",
+   "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 Global BD 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262815",
+   "date": "",
+   "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 기업문화실 인사운영원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262796",
+   "date": "",
+   "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 기업문화실 채용운영원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262806",
+   "date": "",
+   "found_at": "2026-12-24T05:01:09+00:00"
   }
  ]
 }
