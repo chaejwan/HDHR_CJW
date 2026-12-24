@@ -3052,15 +3052,25 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-24T07:00:43+00:00",
+   "last_check": "2026-12-24T09:00:56+00:00",
    "last_success": "2026-12-24T07:00:43+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 42,
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T09:00:56+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T07:00:43+00:00",
      "status": "ok",
@@ -3390,20 +3400,10 @@
      "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T23:00:58+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 37,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
     "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
@@ -7627,8 +7627,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-24T07:00:44+00:00",
-   "last_success": "2026-12-24T07:00:44+00:00",
+   "last_check": "2026-12-24T09:03:22+00:00",
+   "last_success": "2026-12-24T09:03:22+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7636,6 +7636,16 @@
    "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T09:03:22+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T07:00:44+00:00",
      "status": "ok",
@@ -7918,16 +7928,6 @@
     },
     {
      "at": "2026-12-22T01:03:28+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T23:00:59+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12946,17 +12946,61 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262817",
      "date": "",
      "first_seen": "2026-12-24T07:00:47+00:00"
+    },
+    "10d3e7d5b4d471a5": {
+     "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262713",
+     "date": "",
+     "first_seen": "2026-12-24T09:03:23+00:00"
+    },
+    "b9a1b16c402ce89d": {
+     "title": "SK플라즈마 관리회계 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262820",
+     "date": "",
+     "first_seen": "2026-12-24T09:03:23+00:00"
+    },
+    "1d41d987eb6ba23b": {
+     "title": "SK온 기업문화실 교육운영원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262805",
+     "date": "",
+     "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-24T07:00:47+00:00",
-   "last_success": "2026-12-24T07:00:47+00:00",
+   "last_check": "2026-12-24T09:03:23+00:00",
+   "last_success": "2026-12-24T09:03:23+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 189,
-   "fingerprint": "5b9df02a13a3270e",
+   "item_count": 191,
+   "fingerprint": "e62a8e0fddf898c1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T09:03:23+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 3,
+     "item_count": 191,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262713",
+       "date": ""
+      },
+      {
+       "title": "SK플라즈마 관리회계 경력 구성원 모집",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262820",
+       "date": ""
+      },
+      {
+       "title": "SK온 기업문화실 교육운영원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262805",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-24T07:00:47+00:00",
      "status": "new",
@@ -13406,16 +13450,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-21T23:01:01+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 168,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13432,7 +13466,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-24T07:00:47+00:00"
+   "last_new_at": "2026-12-24T09:03:23+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15855,15 +15889,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-24T07:00:48+00:00",
-   "last_success": "2026-12-24T07:00:48+00:00",
+   "last_check": "2026-12-24T09:03:24+00:00",
+   "last_success": "2026-12-24T09:03:24+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "81f154e1e6e36cac",
+   "fingerprint": "0adb513662ccaab0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T09:03:24+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T07:00:48+00:00",
      "status": "ok",
@@ -16152,16 +16196,6 @@
     },
     {
      "at": "2026-12-22T01:03:31+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 54,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T23:01:02+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16982,15 +17016,25 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-24T07:00:50+00:00",
-   "last_success": "2026-12-24T07:00:50+00:00",
+   "last_check": "2026-12-24T09:03:25+00:00",
+   "last_success": "2026-12-24T09:03:25+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 4,
-   "fingerprint": "633a60b2f2dfc40f",
+   "item_count": 3,
+   "fingerprint": "6f74266544e11fbd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T09:03:25+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T07:00:50+00:00",
      "status": "ok",
@@ -17286,16 +17330,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T23:01:04+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17303,8 +17337,7 @@
    "sample_titles": [
     "삼성중공업 프로젝트계약직 경력사원 채용(하이테크 공정, 설계, 지원)",
     "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
-    "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
-    "삼성전기 경력사원 채용(패키지 구매 부문)"
+    "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)"
    ],
    "health": {
     "issue": "",
@@ -17441,6 +17474,33 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262817",
     "date": "",
     "found_at": "2026-12-24T07:00:52+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262713",
+    "date": "",
+    "found_at": "2026-12-24T09:03:26+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 관리회계 경력 구성원 모집",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262820",
+    "date": "",
+    "found_at": "2026-12-24T09:03:26+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK온 기업문화실 교육운영원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262805",
+    "date": "",
+    "found_at": "2026-12-24T09:03:26+00:00"
    }
   ],
   "alerts": [],
@@ -17448,33 +17508,6 @@
   "last_sent": "2026-12-23T23:00:59+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "충방전기 사업기획/관리 (8년이상)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262479",
-   "date": "",
-   "found_at": "2026-11-11T02:51:24+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "충방전기 I&C 및 CS담당 (5년이상)",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262478",
-   "date": "",
-   "found_at": "2026-11-11T02:51:24+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[판교R&D센터] 연구소 Utility 설비 운영 및 장비 Hook-up 담당 경력직 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20156",
-   "date": "2026.11.25 23:59",
-   "found_at": "2026-11-11T05:00:46+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21947,6 +21980,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262817",
    "date": "",
    "found_at": "2026-12-24T07:00:52+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262713",
+   "date": "",
+   "found_at": "2026-12-24T09:03:26+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 관리회계 경력 구성원 모집",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262820",
+   "date": "",
+   "found_at": "2026-12-24T09:03:26+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK온 기업문화실 교육운영원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262805",
+   "date": "",
+   "found_at": "2026-12-24T09:03:26+00:00"
   }
  ]
 }

@@ -1,31 +1,31 @@
 {
- "at": "2026-12-24T07:00:52+00:00",
+ "at": "2026-12-24T09:03:26+00:00",
  "checked": 5,
- "new_total": 1,
+ "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 14건 · 점검 0건). 12-25 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 17건 · 점검 0건). 12-25 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 14,
+  "items": 17,
   "alerts": 0,
   "since": "2026-12-24T01:00:47+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51531736753",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51550919875",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 42,
-   "method": "json",
+   "status": "error",
+   "item_count": 0,
+   "method": "",
    "note": "",
-   "error": "",
+   "error": "응답 시간 초과 (45초) (3회 시도)",
    "new_items": []
   },
   {
@@ -46,14 +46,24 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 189,
+   "item_count": 191,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "QA Operation 경력사원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262817",
+     "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262713",
+     "date": ""
+    },
+    {
+     "title": "SK플라즈마 관리회계 경력 구성원 모집",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262820",
+     "date": ""
+    },
+    {
+     "title": "SK온 기업문화실 교육운영원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262805",
      "date": ""
     }
    ]
@@ -76,7 +86,7 @@
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
    "status": "ok",
-   "item_count": 4,
+   "item_count": 3,
    "method": "pattern",
    "note": "",
    "error": "",

@@ -2,14 +2,17 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-24 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-24 18:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 270 · 한화 126 · 현대자동차 82 · 삼성 18 · 한화오션 4
+SK 271 · 한화 125 · 현대자동차 82 · 삼성 18 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[SK오션플랜트\] 플랜트 PM 구성원 모집\(경력\)](https://www.skcareers.com/Recruit/Detail/R262713) | — | 2026-12-24 18:03 |
+| SK | [SK플라즈마 관리회계 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262820) | — | 2026-12-24 18:03 |
+| SK | [SK온 기업문화실 교육운영원 채용](https://www.skcareers.com/Recruit/Detail/R262805) | — | 2026-12-24 18:03 |
 | SK | [QA Operation 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262817) | — | 2026-12-24 16:00 |
 | 한화 | [\[한화에어로스페이스\] LS사업부 현장 전문계약직 사원 채용공고](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212) | 2027-01-04 09:00 | 2026-12-24 14:01 |
 | SK | [에이닷 영상 검색 추천 서비스 운영 담당자](https://www.skcareers.com/Recruit/Detail/R262809) | — | 2026-12-24 14:01 |
@@ -503,10 +506,7 @@ SK 270 · 한화 126 · 현대자동차 82 · 삼성 18 · 한화오션 4
 | 한화 | [\[한화투자증권\] AI팀\_AI프로덕트 개발 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20161) | 2026-11-18 15:00 | 2026-11-11 16:00 |
 | 한화 | [\[한화투자증권\] AI팀\_AI서비스 기획 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20160) | 2026-11-18 15:00 | 2026-11-11 16:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(울산\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20158) | 2026-11-25 15:00 | 2026-11-11 16:00 |
-| 한화 | [\[판교R\&D센터\] 연구소 Utility 설비 운영 및 장비 Hook-up 담당 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20156) | 2026-11-25 23:59 | 2026-11-11 14:00 |
 | 한화 | [\[한화에어로스페이스\] 지원실 정보보호팀 해외사업 정보보호 담당자 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20154) | 2026-11-26 23:30 | 2026-11-11 14:00 |
 | 한화 | [그룹 HR 시스템 운영 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20153) | 2026-11-29 23:59 | 2026-11-11 14:00 |
 | SK | [리더십교육 운영 및 사무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262480) | — | 2026-11-11 14:00 |
 | SK | [AI Platform Operation 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262476) | — | 2026-11-11 14:00 |
-| SK | [충방전기 사업기획/관리 \(8년이상\)](https://www.skcareers.com/Recruit/Detail/R262479) | — | 2026-11-11 11:51 |
-| SK | [충방전기 I\&C 및 CS담당 \(5년이상\)](https://www.skcareers.com/Recruit/Detail/R262478) | — | 2026-11-11 11:51 |
