@@ -1,7 +1,7 @@
 {
- "at": "2026-12-24T09:03:26+00:00",
+ "at": "2026-12-24T11:00:51+00:00",
  "checked": 5,
- "new_total": 3,
+ "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
@@ -14,18 +14,18 @@
   "since": "2026-12-24T01:00:47+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51550919875",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51570895797",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "error",
-   "item_count": 0,
-   "method": "",
+   "status": "ok",
+   "item_count": 42,
+   "method": "json",
    "note": "",
-   "error": "응답 시간 초과 (45초) (3회 시도)",
+   "error": "",
    "new_items": []
   },
   {
@@ -45,28 +45,12 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "new",
+   "status": "ok",
    "item_count": 191,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262713",
-     "date": ""
-    },
-    {
-     "title": "SK플라즈마 관리회계 경력 구성원 모집",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262820",
-     "date": ""
-    },
-    {
-     "title": "SK온 기업문화실 교육운영원 채용",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262805",
-     "date": ""
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",

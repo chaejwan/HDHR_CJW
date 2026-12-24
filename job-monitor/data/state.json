@@ -3052,15 +3052,25 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-24T09:00:56+00:00",
-   "last_success": "2026-12-24T07:00:43+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-24T11:00:42+00:00",
+   "last_success": "2026-12-24T11:00:42+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 42,
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T11:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T09:00:56+00:00",
      "status": "error",
@@ -3390,20 +3400,10 @@
        "date": "2027.01.03 23:59"
       }
      ]
-    },
-    {
-     "at": "2026-12-22T01:01:02+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(경기)",
     "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
@@ -7627,8 +7627,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-24T09:03:22+00:00",
-   "last_success": "2026-12-24T09:03:22+00:00",
+   "last_check": "2026-12-24T11:00:44+00:00",
+   "last_success": "2026-12-24T11:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7636,6 +7636,16 @@
    "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T11:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T09:03:22+00:00",
      "status": "ok",
@@ -7918,16 +7928,6 @@
     },
     {
      "at": "2026-12-22T03:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-22T01:03:28+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12966,15 +12966,25 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-24T09:03:23+00:00",
-   "last_success": "2026-12-24T09:03:23+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-24T11:00:46+00:00",
+   "last_success": "2026-12-24T11:00:46+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 191,
    "fingerprint": "e62a8e0fddf898c1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T11:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 191,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T09:03:23+00:00",
      "status": "new",
@@ -13414,42 +13424,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-22T01:03:30+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 5,
-     "item_count": 173,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "급여 및 복리후생 담당자 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262773",
-       "date": ""
-      },
-      {
-       "title": "채용 및 인사운영 담당자 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262775",
-       "date": ""
-      },
-      {
-       "title": "미국 변호사 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262779",
-       "date": ""
-      },
-      {
-       "title": "국내 변호사 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262780",
-       "date": ""
-      },
-      {
-       "title": "SAP CO Module 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262776",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15889,8 +15863,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-24T09:03:24+00:00",
-   "last_success": "2026-12-24T09:03:24+00:00",
+   "last_check": "2026-12-24T11:00:47+00:00",
+   "last_success": "2026-12-24T11:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15898,6 +15872,16 @@
    "fingerprint": "0adb513662ccaab0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T11:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T09:03:24+00:00",
      "status": "ok",
@@ -16186,16 +16170,6 @@
     },
     {
      "at": "2026-12-22T03:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 54,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-22T01:03:31+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -17016,8 +16990,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-24T09:03:25+00:00",
-   "last_success": "2026-12-24T09:03:25+00:00",
+   "last_check": "2026-12-24T11:00:50+00:00",
+   "last_success": "2026-12-24T11:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -17025,6 +16999,16 @@
    "fingerprint": "6f74266544e11fbd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T11:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T09:03:25+00:00",
      "status": "ok",
@@ -17313,16 +17297,6 @@
     },
     {
      "at": "2026-12-22T03:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-22T01:03:31+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
