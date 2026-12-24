@@ -1,20 +1,20 @@
 {
- "at": "2026-12-23T23:00:57+00:00",
+ "at": "2026-12-24T01:00:47+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 1,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 1건 · 점검 0건). 12-25 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 1,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-24T01:00:47+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51458955092",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51478300717",
  "results": [
   {
    "site_id": "hanwhain",
@@ -69,12 +69,18 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 3,
+   "status": "new",
+   "item_count": 4,
    "method": "pattern",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "삼성중공업 프로젝트계약직 경력사원 채용(하이테크 공정, 설계, 지원)",
+     "url": "https://www.samsungcareers.com/hr/?no=23712",
+     "date": "2026.12.24 ~ 2027.01.13"
+    }
+   ]
   }
  ]
 }
