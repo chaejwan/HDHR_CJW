@@ -3052,15 +3052,25 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-24T05:00:44+00:00",
-   "last_success": "2026-12-24T05:00:44+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-24T07:00:43+00:00",
+   "last_success": "2026-12-24T07:00:43+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 42,
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T07:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T05:00:44+00:00",
      "status": "new",
@@ -3383,16 +3393,6 @@
     },
     {
      "at": "2026-12-21T23:00:58+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 37,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T21:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7627,8 +7627,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-24T05:00:45+00:00",
-   "last_success": "2026-12-24T05:00:45+00:00",
+   "last_check": "2026-12-24T07:00:44+00:00",
+   "last_success": "2026-12-24T07:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7636,6 +7636,16 @@
    "fingerprint": "226f6f954a2288dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T07:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T05:00:45+00:00",
      "status": "ok",
@@ -7918,16 +7928,6 @@
     },
     {
      "at": "2026-12-21T23:00:59+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T21:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12940,17 +12940,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262806",
      "date": "",
      "first_seen": "2026-12-24T05:01:04+00:00"
+    },
+    "4d0e365fd7daffc7": {
+     "title": "QA Operation 경력사원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262817",
+     "date": "",
+     "first_seen": "2026-12-24T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-24T05:01:04+00:00",
-   "last_success": "2026-12-24T05:01:04+00:00",
+   "last_check": "2026-12-24T07:00:47+00:00",
+   "last_success": "2026-12-24T07:00:47+00:00",
    "last_status": "new",
    "last_error": "",
    "last_method": "json",
    "item_count": 189,
-   "fingerprint": "b29a86c9b534cb13",
+   "fingerprint": "5b9df02a13a3270e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T07:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 189,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "QA Operation 경력사원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262817",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-24T05:01:04+00:00",
      "status": "new",
@@ -13394,16 +13416,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T21:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 168,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13420,7 +13432,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-24T05:01:04+00:00"
+   "last_new_at": "2026-12-24T07:00:47+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15843,15 +15855,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-24T05:01:05+00:00",
-   "last_success": "2026-12-24T05:01:05+00:00",
+   "last_check": "2026-12-24T07:00:48+00:00",
+   "last_success": "2026-12-24T07:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 55,
-   "fingerprint": "b587ce3cece45ca5",
+   "fingerprint": "81f154e1e6e36cac",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T07:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 55,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T05:01:05+00:00",
      "status": "ok",
@@ -16140,16 +16162,6 @@
     },
     {
      "at": "2026-12-21T23:01:02+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 54,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-21T21:00:52+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16970,8 +16982,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-24T05:01:07+00:00",
-   "last_success": "2026-12-24T05:01:07+00:00",
+   "last_check": "2026-12-24T07:00:50+00:00",
+   "last_success": "2026-12-24T07:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16979,6 +16991,16 @@
    "fingerprint": "633a60b2f2dfc40f",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-24T07:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-24T05:01:07+00:00",
      "status": "ok",
@@ -17274,16 +17296,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-21T21:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17420,6 +17432,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262806",
     "date": "",
     "found_at": "2026-12-24T05:01:09+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "QA Operation 경력사원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262817",
+    "date": "",
+    "found_at": "2026-12-24T07:00:52+00:00"
    }
   ],
   "alerts": [],
@@ -17427,15 +17448,6 @@
   "last_sent": "2026-12-23T23:00:59+00:00"
  },
  "archive": [
-  {
-   "site_id": "samsungcareers-com-hr",
-   "site_name": "삼성",
-   "site_link": "https://www.samsungcareers.com/hr/",
-   "title": "삼성E&A 경력사원 채용(화공 사업관리, 연구개발, 분석)",
-   "url": "https://www.samsungcareers.com/hr/?no=23428",
-   "date": "2026.11.11 ~ 2026.11.24",
-   "found_at": "2026-11-11T01:00:49+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21926,6 +21938,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262806",
    "date": "",
    "found_at": "2026-12-24T05:01:09+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "QA Operation 경력사원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262817",
+   "date": "",
+   "found_at": "2026-12-24T07:00:52+00:00"
   }
  ]
 }

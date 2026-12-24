@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-24 14:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-24 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 269 · 한화 126 · 현대자동차 82 · 삼성 19 · 한화오션 4
+SK 270 · 한화 126 · 현대자동차 82 · 삼성 18 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [QA Operation 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262817) | — | 2026-12-24 16:00 |
 | 한화 | [\[한화에어로스페이스\] LS사업부 현장 전문계약직 사원 채용공고](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212) | 2027-01-04 09:00 | 2026-12-24 14:01 |
 | SK | [에이닷 영상 검색 추천 서비스 운영 담당자](https://www.skcareers.com/Recruit/Detail/R262809) | — | 2026-12-24 14:01 |
 | SK | [SK플라즈마 제조관리 약사 채용](https://www.skcareers.com/Recruit/Detail/R262813) | — | 2026-12-24 14:01 |
@@ -509,4 +510,3 @@ SK 269 · 한화 126 · 현대자동차 82 · 삼성 19 · 한화오션 4
 | SK | [AI Platform Operation 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262476) | — | 2026-11-11 14:00 |
 | SK | [충방전기 사업기획/관리 \(8년이상\)](https://www.skcareers.com/Recruit/Detail/R262479) | — | 2026-11-11 11:51 |
 | SK | [충방전기 I\&C 및 CS담당 \(5년이상\)](https://www.skcareers.com/Recruit/Detail/R262478) | — | 2026-11-11 11:51 |
-| 삼성 | [삼성E\&A 경력사원 채용\(화공 사업관리, 연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23428) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
