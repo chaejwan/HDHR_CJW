@@ -2,14 +2,19 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-24 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-24 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 267 · 한화 124 · 현대자동차 83 · 삼성 22 · 한화오션 4
+SK 266 · 한화 125 · 현대자동차 83 · 삼성 22 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화투자증권\] IT지원팀 클라우드 TA\(TechnicalArchitect\) 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20323) | 2027-01-04 15:00 | 2026-12-24 12:00 |
+| 한화 | [\[한화투자증권\] IT지원팀 클라우드 운영 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20322) | 2027-01-04 15:00 | 2026-12-24 12:00 |
+| SK | [\[경력\] SK바이오텍 생산엔지니어 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262803) | — | 2026-12-24 12:00 |
+| SK | [\[신입\] SK바이오텍 생산엔지니어 신입사원 모집](https://www.skcareers.com/Recruit/Detail/R262804) | — | 2026-12-24 12:00 |
+| SK | [\[경력\] SK바이오텍 자동화 엔지니어 경력사원 모집](https://www.skcareers.com/Recruit/Detail/R262808) | — | 2026-12-24 12:00 |
 | 삼성 | [삼성중공업 프로젝트계약직 경력사원 채용\(하이테크 공정, 설계, 지원\)](https://www.samsungcareers.com/hr/?no=23712) | 2026-12-24 \~ 2027-01-13 | 2026-12-24 10:00 |
 | SK | [2026년 행복모아\(주\) 제품개발 모집](https://www.skcareers.com/Recruit/Detail/R262799) | — | 2026-12-23 18:00 |
 | SK | [SK스퀘어 IR 경력직 모집 공고](https://www.skcareers.com/Recruit/Detail/R262798) | — | 2026-12-23 18:00 |
@@ -497,7 +502,6 @@ SK 267 · 한화 124 · 현대자동차 83 · 삼성 22 · 한화오션 4
 | SK | [AI Platform Operation 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262476) | — | 2026-11-11 14:00 |
 | SK | [충방전기 사업기획/관리 \(8년이상\)](https://www.skcareers.com/Recruit/Detail/R262479) | — | 2026-11-11 11:51 |
 | SK | [충방전기 I\&C 및 CS담당 \(5년이상\)](https://www.skcareers.com/Recruit/Detail/R262478) | — | 2026-11-11 11:51 |
-| 한화 | [\(주\)한화 글로벌부문 바이오소재 경력사원 채용 \(생산/품질\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20151) | 2026-11-30 15:00 | 2026-11-11 10:00 |
 | SK | [SK플라즈마 환경/화학물질 관리자 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262474) | — | 2026-11-11 10:00 |
 | SK | [SK플라즈마 안전관리 경력사원 채용](https://www.skcareers.com/Recruit/Detail/R262475) | — | 2026-11-11 10:00 |
 | SK | [AI Platform Ops Lead 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262476) | — | 2026-11-11 10:00 |
@@ -506,7 +510,3 @@ SK 267 · 한화 124 · 현대자동차 83 · 삼성 22 · 한화오션 4
 | 삼성 | [삼성E\&A 경력사원 채용\(안전관리, 보건관리, 중장비 기술안전, 품질관리\)](https://www.samsungcareers.com/hr/?no=23427) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(첨단산업 설계, 시공, 공무\)](https://www.samsungcareers.com/hr/?no=23426) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
 | 삼성 | [삼성E\&A 경력사원 채용\(화공 사업관리, 연구개발, 분석\)](https://www.samsungcareers.com/hr/?no=23428) | 2026-11-11 \~ 2026-11-24 | 2026-11-11 10:00 |
-| SK | [\[SK에어코어\] 산업가스 플랜트 공정설계 및 엔지니어링](https://www.skcareers.com/Recruit/Detail/R262470) | — | 2026-11-10 20:00 |
-| SK | [\[SK에어코어\] 산업가스 플랜트 전기설계 및 엔지니어링](https://www.skcareers.com/Recruit/Detail/R262471) | — | 2026-11-10 20:00 |
-| SK | [\[SK에어플러스\] M17 기계/배관 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262472) | — | 2026-11-10 20:00 |
-| SK | [\[SK에어플러스\] M17 전기/계장 설계 엔지니어](https://www.skcareers.com/Recruit/Detail/R262473) | — | 2026-11-10 20:00 |
