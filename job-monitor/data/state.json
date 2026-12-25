@@ -3052,8 +3052,8 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-25T11:00:41+00:00",
-   "last_success": "2026-12-25T11:00:41+00:00",
+   "last_check": "2026-12-25T13:00:39+00:00",
+   "last_success": "2026-12-25T13:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3061,6 +3061,16 @@
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T13:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T11:00:41+00:00",
      "status": "ok",
@@ -3367,27 +3377,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-23T01:00:38+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 40,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19686",
-       "date": "2026.12.28 23:59"
-      },
-      {
-       "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
-       "date": "2027.01.04 15:00"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7615,8 +7604,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-25T11:00:42+00:00",
-   "last_success": "2026-12-25T11:00:42+00:00",
+   "last_check": "2026-12-25T13:00:40+00:00",
+   "last_success": "2026-12-25T13:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7624,6 +7613,16 @@
    "fingerprint": "9b6d3741d1c1d81c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T13:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T11:00:42+00:00",
      "status": "ok",
@@ -7906,16 +7905,6 @@
     },
     {
      "at": "2026-12-23T03:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-23T01:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12954,8 +12943,8 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-25T11:00:45+00:00",
-   "last_success": "2026-12-25T11:00:45+00:00",
+   "last_check": "2026-12-25T13:00:43+00:00",
+   "last_success": "2026-12-25T13:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12963,6 +12952,16 @@
    "fingerprint": "1a36041437b03b1c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T13:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 190,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T11:00:45+00:00",
      "status": "ok",
@@ -13349,16 +13348,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-23T01:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 181,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15798,15 +15787,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-25T11:00:46+00:00",
-   "last_success": "2026-12-25T11:00:46+00:00",
+   "last_check": "2026-12-25T13:00:44+00:00",
+   "last_success": "2026-12-25T13:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 53,
-   "fingerprint": "91fbb2ad0ca1f010",
+   "fingerprint": "af60022e7af1a627",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T13:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 53,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T11:00:46+00:00",
      "status": "ok",
@@ -16095,16 +16094,6 @@
     },
     {
      "at": "2026-12-23T03:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 56,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-23T01:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16925,8 +16914,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-25T11:00:47+00:00",
-   "last_success": "2026-12-25T11:00:47+00:00",
+   "last_check": "2026-12-25T13:00:46+00:00",
+   "last_success": "2026-12-25T13:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16934,6 +16923,16 @@
    "fingerprint": "78323a12fe1e22ff",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T13:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T11:00:47+00:00",
      "status": "ok",
@@ -17222,16 +17221,6 @@
     },
     {
      "at": "2026-12-23T03:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-23T01:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
