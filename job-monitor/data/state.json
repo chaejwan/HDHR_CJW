@@ -3052,8 +3052,8 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-25T17:00:42+00:00",
-   "last_success": "2026-12-25T17:00:42+00:00",
+   "last_check": "2026-12-25T19:00:38+00:00",
+   "last_success": "2026-12-25T19:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3061,6 +3061,16 @@
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T19:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T17:00:42+00:00",
      "status": "ok",
@@ -3364,16 +3374,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-23T07:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 40,
      "error": "",
      "note": "",
      "new": []
@@ -7604,8 +7604,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-25T17:00:42+00:00",
-   "last_success": "2026-12-25T17:00:42+00:00",
+   "last_check": "2026-12-25T19:00:39+00:00",
+   "last_success": "2026-12-25T19:00:39+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7613,6 +7613,16 @@
    "fingerprint": "ca9a3633f41df371",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T19:00:39+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T17:00:42+00:00",
      "status": "ok",
@@ -7895,16 +7905,6 @@
     },
     {
      "at": "2026-12-23T09:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-23T07:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12943,8 +12943,8 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-25T17:00:51+00:00",
-   "last_success": "2026-12-25T17:00:51+00:00",
+   "last_check": "2026-12-25T19:00:42+00:00",
+   "last_success": "2026-12-25T19:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12952,6 +12952,16 @@
    "fingerprint": "af0c43c0d5f7f47a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T19:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 186,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T17:00:51+00:00",
      "status": "ok",
@@ -13323,22 +13333,6 @@
       {
        "title": "SK스퀘어 경영기획 경력직 모집 공고",
        "url": "https://www.skcareers.com/Recruit/Detail/R262801",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-23T07:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 182,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "Microsoft 365 분야 전문가 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262785",
        "date": ""
       }
      ]
@@ -15781,8 +15775,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-25T17:00:52+00:00",
-   "last_success": "2026-12-25T17:00:52+00:00",
+   "last_check": "2026-12-25T19:00:43+00:00",
+   "last_success": "2026-12-25T19:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15790,6 +15784,16 @@
    "fingerprint": "74f98f2cb69e671b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T19:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 53,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T17:00:52+00:00",
      "status": "ok",
@@ -16079,22 +16083,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-23T07:00:47+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 57,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "사업장 보안 기획/운영 (울산공장)",
-       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
-       "date": "20270322"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -16908,8 +16896,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-25T17:00:54+00:00",
-   "last_success": "2026-12-25T17:00:54+00:00",
+   "last_check": "2026-12-25T19:00:45+00:00",
+   "last_success": "2026-12-25T19:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16917,6 +16905,16 @@
    "fingerprint": "5e83573eb2b817a6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-25T19:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-25T17:00:54+00:00",
      "status": "ok",
@@ -17205,16 +17203,6 @@
     },
     {
      "at": "2026-12-23T09:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-23T07:00:49+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
