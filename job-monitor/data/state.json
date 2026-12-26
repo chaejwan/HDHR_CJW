@@ -3052,8 +3052,8 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-26T15:00:42+00:00",
-   "last_success": "2026-12-26T15:00:42+00:00",
+   "last_check": "2026-12-26T17:00:41+00:00",
+   "last_success": "2026-12-26T17:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3061,6 +3061,16 @@
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T17:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T15:00:42+00:00",
      "status": "ok",
@@ -3350,22 +3360,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-24T05:00:44+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
-       "date": "2027.01.04 09:00"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7593,15 +7587,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-26T15:00:43+00:00",
+   "last_check": "2026-12-26T17:00:42+00:00",
    "last_success": "2026-12-26T15:00:43+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
    "last_method": "pattern",
    "item_count": 16,
    "fingerprint": "bf3c724e005e0d12",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T17:00:42+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T15:00:43+00:00",
      "status": "ok",
@@ -7891,20 +7895,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-24T05:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
     "[인재풀 등록] Energy Plant Unit 경력사원 채용",
@@ -12932,8 +12926,8 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-26T15:00:53+00:00",
-   "last_success": "2026-12-26T15:00:53+00:00",
+   "last_check": "2026-12-26T17:01:06+00:00",
+   "last_success": "2026-12-26T17:01:06+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12941,6 +12935,16 @@
    "fingerprint": "125001c16b9a2b7d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T17:01:06+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 185,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T15:00:53+00:00",
      "status": "ok",
@@ -13249,47 +13253,6 @@
       {
        "title": "QA Operation 경력사원 채용",
        "url": "https://www.skcareers.com/Recruit/Detail/R262817",
-       "date": ""
-      }
-     ]
-    },
-    {
-     "at": "2026-12-24T05:01:04+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 6,
-     "item_count": 189,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "에이닷 영상 검색 추천 서비스 운영 담당자",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262809",
-       "date": ""
-      },
-      {
-       "title": "SK플라즈마 제조관리 약사 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262813",
-       "date": ""
-      },
-      {
-       "title": "SK플라즈마 개발전략 경력 구성원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262814",
-       "date": ""
-      },
-      {
-       "title": "SK플라즈마 Global BD 경력 구성원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262815",
-       "date": ""
-      },
-      {
-       "title": "SK온 기업문화실 인사운영원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262796",
-       "date": ""
-      },
-      {
-       "title": "SK온 기업문화실 채용운영원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262806",
        "date": ""
       }
      ]
@@ -15732,8 +15695,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-26T15:00:54+00:00",
-   "last_success": "2026-12-26T15:00:54+00:00",
+   "last_check": "2026-12-26T17:01:07+00:00",
+   "last_success": "2026-12-26T17:01:07+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15741,6 +15704,16 @@
    "fingerprint": "d842c0fca722f630",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T17:01:07+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 53,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T15:00:54+00:00",
      "status": "ok",
@@ -16023,16 +15996,6 @@
     },
     {
      "at": "2026-12-24T07:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-24T05:01:05+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16853,8 +16816,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-26T15:00:56+00:00",
-   "last_success": "2026-12-26T15:00:56+00:00",
+   "last_check": "2026-12-26T17:01:09+00:00",
+   "last_success": "2026-12-26T17:01:09+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16862,6 +16825,16 @@
    "fingerprint": "2385a9e07c6b6c9d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T17:01:09+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T15:00:56+00:00",
      "status": "ok",
@@ -17144,16 +17117,6 @@
     },
     {
      "at": "2026-12-24T07:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-24T05:01:07+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T15:00:58+00:00",
+ "at": "2026-12-26T17:01:11+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
@@ -14,7 +14,7 @@
   "since": "",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51964900895",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/51979238398",
  "results": [
   {
    "site_id": "hanwhain",
@@ -33,11 +33,11 @@
    "site_name": "한화오션",
    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
-   "status": "ok",
-   "item_count": 16,
-   "method": "pattern",
+   "status": "error",
+   "item_count": 0,
+   "method": "",
    "note": "",
-   "error": "",
+   "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
    "new_items": []
   },
   {
