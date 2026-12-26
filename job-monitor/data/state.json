@@ -3052,8 +3052,8 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-26T19:00:41+00:00",
-   "last_success": "2026-12-26T19:00:41+00:00",
+   "last_check": "2026-12-26T21:00:50+00:00",
+   "last_success": "2026-12-26T21:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3061,6 +3061,16 @@
    "fingerprint": "6f30b031fb86a38a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T21:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 42,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T19:00:41+00:00",
      "status": "ok",
@@ -3348,16 +3358,6 @@
      "new_count": 0,
      "item_count": 42,
      "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-24T09:00:56+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7587,8 +7587,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-26T19:00:41+00:00",
-   "last_success": "2026-12-26T19:00:41+00:00",
+   "last_check": "2026-12-26T21:00:51+00:00",
+   "last_success": "2026-12-26T21:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7596,6 +7596,16 @@
    "fingerprint": "bf3c724e005e0d12",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T21:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T19:00:41+00:00",
      "status": "ok",
@@ -7878,16 +7888,6 @@
     },
     {
      "at": "2026-12-24T11:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-24T09:03:22+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12926,8 +12926,8 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-26T19:00:44+00:00",
-   "last_success": "2026-12-26T19:00:44+00:00",
+   "last_check": "2026-12-26T21:00:52+00:00",
+   "last_success": "2026-12-26T21:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12935,6 +12935,16 @@
    "fingerprint": "125001c16b9a2b7d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T21:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 185,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T19:00:44+00:00",
      "status": "ok",
@@ -13224,32 +13234,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-24T09:03:23+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 191,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[SK오션플랜트] 플랜트 PM 구성원 모집(경력)",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262713",
-       "date": ""
-      },
-      {
-       "title": "SK플라즈마 관리회계 경력 구성원 모집",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262820",
-       "date": ""
-      },
-      {
-       "title": "SK온 기업문화실 교육운영원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262805",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15689,8 +15673,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-26T19:00:45+00:00",
-   "last_success": "2026-12-26T19:00:45+00:00",
+   "last_check": "2026-12-26T21:00:53+00:00",
+   "last_success": "2026-12-26T21:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15698,6 +15682,16 @@
    "fingerprint": "d842c0fca722f630",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T21:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 53,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T19:00:45+00:00",
      "status": "ok",
@@ -15980,16 +15974,6 @@
     },
     {
      "at": "2026-12-24T11:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-24T09:03:24+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16810,8 +16794,8 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-26T19:00:46+00:00",
-   "last_success": "2026-12-26T19:00:46+00:00",
+   "last_check": "2026-12-26T21:00:54+00:00",
+   "last_success": "2026-12-26T21:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16819,6 +16803,16 @@
    "fingerprint": "2385a9e07c6b6c9d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-26T21:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-26T19:00:46+00:00",
      "status": "ok",
@@ -17101,16 +17095,6 @@
     },
     {
      "at": "2026-12-24T11:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-24T09:03:25+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
