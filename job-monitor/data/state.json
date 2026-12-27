@@ -3052,15 +3052,25 @@
      "first_seen": "2026-12-24T05:00:44+00:00"
     }
    },
-   "last_check": "2026-12-27T13:00:42+00:00",
-   "last_success": "2026-12-27T13:00:42+00:00",
+   "last_check": "2026-12-27T15:00:42+00:00",
+   "last_success": "2026-12-27T15:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 41,
-   "fingerprint": "acc94a7079ac3dfb",
+   "item_count": 40,
+   "fingerprint": "31ff2cff62308bd2",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-27T15:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 40,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-27T13:00:42+00:00",
      "status": "ok",
@@ -3350,26 +3360,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T03:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[한화에어로스페이스] 우주사업부 순천사업장 청원경찰(계약직) 채용",
     "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
     "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
     "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
-    "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)"
+    "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
+    "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용"
    ],
    "health": {
     "issue": "",
@@ -7587,15 +7587,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-27T13:00:43+00:00",
-   "last_success": "2026-12-27T13:00:43+00:00",
+   "last_check": "2026-12-27T15:00:42+00:00",
+   "last_success": "2026-12-27T15:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 16,
-   "fingerprint": "bf3c724e005e0d12",
+   "fingerprint": "68a6be9f5b76fea7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-27T15:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 16,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-27T13:00:43+00:00",
      "status": "ok",
@@ -7878,16 +7888,6 @@
     },
     {
      "at": "2026-12-25T05:00:55+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-25T03:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12926,15 +12926,25 @@
      "first_seen": "2026-12-24T09:03:23+00:00"
     }
    },
-   "last_check": "2026-12-27T13:00:48+00:00",
-   "last_success": "2026-12-27T13:00:48+00:00",
+   "last_check": "2026-12-27T15:00:44+00:00",
+   "last_success": "2026-12-27T15:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 185,
-   "fingerprint": "125001c16b9a2b7d",
+   "item_count": 153,
+   "fingerprint": "9593369526b6951c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-27T15:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 153,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-27T13:00:48+00:00",
      "status": "ok",
@@ -13224,26 +13234,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T03:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 190,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용",
-    "[SK인텔릭스] Data Scientist(데이터 분석/AI 모델링) 경력 인재 채용",
-    "이천공장 ASU 오퍼레이터 교대조",
-    "청주공장 Project 안전 담당",
-    "용인 Project 안전 담당"
+    "SK온 제품안전품질팀 사무지원직 채용",
+    "2026년 집단에너지 열원설비 관리 교대직(G1) 모집",
+    "수소충전소 O&M 담당 채용 (경력)",
+    "HRM 경력사원 채용",
+    "Management Accounting(관리회계) 경력사원 채용"
    ],
    "health": {
     "issue": "",
@@ -15673,15 +15673,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-27T13:00:49+00:00",
-   "last_success": "2026-12-27T13:00:49+00:00",
+   "last_check": "2026-12-27T15:00:45+00:00",
+   "last_success": "2026-12-27T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 52,
-   "fingerprint": "5290b0edd3fa76ed",
+   "item_count": 50,
+   "fingerprint": "7e9acbfa5b9039b1",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-27T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 50,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-27T13:00:49+00:00",
      "status": "ok",
@@ -15971,26 +15981,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T03:00:55+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 55,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[계약직] 북부하이테크센터 고객응대 및 수납",
-    "[계약직] 대구하이테크센터 고객응대 및 수납",
     "[계약직] 행정지원 (장애인 제한경쟁)",
     "[계약직] 행정지원",
-    "[계약직] 임직원 시승차량 관리"
+    "[계약직] 임직원 시승차량 관리",
+    "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
+    "R&D Recruiting Coordinator (채용 운영)"
    ],
    "health": {
     "issue": "",
@@ -16794,15 +16794,25 @@
      "first_seen": "2026-12-24T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-27T13:00:51+00:00",
-   "last_success": "2026-12-27T13:00:51+00:00",
+   "last_check": "2026-12-27T15:00:47+00:00",
+   "last_success": "2026-12-27T15:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 3,
-   "fingerprint": "2385a9e07c6b6c9d",
+   "fingerprint": "455cb09f264c932b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-27T15:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-27T13:00:51+00:00",
      "status": "ok",
@@ -17085,16 +17095,6 @@
     },
     {
      "at": "2026-12-25T05:00:59+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-25T03:00:56+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
