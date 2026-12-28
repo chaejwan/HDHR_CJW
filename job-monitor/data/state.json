@@ -3058,8 +3058,8 @@
      "first_seen": "2026-12-28T02:57:00+00:00"
     }
    },
-   "last_check": "2026-12-28T09:00:43+00:00",
-   "last_success": "2026-12-28T09:00:43+00:00",
+   "last_check": "2026-12-28T11:00:43+00:00",
+   "last_success": "2026-12-28T11:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3067,6 +3067,16 @@
    "fingerprint": "29057494582369e2",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T11:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T09:00:43+00:00",
      "status": "ok",
@@ -3355,16 +3365,6 @@
     },
     {
      "at": "2026-12-26T01:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-25T23:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7599,15 +7599,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-28T09:00:44+00:00",
-   "last_success": "2026-12-28T07:00:40+00:00",
-   "last_status": "error",
-   "last_error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
+   "last_check": "2026-12-28T11:00:44+00:00",
+   "last_success": "2026-12-28T11:00:44+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "pattern",
    "item_count": 14,
    "fingerprint": "825c5444012ccd4d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T11:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T09:00:44+00:00",
      "status": "error",
@@ -7897,20 +7907,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T23:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
     "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
     "[인재풀 등록] Energy Plant Unit 경력사원 채용",
@@ -12954,17 +12954,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262821",
      "date": "",
      "first_seen": "2026-12-28T01:00:46+00:00"
+    },
+    "c992ed6fb16881bf": {
+     "title": "SK플라즈마 QC팀 계약직 신입 구성원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262784",
+     "date": "",
+     "first_seen": "2026-12-28T11:00:57+00:00"
     }
    },
-   "last_check": "2026-12-28T09:01:10+00:00",
-   "last_success": "2026-12-28T09:01:10+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-28T11:00:57+00:00",
+   "last_success": "2026-12-28T11:00:57+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 156,
-   "fingerprint": "d8faa18b7ab3c4d9",
+   "item_count": 157,
+   "fingerprint": "446da52c578be062",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T11:00:57+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 157,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "SK플라즈마 QC팀 계약직 신입 구성원 채용",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262784",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-28T09:01:10+00:00",
      "status": "ok",
@@ -13270,16 +13292,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T23:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 186,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13296,7 +13308,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-28T01:00:46+00:00"
+   "last_new_at": "2026-12-28T11:00:57+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15719,15 +15731,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-28T09:01:11+00:00",
-   "last_success": "2026-12-28T09:01:11+00:00",
+   "last_check": "2026-12-28T11:00:59+00:00",
+   "last_success": "2026-12-28T11:00:59+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 50,
-   "fingerprint": "7adeecc906e41a0c",
+   "fingerprint": "dcdee5e7291cd9e6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T11:00:59+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 50,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T09:01:11+00:00",
      "status": "ok",
@@ -16010,16 +16032,6 @@
     },
     {
      "at": "2026-12-26T01:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-25T23:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16846,8 +16858,8 @@
      "first_seen": "2026-12-28T01:00:50+00:00"
     }
    },
-   "last_check": "2026-12-28T09:01:13+00:00",
-   "last_success": "2026-12-28T09:01:13+00:00",
+   "last_check": "2026-12-28T11:01:01+00:00",
+   "last_success": "2026-12-28T11:01:01+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16855,6 +16867,16 @@
    "fingerprint": "0be42f90e5567c60",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T11:01:01+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T09:01:13+00:00",
      "status": "ok",
@@ -17150,16 +17172,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T23:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17187,6 +17199,15 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324",
     "date": "2027.01.22 15:00",
     "found_at": "2026-12-28T02:57:12+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "SK플라즈마 QC팀 계약직 신입 구성원 채용",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262784",
+    "date": "",
+    "found_at": "2026-12-28T11:01:03+00:00"
    }
   ],
   "alerts": [],
@@ -17194,15 +17215,6 @@
   "last_sent": "2026-12-28T01:00:53+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] AI팀_AI서비스 기획 직무 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20160",
-   "date": "2026.11.18 15:00",
-   "found_at": "2026-11-11T07:00:49+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21693,6 +21705,15 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324",
    "date": "2027.01.22 15:00",
    "found_at": "2026-12-28T02:57:12+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "SK플라즈마 QC팀 계약직 신입 구성원 채용",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262784",
+   "date": "",
+   "found_at": "2026-12-28T11:01:03+00:00"
   }
  ]
 }
