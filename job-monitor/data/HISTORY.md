@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-28 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-28 11:57** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 272 · 한화 123 · 현대자동차 82 · 삼성 19 · 한화오션 4
 
@@ -10,6 +10,7 @@ SK 272 · 한화 123 · 현대자동차 82 · 삼성 19 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [2026 한화솔루션 인사이트부문 사업지원실 구매\&DT팀 경력직 채용\(정규직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324) | 2027-01-22 15:00 | 2026-12-28 11:57 |
 | SK | [2027년 발전소 기술공무 경력구성원 영입](https://www.skcareers.com/Recruit/Detail/R262811) | — | 2026-12-28 10:00 |
 | SK | [2027년 안전보건직무 신입구성원 영입](https://www.skcareers.com/Recruit/Detail/R262818) | — | 2026-12-28 10:00 |
 | SK | [2027년 안전보건직무 경력구성원 영입](https://www.skcareers.com/Recruit/Detail/R262821) | — | 2026-12-28 10:00 |
@@ -507,6 +508,5 @@ SK 272 · 한화 123 · 현대자동차 82 · 삼성 19 · 한화오션 4
 | 한화 | [한화시스템 전사 OA 관리담당자 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20159) | 2026-11-29 23:59 | 2026-11-11 18:00 |
 | 한화 | [한화시스템 디자이너\(제안서, 홍보자료\) 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20157) | 2026-11-29 23:59 | 2026-11-11 18:00 |
 | SK | [\[SK디앤디\] 안전보건 담당 경력직 채용](https://www.skcareers.com/Recruit/Detail/R262482) | — | 2026-11-11 18:00 |
-| 한화 | [\[한화투자증권\] AI팀\_AI프로덕트 개발 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20161) | 2026-11-18 15:00 | 2026-11-11 16:00 |
 | 한화 | [\[한화투자증권\] AI팀\_AI서비스 기획 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20160) | 2026-11-18 15:00 | 2026-11-11 16:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(울산\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20158) | 2026-11-25 15:00 | 2026-11-11 16:00 |
