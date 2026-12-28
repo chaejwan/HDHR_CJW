@@ -2,14 +2,18 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-28 08:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-28 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 271 · 한화 125 · 현대자동차 82 · 삼성 18 · 한화오션 4
+SK 272 · 한화 123 · 현대자동차 82 · 삼성 19 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [2027년 발전소 기술공무 경력구성원 영입](https://www.skcareers.com/Recruit/Detail/R262811) | — | 2026-12-28 10:00 |
+| SK | [2027년 안전보건직무 신입구성원 영입](https://www.skcareers.com/Recruit/Detail/R262818) | — | 2026-12-28 10:00 |
+| SK | [2027년 안전보건직무 경력구성원 영입](https://www.skcareers.com/Recruit/Detail/R262821) | — | 2026-12-28 10:00 |
+| 삼성 | [에스원 경력사원 채용\(시설관리,부동산자산관리\)](https://www.samsungcareers.com/hr/?no=23628) | 2026-12-28 \~ 2027-01-15 | 2026-12-28 10:00 |
 | SK | [\[SK오션플랜트\] 플랜트 PM 구성원 모집\(경력\)](https://www.skcareers.com/Recruit/Detail/R262713) | — | 2026-12-24 18:03 |
 | SK | [SK플라즈마 관리회계 경력 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262820) | — | 2026-12-24 18:03 |
 | SK | [SK온 기업문화실 교육운영원 채용](https://www.skcareers.com/Recruit/Detail/R262805) | — | 2026-12-24 18:03 |
@@ -506,7 +510,3 @@ SK 271 · 한화 125 · 현대자동차 82 · 삼성 18 · 한화오션 4
 | 한화 | [\[한화투자증권\] AI팀\_AI프로덕트 개발 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20161) | 2026-11-18 15:00 | 2026-11-11 16:00 |
 | 한화 | [\[한화투자증권\] AI팀\_AI서비스 기획 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20160) | 2026-11-18 15:00 | 2026-11-11 16:00 |
 | 한화 | [한화손보\(주\) 계약직 채용 - GA지점 총무 채용\(울산\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20158) | 2026-11-25 15:00 | 2026-11-11 16:00 |
-| 한화 | [\[한화에어로스페이스\] 지원실 정보보호팀 해외사업 정보보호 담당자 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20154) | 2026-11-26 23:30 | 2026-11-11 14:00 |
-| 한화 | [그룹 HR 시스템 운영 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20153) | 2026-11-29 23:59 | 2026-11-11 14:00 |
-| SK | [리더십교육 운영 및 사무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262480) | — | 2026-11-11 14:00 |
-| SK | [AI Platform Operation 구성원 영입](https://www.skcareers.com/Recruit/Detail/R262476) | — | 2026-11-11 14:00 |

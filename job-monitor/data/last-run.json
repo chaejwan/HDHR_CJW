@@ -1,9 +1,9 @@
 {
- "at": "2026-12-27T23:03:23+00:00",
+ "at": "2026-12-28T01:00:51+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 4,
  "email": {
-  "sent": false,
+  "sent": true,
   "error": "",
   "skipped": ""
  },
@@ -14,18 +14,18 @@
   "since": "",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52184922600",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52199016603",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "error",
-   "item_count": 0,
-   "method": "",
+   "status": "ok",
+   "item_count": 38,
+   "method": "json",
    "note": "",
-   "error": "응답 시간 초과 (45초) (3회 시도)",
+   "error": "",
    "new_items": []
   },
   {
@@ -34,7 +34,7 @@
    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
    "status": "ok",
-   "item_count": 16,
+   "item_count": 14,
    "method": "pattern",
    "note": "",
    "error": "",
@@ -45,12 +45,28 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 153,
+   "status": "new",
+   "item_count": 156,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "2027년 발전소 기술공무 경력구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262811",
+     "date": ""
+    },
+    {
+     "title": "2027년 안전보건직무 신입구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262818",
+     "date": ""
+    },
+    {
+     "title": "2027년 안전보건직무 경력구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262821",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
@@ -69,12 +85,18 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 3,
+   "status": "new",
+   "item_count": 4,
    "method": "pattern",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "에스원 경력사원 채용(시설관리,부동산자산관리)",
+     "url": "https://www.samsungcareers.com/hr/?no=23628",
+     "date": "2026.12.28 ~ 2027.01.15"
+    }
+   ]
   }
  ]
 }
