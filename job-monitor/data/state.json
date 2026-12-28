@@ -3058,15 +3058,25 @@
      "first_seen": "2026-12-28T02:57:00+00:00"
     }
    },
-   "last_check": "2026-12-28T07:00:39+00:00",
-   "last_success": "2026-12-28T07:00:39+00:00",
+   "last_check": "2026-12-28T09:00:43+00:00",
+   "last_success": "2026-12-28T09:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 38,
-   "fingerprint": "b60f1031147c9640",
+   "item_count": 37,
+   "fingerprint": "29057494582369e2",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T09:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T07:00:39+00:00",
      "status": "ok",
@@ -3362,26 +3372,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T21:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
     "TechInfra팀 'AI 모델링 엔지니어' 전문인력 채용(대리급)",
     "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
     "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
-    "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용"
+    "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+    "[한화이센셜] 후공정(Laser) 경력사원 채용"
    ],
    "health": {
     "issue": "",
@@ -7599,15 +7599,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-28T07:00:40+00:00",
+   "last_check": "2026-12-28T09:00:44+00:00",
    "last_success": "2026-12-28T07:00:40+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
    "last_method": "pattern",
    "item_count": 14,
    "fingerprint": "825c5444012ccd4d",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T09:00:44+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T07:00:40+00:00",
      "status": "ok",
@@ -7897,20 +7907,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T21:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
     "[인재풀 등록] Energy Plant Unit 경력사원 채용",
@@ -12956,8 +12956,8 @@
      "first_seen": "2026-12-28T01:00:46+00:00"
     }
    },
-   "last_check": "2026-12-28T07:00:49+00:00",
-   "last_success": "2026-12-28T07:00:49+00:00",
+   "last_check": "2026-12-28T09:01:10+00:00",
+   "last_success": "2026-12-28T09:01:10+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12965,6 +12965,16 @@
    "fingerprint": "d8faa18b7ab3c4d9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T09:01:10+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 156,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T07:00:49+00:00",
      "status": "ok",
@@ -13263,16 +13273,6 @@
     },
     {
      "at": "2026-12-25T23:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 186,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-25T21:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15719,15 +15719,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-28T07:00:50+00:00",
-   "last_success": "2026-12-28T07:00:50+00:00",
+   "last_check": "2026-12-28T09:01:11+00:00",
+   "last_success": "2026-12-28T09:01:11+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 51,
-   "fingerprint": "5440a13bcc0f9553",
+   "item_count": 50,
+   "fingerprint": "7adeecc906e41a0c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T09:01:11+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 50,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T07:00:50+00:00",
      "status": "ok",
@@ -16017,16 +16027,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T21:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16034,9 +16034,9 @@
    "sample_titles": [
     "[계약직] 행정지원 (장애인 제한경쟁)",
     "[계약직] 행정지원",
-    "[계약직] 임직원 시승차량 관리",
     "[계약직] SW 웹/모바일 서비스 개발 (사내스타트업)",
-    "R&D Recruiting Coordinator (채용 운영)"
+    "R&D Recruiting Coordinator (채용 운영)",
+    "[아르바이트] 전기차 보조금 신청 사무보조"
    ],
    "health": {
     "issue": "",
@@ -16846,15 +16846,25 @@
      "first_seen": "2026-12-28T01:00:50+00:00"
     }
    },
-   "last_check": "2026-12-28T07:00:51+00:00",
-   "last_success": "2026-12-28T07:00:51+00:00",
+   "last_check": "2026-12-28T09:01:13+00:00",
+   "last_success": "2026-12-28T09:01:13+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 4,
-   "fingerprint": "0a7a64062308d7e8",
+   "item_count": 3,
+   "fingerprint": "0be42f90e5567c60",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T09:01:13+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T07:00:51+00:00",
      "status": "ok",
@@ -17150,16 +17160,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-25T21:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17167,8 +17167,7 @@
    "sample_titles": [
     "에스원 경력사원 채용(시설관리,부동산자산관리)",
     "삼성중공업 프로젝트계약직 경력사원 채용(하이테크 공정, 설계, 지원)",
-    "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
-    "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)"
+    "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)"
    ],
    "health": {
     "issue": "",
