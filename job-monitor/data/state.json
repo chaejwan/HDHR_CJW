@@ -3058,15 +3058,25 @@
      "first_seen": "2026-12-28T02:57:00+00:00"
     }
    },
-   "last_check": "2026-12-28T21:00:53+00:00",
+   "last_check": "2026-12-28T23:00:57+00:00",
    "last_success": "2026-12-28T21:00:53+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 36,
    "fingerprint": "952e0a10c9c64b52",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T23:00:57+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T21:00:53+00:00",
      "status": "ok",
@@ -3362,20 +3372,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-26T11:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
     "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
@@ -7599,8 +7599,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-28T21:00:54+00:00",
-   "last_success": "2026-12-28T21:00:54+00:00",
+   "last_check": "2026-12-28T23:03:23+00:00",
+   "last_success": "2026-12-28T23:03:23+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7608,6 +7608,16 @@
    "fingerprint": "06b3c66e41163e03",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T23:03:23+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T21:00:54+00:00",
      "status": "ok",
@@ -7890,16 +7900,6 @@
     },
     {
      "at": "2026-12-26T13:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T11:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12962,8 +12962,8 @@
      "first_seen": "2026-12-28T11:00:57+00:00"
     }
    },
-   "last_check": "2026-12-28T21:00:56+00:00",
-   "last_success": "2026-12-28T21:00:56+00:00",
+   "last_check": "2026-12-28T23:03:24+00:00",
+   "last_success": "2026-12-28T23:03:24+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12971,6 +12971,16 @@
    "fingerprint": "bab79800786d6084",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T23:03:24+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 151,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T21:00:56+00:00",
      "status": "ok",
@@ -13275,16 +13285,6 @@
     },
     {
      "at": "2026-12-26T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 186,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T11:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15731,8 +15731,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-28T21:00:57+00:00",
-   "last_success": "2026-12-28T21:00:57+00:00",
+   "last_check": "2026-12-28T23:03:25+00:00",
+   "last_success": "2026-12-28T23:03:25+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15740,6 +15740,16 @@
    "fingerprint": "580fd01b7b02c4e4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T23:03:25+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T21:00:57+00:00",
      "status": "ok",
@@ -16022,16 +16032,6 @@
     },
     {
      "at": "2026-12-26T13:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T11:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16858,8 +16858,8 @@
      "first_seen": "2026-12-28T01:00:50+00:00"
     }
    },
-   "last_check": "2026-12-28T21:00:59+00:00",
-   "last_success": "2026-12-28T21:00:59+00:00",
+   "last_check": "2026-12-28T23:03:26+00:00",
+   "last_success": "2026-12-28T23:03:26+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16867,6 +16867,16 @@
    "fingerprint": "80decbb4198581c9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-28T23:03:26+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 3,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T21:00:59+00:00",
      "status": "ok",
@@ -17162,16 +17172,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-26T11:00:49+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17190,29 +17190,10 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "2026 한화솔루션 인사이트부문 사업지원실 구매&DT팀 경력직 채용(정규직)",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324",
-    "date": "2027.01.22 15:00",
-    "found_at": "2026-12-28T02:57:12+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SK플라즈마 QC팀 계약직 신입 구성원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262784",
-    "date": "",
-    "found_at": "2026-12-28T11:01:03+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-28T02:57:12+00:00",
-  "last_sent": "2026-12-28T01:00:53+00:00"
+  "since": "",
+  "last_sent": "2026-12-28T23:03:29+00:00"
  },
  "archive": [
   {
