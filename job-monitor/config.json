@@ -30,7 +30,8 @@
       "08:00"
     ],
     "timezone": "Asia/Seoul",
-    "utc_offset_hours": 9
+    "utc_offset_hours": 9,
+    "notify_when_empty": true
   },
   "sites": [
     {

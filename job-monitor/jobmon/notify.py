@@ -43,19 +43,64 @@ def footer(page_url: str = "", history_url: str = "") -> str:
             f"{name}가 자동으로 보낸 메일입니다.{extra}</p></div>")
 
 
-def _period(since: str) -> str:
+def _local(moment: datetime, tz=None) -> datetime:
+    """메일에 적을 시각. 발송 시간대(tz)를 주면 그 시간대로 바꾼다.
+
+    GitHub Actions 는 UTC 로 돌기 때문에, 시간대를 주지 않으면 한국 시각 10:00 이
+    01:00 으로 찍힌다.
+    """
+    return moment.astimezone(tz) if tz is not None else moment.astimezone()
+
+
+def _period(since: str, tz=None) -> str:
     """'9월 8일 08:00 이후' 처럼, 모아 둔 기간을 알려 주는 한 줄."""
     if not since:
         return ""
     try:
-        moment = datetime.fromisoformat(since).astimezone()
+        moment = _local(datetime.fromisoformat(since), tz)
     except (TypeError, ValueError):
         return ""
     return f"{moment.strftime('%m월 %d일 %H:%M')} 이후 발견한 공고입니다."
 
 
+def render_empty(results: list = None, subject_prefix: str = "[채용 알림]", since: str = "",
+                 now: datetime = None, tz=None, page_url: str = "", history_url: str = ""):
+    """발송 시각에 보낼 새 공고가 없을 때 받는 사람들에게 가는 짧은 메일.
+
+    이번 확인에서 접속하지 못한 사이트가 있으면, '없음' 이 그 사이트까지
+    확인한 결과는 아니라는 것을 함께 적는다.
+    """
+    today = _local(now or datetime.now().astimezone(), tz)
+    subject = f"{subject_prefix} 새 공고 없음 ({today.month}월 {today.day}일)"
+    headline = "새로 올라온 공고가 없습니다"
+    text_lines, html_parts = [headline + ".", ""], [BODY_STYLE]
+    html_parts.append(f"<h2 style='margin:0 0 16px'>{headline}</h2>")
+    try:
+        last = _local(datetime.fromisoformat(since), tz) if since else None
+    except (TypeError, ValueError):
+        last = None
+    if last is not None:
+        line = f"지난 알림({last.month}월 {last.day}일 {last.strftime('%H:%M')}) 이후 확인한 결과입니다."
+        text_lines.append(line)
+        html_parts.append(f"<p style='margin:-8px 0 16px;color:#656d76'>{html_mod.escape(line)}</p>")
+    failed = [r.get("site_name") or r.get("site_id", "") for r in (results or [])
+              if r.get("status") == "error"]
+    if failed:
+        line = (f"이번 확인에서 {', '.join(failed)} 사이트에는 접속하지 못했습니다. "
+                "다음 확인 때 다시 살펴보고, 새 공고가 있으면 다음 알림에 담습니다.")
+        text_lines.append(line)
+        html_parts.append(f"<p style='color:#656d76'>{html_mod.escape(line)}</p>")
+    if page_url:
+        text_lines.append("")
+        text_lines.append(f"지난 공고까지 모아 보기: {page_url}")
+    if history_url:
+        text_lines.append(f"사내 PC에서 모아 보기: {history_url}")
+    html_parts.append(footer(page_url, history_url))
+    return subject, "\n".join(text_lines).strip() + "\n", "".join(html_parts)
+
+
 def render(results: list, subject_prefix: str = "[채용 알림]", since: str = "",
-           page_url: str = "", history_url: str = ""):
+           page_url: str = "", history_url: str = "", tz=None):
     """새 공고 알림 메일 (공고를 받아 볼 사람들에게 가는 메일).
 
     사이트 점검 안내나 접속 실패 같은 운영 이야기는 여기 넣지 않는다.
@@ -72,7 +117,7 @@ def render(results: list, subject_prefix: str = "[채용 알림]", since: str = 
     html_parts = [BODY_STYLE]
     if total:
         html_parts.append(f"<h2 style='margin:0 0 16px'>새로 올라온 공고 {total}건</h2>")
-    period = _period(since)
+    period = _period(since, tz)
     if period:
         text_lines.append(period)
         text_lines.append("")
