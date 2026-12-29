@@ -3076,15 +3076,25 @@
      "first_seen": "2026-12-29T09:00:45+00:00"
     }
    },
-   "last_check": "2026-12-29T09:00:45+00:00",
-   "last_success": "2026-12-29T09:00:45+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-29T11:00:41+00:00",
+   "last_success": "2026-12-29T11:00:41+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 38,
    "fingerprint": "6610633bd2085d1b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T11:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T09:00:45+00:00",
      "status": "new",
@@ -3395,16 +3405,6 @@
      "new_count": 0,
      "item_count": 42,
      "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T01:00:53+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
     }
@@ -7634,8 +7634,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-29T09:00:46+00:00",
-   "last_success": "2026-12-29T09:00:46+00:00",
+   "last_check": "2026-12-29T11:00:42+00:00",
+   "last_success": "2026-12-29T11:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7643,6 +7643,16 @@
    "fingerprint": "06b3c66e41163e03",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T11:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T09:00:46+00:00",
      "status": "ok",
@@ -7925,16 +7935,6 @@
     },
     {
      "at": "2026-12-27T03:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T01:03:19+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12995,17 +12995,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262784",
      "date": "",
      "first_seen": "2026-12-28T11:00:57+00:00"
+    },
+    "201f095b29c739a0": {
+     "title": "(집단E) 설비 개선·관리 경력구성원 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262826",
+     "date": "",
+     "first_seen": "2026-12-29T11:00:45+00:00"
     }
    },
-   "last_check": "2026-12-29T09:00:53+00:00",
-   "last_success": "2026-12-29T09:00:53+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-29T11:00:45+00:00",
+   "last_success": "2026-12-29T11:00:45+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 147,
-   "fingerprint": "7b0809518b63c2a0",
+   "item_count": 148,
+   "fingerprint": "a5554249e7972688",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T11:00:45+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 148,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "(집단E) 설비 개선·관리 경력구성원 영입",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262826",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-29T09:00:53+00:00",
      "status": "ok",
@@ -13317,16 +13339,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T01:03:21+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 185,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13343,7 +13355,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-28T11:00:57+00:00"
+   "last_new_at": "2026-12-29T11:00:45+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15766,8 +15778,8 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-29T09:00:54+00:00",
-   "last_success": "2026-12-29T09:00:54+00:00",
+   "last_check": "2026-12-29T11:00:47+00:00",
+   "last_success": "2026-12-29T11:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15775,6 +15787,16 @@
    "fingerprint": "38d9e786d8c24b05",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T11:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 47,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T09:00:54+00:00",
      "status": "ok",
@@ -16057,16 +16079,6 @@
     },
     {
      "at": "2026-12-27T03:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T01:03:22+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16899,8 +16911,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-29T09:00:57+00:00",
-   "last_success": "2026-12-29T09:00:57+00:00",
+   "last_check": "2026-12-29T11:00:49+00:00",
+   "last_success": "2026-12-29T11:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16908,6 +16920,16 @@
    "fingerprint": "0a51b4cc7002d857",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T11:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T09:00:57+00:00",
      "status": "ok",
@@ -17209,16 +17231,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T01:03:22+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17274,6 +17286,15 @@
     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20330",
     "date": "2027.01.04 12:00",
     "found_at": "2026-12-29T09:00:58+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "(집단E) 설비 개선·관리 경력구성원 영입",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262826",
+    "date": "",
+    "found_at": "2026-12-29T11:00:50+00:00"
    }
   ],
   "alerts": [],
@@ -17282,15 +17303,6 @@
   "last_digest": ""
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "용인 부속의원 전문의(안과) 채용",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262483",
-   "date": "",
-   "found_at": "2026-11-12T01:00:44+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21781,6 +21793,15 @@
    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20330",
    "date": "2027.01.04 12:00",
    "found_at": "2026-12-29T09:00:58+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "(집단E) 설비 개선·관리 경력구성원 영입",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262826",
+   "date": "",
+   "found_at": "2026-12-29T11:00:50+00:00"
   }
  ]
 }
