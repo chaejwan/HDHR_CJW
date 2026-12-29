@@ -3058,7 +3058,7 @@
      "first_seen": "2026-12-28T02:57:00+00:00"
     }
    },
-   "last_check": "2026-12-28T23:00:57+00:00",
+   "last_check": "2026-12-29T01:00:56+00:00",
    "last_success": "2026-12-28T21:00:53+00:00",
    "last_status": "error",
    "last_error": "응답 시간 초과 (45초) (3회 시도)",
@@ -3067,6 +3067,16 @@
    "fingerprint": "952e0a10c9c64b52",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T01:00:56+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T23:00:57+00:00",
      "status": "error",
@@ -3362,20 +3372,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-26T13:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 2,
    "sample_titles": [
     "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
     "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
@@ -7599,8 +7599,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-28T23:03:23+00:00",
-   "last_success": "2026-12-28T23:03:23+00:00",
+   "last_check": "2026-12-29T01:03:22+00:00",
+   "last_success": "2026-12-29T01:03:22+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7608,6 +7608,16 @@
    "fingerprint": "06b3c66e41163e03",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T01:03:22+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T23:03:23+00:00",
      "status": "ok",
@@ -7890,16 +7900,6 @@
     },
     {
      "at": "2026-12-26T15:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T13:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -12962,8 +12962,8 @@
      "first_seen": "2026-12-28T11:00:57+00:00"
     }
    },
-   "last_check": "2026-12-28T23:03:24+00:00",
-   "last_success": "2026-12-28T23:03:24+00:00",
+   "last_check": "2026-12-29T01:03:23+00:00",
+   "last_success": "2026-12-29T01:03:23+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -12971,6 +12971,16 @@
    "fingerprint": "bab79800786d6084",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T01:03:23+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 151,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T23:03:24+00:00",
      "status": "ok",
@@ -13279,16 +13289,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 185,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 186,
      "error": "",
      "note": "",
      "new": []
@@ -15731,15 +15731,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-28T23:03:25+00:00",
-   "last_success": "2026-12-28T23:03:25+00:00",
+   "last_check": "2026-12-29T01:03:24+00:00",
+   "last_success": "2026-12-29T01:03:24+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 48,
-   "fingerprint": "580fd01b7b02c4e4",
+   "fingerprint": "642a33a1f5b506ac",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T01:03:24+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-28T23:03:25+00:00",
      "status": "ok",
@@ -16022,16 +16032,6 @@
     },
     {
      "at": "2026-12-26T15:00:54+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T13:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16856,17 +16856,39 @@
      "url": "https://www.samsungcareers.com/hr/?no=23628",
      "date": "2026.12.28 ~ 2027.01.15",
      "first_seen": "2026-12-28T01:00:50+00:00"
+    },
+    "872308675298dc37": {
+     "title": "삼성전자 DX부문 경력사원 채용(가스안전관리, 물리치료사)",
+     "url": "https://www.samsungcareers.com/hr/?no=23734",
+     "date": "2026.12.29 ~ 2027.01.11",
+     "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-28T23:03:26+00:00",
-   "last_success": "2026-12-28T23:03:26+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-29T01:03:25+00:00",
+   "last_success": "2026-12-29T01:03:25+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 3,
-   "fingerprint": "80decbb4198581c9",
+   "item_count": 4,
+   "fingerprint": "0a51b4cc7002d857",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T01:03:25+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "삼성전자 DX부문 경력사원 채용(가스안전관리, 물리치료사)",
+       "url": "https://www.samsungcareers.com/hr/?no=23734",
+       "date": "2026.12.29 ~ 2027.01.11"
+      }
+     ]
+    },
     {
      "at": "2026-12-28T23:03:26+00:00",
      "status": "ok",
@@ -17162,21 +17184,12 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-26T13:00:46+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
+    "삼성전자 DX부문 경력사원 채용(가스안전관리, 물리치료사)",
     "에스원 경력사원 채용(시설관리,부동산자산관리)",
     "삼성중공업 프로젝트계약직 경력사원 채용(하이테크 공정, 설계, 지원)",
     "삼성물산 패션부문 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)"
@@ -17186,25 +17199,26 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-28T01:00:50+00:00"
+   "last_new_at": "2026-12-29T01:03:25+00:00"
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "samsungcareers-com-hr",
+    "site_name": "삼성",
+    "site_link": "https://www.samsungcareers.com/hr/",
+    "title": "삼성전자 DX부문 경력사원 채용(가스안전관리, 물리치료사)",
+    "url": "https://www.samsungcareers.com/hr/?no=23734",
+    "date": "2026.12.29 ~ 2027.01.11",
+    "found_at": "2026-12-29T01:03:26+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-29T01:03:26+00:00",
   "last_sent": "2026-12-28T23:03:29+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(울산)",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20158",
-   "date": "2026.11.25 15:00",
-   "found_at": "2026-11-11T07:00:49+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21695,6 +21709,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262784",
    "date": "",
    "found_at": "2026-12-28T11:01:03+00:00"
+  },
+  {
+   "site_id": "samsungcareers-com-hr",
+   "site_name": "삼성",
+   "site_link": "https://www.samsungcareers.com/hr/",
+   "title": "삼성전자 DX부문 경력사원 채용(가스안전관리, 물리치료사)",
+   "url": "https://www.samsungcareers.com/hr/?no=23734",
+   "date": "2026.12.29 ~ 2027.01.11",
+   "found_at": "2026-12-29T01:03:26+00:00"
   }
  ]
 }

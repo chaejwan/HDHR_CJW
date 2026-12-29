@@ -1,20 +1,20 @@
 {
- "at": "2026-12-28T23:03:27+00:00",
+ "at": "2026-12-29T01:03:26+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 1,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 1건 · 점검 0건). 12-30 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 1,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-29T01:03:26+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52404193158",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52421509059",
  "results": [
   {
    "site_id": "hanwhain",
@@ -69,12 +69,18 @@
    "site_name": "삼성",
    "site_url": "https://www.samsungcareers.com/hr/list.data",
    "site_link": "https://www.samsungcareers.com/hr/",
-   "status": "ok",
-   "item_count": 3,
+   "status": "new",
+   "item_count": 4,
    "method": "pattern",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "삼성전자 DX부문 경력사원 채용(가스안전관리, 물리치료사)",
+     "url": "https://www.samsungcareers.com/hr/?no=23734",
+     "date": "2026.12.29 ~ 2027.01.11"
+    }
+   ]
   }
  ]
 }
