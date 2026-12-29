@@ -3076,15 +3076,25 @@
      "first_seen": "2026-12-29T09:00:45+00:00"
     }
    },
-   "last_check": "2026-12-29T13:00:41+00:00",
+   "last_check": "2026-12-29T15:01:01+00:00",
    "last_success": "2026-12-29T13:00:41+00:00",
-   "last_status": "ok",
-   "last_error": "",
+   "last_status": "error",
+   "last_error": "응답 시간 초과 (45초) (3회 시도)",
    "last_method": "json",
    "item_count": 38,
    "fingerprint": "6610633bd2085d1b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T15:01:01+00:00",
+     "status": "error",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 0,
+     "error": "응답 시간 초과 (45초) (3회 시도)",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T13:00:41+00:00",
      "status": "ok",
@@ -3397,20 +3407,10 @@
      "error": "응답 시간 초과 (45초) (3회 시도)",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T05:00:39+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 0,
+   "consecutive_errors": 1,
    "sample_titles": [
     "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
     "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
@@ -7634,15 +7634,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-29T13:00:42+00:00",
-   "last_success": "2026-12-29T13:00:42+00:00",
+   "last_check": "2026-12-29T15:03:27+00:00",
+   "last_success": "2026-12-29T15:03:27+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 14,
-   "fingerprint": "06b3c66e41163e03",
+   "fingerprint": "be2450dc45c6dc82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T15:03:27+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T13:00:42+00:00",
      "status": "ok",
@@ -7925,16 +7935,6 @@
     },
     {
      "at": "2026-12-27T07:03:17+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T05:00:40+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13003,15 +13003,25 @@
      "first_seen": "2026-12-29T11:00:45+00:00"
     }
    },
-   "last_check": "2026-12-29T13:00:52+00:00",
-   "last_success": "2026-12-29T13:00:52+00:00",
+   "last_check": "2026-12-29T15:03:28+00:00",
+   "last_success": "2026-12-29T15:03:28+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 148,
-   "fingerprint": "a5554249e7972688",
+   "item_count": 140,
+   "fingerprint": "730a5116d3c7474b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T15:03:28+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 140,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T13:00:52+00:00",
      "status": "ok",
@@ -13329,26 +13339,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T05:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 185,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "AI 데이터센터 전력설비 구축 분야 전문가 영입",
-    "반도체 Cloud/AI Platform 개발/운영 전문가 영입",
-    "증권사 IT 및 AX 시스템 전문가 영입 (계약직)",
-    "IT인프라 아웃소싱 PMO/품질관리 전문가 영입 (계약직)",
-    "호텔 분야 ITO Application 운영 PL 영입 (계약직)"
+    "에이닷 영상 검색 추천 서비스 운영 담당자",
+    "2026년 SK에코플랜트 보건관리자 경력직(촉탁직) 채용",
+    "2026년 SK에코플랜트 안전관리자 경력직(촉탁직) 채용",
+    "2026년 SK에코플랜트 안전관리자 경력직(계약직) 채용",
+    "2026년 SK에코플랜트 보건관리자 경력직(계약직) 채용"
    ],
    "health": {
     "issue": "",
@@ -15778,15 +15778,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-29T13:00:53+00:00",
-   "last_success": "2026-12-29T13:00:53+00:00",
+   "last_check": "2026-12-29T15:03:29+00:00",
+   "last_success": "2026-12-29T15:03:29+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 47,
-   "fingerprint": "38d9e786d8c24b05",
+   "item_count": 46,
+   "fingerprint": "20ca46c9baa9638e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T15:03:29+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 46,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T13:00:53+00:00",
      "status": "ok",
@@ -16076,26 +16086,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T05:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "R&D Recruiting Coordinator (채용 운영)",
     "[아르바이트] 전기차 보조금 신청 사무보조",
     "[계약직] 사내방송 PD",
     "[계약직] 주유시설 안전관리자 (야간)",
-    "[계약직] 인증 중고차 컨택센터 고객상담"
+    "[계약직] 인증 중고차 컨택센터 고객상담",
+    "[계약직] 남부하이테크센터 고객응대 및 수납"
    ],
    "health": {
     "issue": "",
@@ -16911,15 +16911,25 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-29T13:00:56+00:00",
-   "last_success": "2026-12-29T13:00:56+00:00",
+   "last_check": "2026-12-29T15:03:30+00:00",
+   "last_success": "2026-12-29T15:03:30+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 4,
-   "fingerprint": "0a51b4cc7002d857",
+   "fingerprint": "fb65e6c6948304cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T15:03:30+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T13:00:56+00:00",
      "status": "ok",
@@ -17214,16 +17224,6 @@
     },
     {
      "at": "2026-12-27T07:03:22+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T05:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
