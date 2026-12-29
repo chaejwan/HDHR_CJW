@@ -439,7 +439,16 @@ class Monitor:
                     f"{when} 에 보냅니다.")
                 self.log(summary["email"]["skipped"])
             return summary
-        if not (pending_items or pending_alerts):
+
+        # 발송 시각에 보낼 새 공고가 없으면, 설정에 따라 '새 공고 없음' 메일을 보낸다.
+        # 이걸 보내면 그 회차는 끝난 것으로 적어 두므로, 그 뒤에 찾은 공고는
+        # 낮에 바로 나가지 않고 다음 발송 시각까지 모인다.
+        digest_cfg = cfg.get("digest") or {}
+        last_digest = _parse_iso(box.get("last_digest") or "") or last_sent
+        empty_due = (bool(digest_cfg.get("enabled")) and bool(digest_cfg.get("notify_when_empty"))
+                     and not pending_items and last_digest is not None
+                     and digest_mod.should_send(cfg, last_digest, now))
+        if not (pending_items or pending_alerts or empty_due):
             return summary
 
         live = config_mod.effective(cfg)   # 시크릿(환경변수)을 얹은 설정
@@ -454,8 +463,14 @@ class Monitor:
             held = store_mod.held_results(state)
             subject, text, html = notify_mod.render(held, prefix, since=box.get("since", ""),
                                                     page_url=cfg.get("page_url") or "",
-                                                    history_url=cfg.get("history_url") or "")
+                                                    history_url=cfg.get("history_url") or "",
+                                                    tz=digest_mod.zone(cfg))
             mails.append(("새 공고", posting_to, subject, text, html))
+        elif empty_due:
+            subject, text, html = notify_mod.render_empty(
+                results, prefix, since=last_digest.isoformat(), now=now, tz=digest_mod.zone(cfg),
+                page_url=cfg.get("page_url") or "", history_url=cfg.get("history_url") or "")
+            mails.append(("새 공고 없음", posting_to, subject, text, html))
         if pending_alerts:
             subject, text, html = notify_mod.render_alerts(pending_alerts, results, prefix,
                                                            page_url=cfg.get("page_url") or "",
@@ -483,7 +498,11 @@ class Monitor:
             if done:
                 # 나간 것만 비운다. 실패한 쪽은 남겨 두었다가 다음 확인 때 다시 보낸다.
                 with self._lock:
-                    store_mod.clear_outbox(state, store_mod.now_iso(),
+                    sent_at = store_mod.now_iso()
+                    if "새 공고" in done or "새 공고 없음" in done:
+                        # 받는 사람들에게 이번 회차 메일이 나간 시각 (점검 안내 성공 여부와 따로 둔다)
+                        store_mod.outbox(state)["last_digest"] = sent_at
+                    store_mod.clear_outbox(state, sent_at,
                                            items="새 공고" in done, alerts="점검 안내" in done)
                     self.save_state(state)
                 box = store_mod.outbox(state)

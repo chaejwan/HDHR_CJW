@@ -124,6 +124,7 @@ def outbox(state: dict) -> dict:
     box.setdefault("alerts", [])      # 점검 안내
     box.setdefault("since", "")       # 언제부터 모으고 있는지
     box.setdefault("last_sent", "")   # 마지막으로 메일이 나간 시각
+    box.setdefault("last_digest", "") # 받는 사람들에게 마지막으로 정기 메일(공고·없음)이 나간 시각
     return box
 
 

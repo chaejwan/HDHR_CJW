@@ -46,6 +46,7 @@ DEFAULT_CONFIG = {
         "times": ["08:00"],       # 하루에 여러 번도 가능 (["08:00", "18:00"])
         "timezone": "Asia/Seoul",
         "utc_offset_hours": 9,    # 시간대 이름을 못 읽는 환경에서만 쓰는 예비값
+        "notify_when_empty": False,  # 발송 시각에 새 공고가 없어도 '새 공고 없음' 메일을 보낼지
     },
     "request": {
         "timeout_sec": 20,
@@ -200,6 +201,7 @@ def normalize(config: dict) -> dict:
 
     d = cfg["digest"]
     d["enabled"] = bool(d.get("enabled"))
+    d["notify_when_empty"] = bool(d.get("notify_when_empty"))
     days = d.get("days") or []
     if isinstance(days, str):
         days = re.split(r"[,\s]+", days)

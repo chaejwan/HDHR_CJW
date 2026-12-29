@@ -212,6 +212,24 @@ class NotifyRenderTest(unittest.TestCase):
         self.assertIn("개발자 모집", text)
         self.assertIn("https://example.com/1", html)
 
+    def test_period_uses_the_send_time_zone(self):
+        """Actions 는 UTC 로 돌므로, 발견 시각은 발송 시간대(한국 시각)로 적어야 한다."""
+        kst = timezone(timedelta(hours=9))
+        line = notify_mod._period("2026-12-28T01:00:53+00:00", kst)
+        self.assertIn("12월 28일 10:00", line)
+
+    def test_empty_mail_names_sites_it_could_not_reach(self):
+        kst = timezone(timedelta(hours=9))
+        results = [{"site_name": "한화", "status": "error", "new_items": []},
+                   {"site_name": "SK", "status": "ok", "new_items": []}]
+        subject, text, _html = notify_mod.render_empty(
+            results, since="2026-12-24T23:00:54+00:00",
+            now=datetime(2026, 12, 28, 8, 3, tzinfo=kst), tz=kst)
+        self.assertIn("새 공고 없음 (12월 28일)", subject)
+        self.assertIn("12월 25일 08:00", text)
+        self.assertIn("한화", text)
+        self.assertNotIn("SK", text)
+
     def test_errors_go_to_the_admin_mail_only(self):
         """접속 실패 같은 운영 이야기는 공고 메일이 아니라 점검 안내 메일에 담긴다."""
         results = [
@@ -944,6 +962,75 @@ class DigestTest(unittest.TestCase):
         self.assertEqual(len(self.sent), 2)                 # 점검 안내만 추가로 나간다
         self.assertIn("점검", self.sent[1][0])
         self.assertEqual(store_mod.outbox(self.monitor.load_state())["alerts"], [])
+
+    def _turn_on_empty_mail(self):
+        cfg = self.monitor.load_config()
+        cfg["digest"]["notify_when_empty"] = True
+        self.monitor.save_config(cfg)
+
+    def test_empty_day_sends_no_new_mail_and_later_findings_wait(self):
+        """발송 시각에 새 공고가 없으면 '새 공고 없음' 을 보내고, 그날 뒤에 찾은 공고는 다음 회차로 모은다.
+
+        (12월 28일: 8시엔 보낼 게 없어 메일이 없다가, 10시에 찾은 공고가 그때 바로 나갔다.)
+        """
+        self._turn_on_empty_mail()
+        self._serve([self._item(1)])
+        self.monitor.run_check(notify=True)                 # 첫 확인: 기준만 저장, 메일 없음
+        self.assertEqual(self.sent, [])
+
+        state = self.monitor.load_state()
+        store_mod.outbox(state)["last_sent"] = "2020-01-01T00:00:00+09:00"   # 발송 시각이 지난 상태
+        self.monitor.save_state(state)
+        self.monitor.run_check(notify=True)                 # 발송 시각, 새 공고 없음
+        self.assertEqual(len(self.sent), 1)
+        self.assertIn("새 공고 없음", self.sent[0][0])
+        box = store_mod.outbox(self.monitor.load_state())
+        self.assertTrue(box["last_digest"])
+        self.assertEqual(box["last_sent"], box["last_digest"])
+
+        self.monitor.run_check(notify=True)                 # 같은 회차에 또 보내지 않는다
+        self.assertEqual(len(self.sent), 1)
+
+        self._serve([self._item(1), self._item(2)])         # 그 뒤에 찾은 공고
+        summary = self.monitor.run_check(notify=True)
+        self.assertEqual(len(self.sent), 1)                 # 낮에 바로 나가지 않고
+        self.assertEqual(summary["pending"]["items"], 1)    # 다음 발송 시각까지 모인다
+        self.assertIn("모아 두는 중", summary["email"]["skipped"])
+
+    def test_empty_day_mail_is_off_by_default(self):
+        self._serve([self._item(1)])
+        self.monitor.run_check(notify=True)
+        state = self.monitor.load_state()
+        store_mod.outbox(state)["last_sent"] = "2020-01-01T00:00:00+09:00"
+        self.monitor.save_state(state)
+        self.monitor.run_check(notify=True)
+        self.assertEqual(self.sent, [])
+
+    def test_failed_alert_mail_does_not_repeat_the_empty_mail(self):
+        """'새 공고 없음' 은 나갔는데 점검 안내가 실패해도, 다음 확인 때 '없음' 이 또 나가면 안 된다."""
+        self._turn_on_empty_mail()
+        self._serve([self._item(1)])
+        self.monitor.run_check(notify=True)
+        state = self.monitor.load_state()
+        box = store_mod.outbox(state)
+        box["alerts"] = [{"site_name": "테스트", "site_url": "u", "site_link": "u", "kind": "no_items",
+                          "label": "목록을 못 읽었습니다", "detail": "0건", "recovered": False}]
+        box["last_sent"] = "2020-01-01T00:00:00+09:00"
+        self.monitor.save_state(state)
+
+        def flaky(_cfg, to, subject, text, _html=""):
+            if "점검" in subject:
+                raise notify_mod.NotifyError("SMTP 오류")
+            self.sent.append((subject, text))
+        original = notify_mod.send
+        notify_mod.send = flaky
+        self.addCleanup(lambda: setattr(notify_mod, "send", original))
+
+        self.monitor.run_check(notify=True)
+        self.assertEqual([s for s, _t in self.sent], [self.sent[0][0]])
+        self.assertIn("새 공고 없음", self.sent[0][0])
+        self.monitor.run_check(notify=True)                 # 점검 안내만 다시 시도한다
+        self.assertEqual(len(self.sent), 1)
 
     def test_disabled_digest_sends_right_away(self):
         cfg = self.monitor.load_config()
