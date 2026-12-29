@@ -3056,17 +3056,50 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324",
      "date": "2027.01.22 15:00",
      "first_seen": "2026-12-28T02:57:00+00:00"
+    },
+    "bc6aad555f9f416c": {
+     "title": "[한화세미텍] 재무 담당 채용 (대리급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
+     "date": "2027.01.11 23:59",
+     "first_seen": "2026-12-29T03:00:41+00:00"
+    },
+    "39747e3fce437339": {
+     "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328",
+     "date": "2027.01.11 23:59",
+     "first_seen": "2026-12-29T03:00:41+00:00"
     }
    },
-   "last_check": "2026-12-29T01:00:56+00:00",
-   "last_success": "2026-12-28T21:00:53+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-29T03:00:41+00:00",
+   "last_success": "2026-12-29T03:00:41+00:00",
+   "last_status": "new",
+   "last_error": "",
    "last_method": "json",
-   "item_count": 36,
-   "fingerprint": "952e0a10c9c64b52",
+   "item_count": 38,
+   "fingerprint": "d5c4f680368c6099",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T03:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[한화세미텍] 재무 담당 채용 (대리급)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
+       "date": "2027.01.11 23:59"
+      },
+      {
+       "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328",
+       "date": "2027.01.11 23:59"
+      }
+     ]
+    },
     {
      "at": "2026-12-29T01:00:56+00:00",
      "status": "error",
@@ -3362,20 +3395,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-26T15:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 42,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 2,
+   "consecutive_errors": 0,
    "sample_titles": [
     "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
     "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
@@ -3388,7 +3411,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-28T02:57:00+00:00"
+   "last_new_at": "2026-12-29T03:00:41+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7599,8 +7622,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-29T01:03:22+00:00",
-   "last_success": "2026-12-29T01:03:22+00:00",
+   "last_check": "2026-12-29T03:00:42+00:00",
+   "last_success": "2026-12-29T03:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7608,6 +7631,16 @@
    "fingerprint": "06b3c66e41163e03",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T03:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T01:03:22+00:00",
      "status": "ok",
@@ -7895,16 +7928,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T15:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -12962,15 +12985,25 @@
      "first_seen": "2026-12-28T11:00:57+00:00"
     }
    },
-   "last_check": "2026-12-29T01:03:23+00:00",
-   "last_success": "2026-12-29T01:03:23+00:00",
+   "last_check": "2026-12-29T03:00:45+00:00",
+   "last_success": "2026-12-29T03:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 151,
-   "fingerprint": "bab79800786d6084",
+   "item_count": 147,
+   "fingerprint": "7b0809518b63c2a0",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T03:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 147,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T01:03:23+00:00",
      "status": "ok",
@@ -13275,16 +13308,6 @@
     },
     {
      "at": "2026-12-26T17:01:06+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 185,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T15:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15731,15 +15754,25 @@
      "first_seen": "2026-12-23T07:00:47+00:00"
     }
    },
-   "last_check": "2026-12-29T01:03:24+00:00",
-   "last_success": "2026-12-29T01:03:24+00:00",
+   "last_check": "2026-12-29T03:00:47+00:00",
+   "last_success": "2026-12-29T03:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 48,
-   "fingerprint": "642a33a1f5b506ac",
+   "fingerprint": "b2636d21b69ceda7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T03:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T01:03:24+00:00",
      "status": "ok",
@@ -16022,16 +16055,6 @@
     },
     {
      "at": "2026-12-26T17:01:07+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 53,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-26T15:00:54+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16864,15 +16887,25 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-29T01:03:25+00:00",
-   "last_success": "2026-12-29T01:03:25+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-29T03:00:48+00:00",
+   "last_success": "2026-12-29T03:00:48+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 4,
    "fingerprint": "0a51b4cc7002d857",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-29T03:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T01:03:25+00:00",
      "status": "new",
@@ -17174,16 +17207,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-26T15:00:56+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17212,6 +17235,24 @@
     "url": "https://www.samsungcareers.com/hr/?no=23734",
     "date": "2026.12.29 ~ 2027.01.11",
     "found_at": "2026-12-29T01:03:26+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화세미텍] 재무 담당 채용 (대리급)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
+    "date": "2027.01.11 23:59",
+    "found_at": "2026-12-29T03:00:50+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328",
+    "date": "2027.01.11 23:59",
+    "found_at": "2026-12-29T03:00:50+00:00"
    }
   ],
   "alerts": [],
@@ -17219,24 +17260,6 @@
   "last_sent": "2026-12-28T23:03:29+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화시스템 전사 OA 관리담당자 계약직 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20159",
-   "date": "2026.11.29 23:59",
-   "found_at": "2026-11-11T09:00:54+00:00"
-  },
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "한화시스템 디자이너(제안서, 홍보자료) 계약직 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20157",
-   "date": "2026.11.29 23:59",
-   "found_at": "2026-11-11T09:00:54+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21718,6 +21741,24 @@
    "url": "https://www.samsungcareers.com/hr/?no=23734",
    "date": "2026.12.29 ~ 2027.01.11",
    "found_at": "2026-12-29T01:03:26+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화세미텍] 재무 담당 채용 (대리급)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
+   "date": "2027.01.11 23:59",
+   "found_at": "2026-12-29T03:00:50+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328",
+   "date": "2027.01.11 23:59",
+   "found_at": "2026-12-29T03:00:50+00:00"
   }
  ]
 }

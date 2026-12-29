@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-29 10:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-29 12:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 273 · 한화 121 · 현대자동차 82 · 삼성 20 · 한화오션 4
 
@@ -10,6 +10,8 @@ SK 273 · 한화 121 · 현대자동차 82 · 삼성 20 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [\[한화세미텍\] 재무 담당 채용 \(대리급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329) | 2027-01-11 23:59 | 2026-12-29 12:00 |
+| 한화 | [\[한화세미텍\] 재무 담당 채용 \(과\~차장급\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328) | 2027-01-11 23:59 | 2026-12-29 12:00 |
 | 삼성 | [삼성전자 DX부문 경력사원 채용\(가스안전관리, 물리치료사\)](https://www.samsungcareers.com/hr/?no=23734) | 2026-12-29 \~ 2027-01-11 | 2026-12-29 10:03 |
 | SK | [SK플라즈마 QC팀 계약직 신입 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262784) | — | 2026-12-28 20:01 |
 | 한화 | [2026 한화솔루션 인사이트부문 사업지원실 구매\&DT팀 경력직 채용\(정규직\)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324) | 2027-01-22 15:00 | 2026-12-28 11:57 |
@@ -507,6 +509,4 @@ SK 273 · 한화 121 · 현대자동차 82 · 삼성 20 · 한화오션 4
 | 현대자동차 | [\[아르바이트\] 연말정산 및 퇴직자 정산 사무보조 \(울산공장\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=95) | 2026-11-25 | 2026-11-12 10:00 |
 | 현대자동차 | [\[아르바이트\] 연말정산 및 퇴직자 정산 사무보조 \(양재본사\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=93) | 2026-11-25 | 2026-11-12 10:00 |
 | 현대자동차 | [\[아르바이트\] 연말정산 및 퇴직자 정산 사무보조 \(남양연구소\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=94) | 2026-11-25 | 2026-11-12 10:00 |
-| 한화 | [한화시스템 전사 OA 관리담당자 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20159) | 2026-11-29 23:59 | 2026-11-11 18:00 |
-| 한화 | [한화시스템 디자이너\(제안서, 홍보자료\) 계약직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20157) | 2026-11-29 23:59 | 2026-11-11 18:00 |
 | SK | [\[SK디앤디\] 안전보건 담당 경력직 채용](https://www.skcareers.com/Recruit/Detail/R262482) | — | 2026-11-11 18:00 |
