@@ -3076,8 +3076,8 @@
      "first_seen": "2026-12-29T09:00:45+00:00"
     }
    },
-   "last_check": "2026-12-29T23:00:42+00:00",
-   "last_success": "2026-12-29T23:00:42+00:00",
+   "last_check": "2026-12-30T01:00:42+00:00",
+   "last_success": "2026-12-30T01:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3085,6 +3085,16 @@
    "fingerprint": "6610633bd2085d1b",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T01:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T23:00:42+00:00",
      "status": "ok",
@@ -3390,16 +3400,6 @@
     },
     {
      "at": "2026-12-27T17:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 40,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T15:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7634,8 +7634,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-29T23:00:43+00:00",
-   "last_success": "2026-12-29T23:00:43+00:00",
+   "last_check": "2026-12-30T01:00:44+00:00",
+   "last_success": "2026-12-30T01:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7643,6 +7643,16 @@
    "fingerprint": "be2450dc45c6dc82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T01:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T23:00:43+00:00",
      "status": "ok",
@@ -7925,16 +7935,6 @@
     },
     {
      "at": "2026-12-27T17:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T15:00:42+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13001,17 +13001,50 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262826",
      "date": "",
      "first_seen": "2026-12-29T11:00:45+00:00"
+    },
+    "d37c73bbeebb85cd": {
+     "title": "급여 및 복리후생 담당자 채용 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262827",
+     "date": "",
+     "first_seen": "2026-12-30T01:00:54+00:00"
+    },
+    "998e19f2600b91a6": {
+     "title": "채용 및 인사운영 담당자 채용 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262828",
+     "date": "",
+     "first_seen": "2026-12-30T01:00:54+00:00"
     }
    },
-   "last_check": "2026-12-29T23:00:46+00:00",
-   "last_success": "2026-12-29T23:00:46+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-30T01:00:54+00:00",
+   "last_success": "2026-12-30T01:00:54+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 140,
-   "fingerprint": "730a5116d3c7474b",
+   "item_count": 142,
+   "fingerprint": "9719ecac57e9271a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T01:00:54+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 2,
+     "item_count": 142,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "급여 및 복리후생 담당자 채용 (계약직)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262827",
+       "date": ""
+      },
+      {
+       "title": "채용 및 인사운영 담당자 채용 (계약직)",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262828",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-29T23:00:46+00:00",
      "status": "ok",
@@ -13329,16 +13362,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T15:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 153,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13355,7 +13378,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-29T11:00:45+00:00"
+   "last_new_at": "2026-12-30T01:00:54+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15776,17 +15799,39 @@
      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
      "date": "20270322",
      "first_seen": "2026-12-23T07:00:47+00:00"
+    },
+    "0202e8811ac8790c": {
+     "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
+     "date": "20270107",
+     "first_seen": "2026-12-30T01:00:55+00:00"
     }
    },
-   "last_check": "2026-12-29T23:00:47+00:00",
-   "last_success": "2026-12-29T23:00:47+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-30T01:00:55+00:00",
+   "last_success": "2026-12-30T01:00:55+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 46,
-   "fingerprint": "a0afea9954b0726a",
+   "item_count": 48,
+   "fingerprint": "272028c3bd5acf56",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T01:00:55+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
+       "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
+       "date": "20270107"
+      }
+     ]
+    },
     {
      "at": "2026-12-29T23:00:47+00:00",
      "status": "ok",
@@ -16076,16 +16121,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T15:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 50,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -16102,7 +16137,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-23T07:00:47+00:00"
+   "last_new_at": "2026-12-30T01:00:55+00:00"
   },
   "samsungcareers-com-hr": {
    "seen": {
@@ -16911,8 +16946,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-29T23:00:49+00:00",
-   "last_success": "2026-12-29T23:00:49+00:00",
+   "last_check": "2026-12-30T01:00:57+00:00",
+   "last_success": "2026-12-30T01:00:57+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16920,6 +16955,16 @@
    "fingerprint": "fb65e6c6948304cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T01:00:57+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-29T23:00:49+00:00",
      "status": "ok",
@@ -17221,16 +17266,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T15:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17250,40 +17285,41 @@
   }
  },
  "outbox": {
-  "items": [],
+  "items": [
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "급여 및 복리후생 담당자 채용 (계약직)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262827",
+    "date": "",
+    "found_at": "2026-12-30T01:00:59+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "채용 및 인사운영 담당자 채용 (계약직)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262828",
+    "date": "",
+    "found_at": "2026-12-30T01:00:59+00:00"
+   },
+   {
+    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+    "site_name": "현대자동차",
+    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+    "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
+    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
+    "date": "20270107",
+    "found_at": "2026-12-30T01:00:59+00:00"
+   }
+  ],
   "alerts": [],
-  "since": "",
+  "since": "2026-12-30T01:00:59+00:00",
   "last_sent": "2026-12-29T23:00:53+00:00",
   "last_digest": "2026-12-29T23:00:53+00:00"
  },
  "archive": [
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "보안 진단 엔지니어",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262485",
-   "date": "",
-   "found_at": "2026-11-12T01:00:44+00:00"
-  },
-  {
-   "site_id": "sk-sk-careers",
-   "site_name": "SK",
-   "site_link": "https://www.skcareers.com/Recruit",
-   "title": "Sr. SNS 마케팅 담당자",
-   "url": "https://www.skcareers.com/Recruit/Detail/R262486",
-   "date": "",
-   "found_at": "2026-11-12T01:00:44+00:00"
-  },
-  {
-   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-   "site_name": "현대자동차",
-   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "title": "[아르바이트] 연말정산 및 퇴직자 정산 사무보조 (울산공장)",
-   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=95",
-   "date": "20261125",
-   "found_at": "2026-11-12T01:00:44+00:00"
-  },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
@@ -21756,6 +21792,33 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262826",
    "date": "",
    "found_at": "2026-12-29T11:00:50+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "급여 및 복리후생 담당자 채용 (계약직)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262827",
+   "date": "",
+   "found_at": "2026-12-30T01:00:59+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "채용 및 인사운영 담당자 채용 (계약직)",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262828",
+   "date": "",
+   "found_at": "2026-12-30T01:00:59+00:00"
+  },
+  {
+   "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
+   "site_name": "현대자동차",
+   "site_link": "https://talent.hyundai.com/apply/applyList.hc",
+   "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
+   "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
+   "date": "20270107",
+   "found_at": "2026-12-30T01:00:59+00:00"
   }
  ]
 }

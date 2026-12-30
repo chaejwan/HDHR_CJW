@@ -1,20 +1,20 @@
 {
- "at": "2026-12-29T23:00:51+00:00",
+ "at": "2026-12-30T01:00:59+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 3,
  "email": {
-  "sent": true,
+  "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 3건 · 점검 0건). 12-31 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 3,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-30T01:00:59+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52632590455",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52650745190",
  "results": [
   {
    "site_id": "hanwhain",
@@ -45,24 +45,41 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 140,
+   "status": "new",
+   "item_count": 142,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "급여 및 복리후생 담당자 채용 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262827",
+     "date": ""
+    },
+    {
+     "title": "채용 및 인사운영 담당자 채용 (계약직)",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262828",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "ok",
-   "item_count": 46,
+   "status": "new",
+   "item_count": 48,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
+     "date": "20270107"
+    }
+   ]
   },
   {
    "site_id": "samsungcareers-com-hr",
