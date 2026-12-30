@@ -2,14 +2,15 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-30 16:03** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-30 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 274 · 한화 122 · 현대자동차 80 · 삼성 20 · 한화오션 4
+SK 275 · 한화 121 · 현대자동차 80 · 삼성 20 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [Voice AI Application 테스트 및 품질 관리 담당자](https://www.skcareers.com/Recruit/Detail/R262838) | — | 2026-12-30 18:00 |
 | SK | [QA Manager](https://www.skcareers.com/Recruit/Detail/R262829) | — | 2026-12-30 12:01 |
 | SK | [Automotive Cybersecurity Manager](https://www.skcareers.com/Recruit/Detail/R262830) | — | 2026-12-30 12:01 |
 | SK | [급여 및 복리후생 담당자 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262827) | — | 2026-12-30 10:00 |
@@ -504,7 +505,6 @@ SK 274 · 한화 122 · 현대자동차 80 · 삼성 20 · 한화오션 4
 | SK | [설비\(Utility\) 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262454) | — | 2026-11-12 14:00 |
 | SK | [반도체 Utility AX 시스템 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262455) | — | 2026-11-12 14:00 |
 | SK | [반도체 R\&D 시스템 어플리케이션 설계 및 리딩 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262477) | — | 2026-11-12 14:00 |
-| 한화 | [\[한화투자증권\] 오퍼레이션팀\_법인결제 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20166) | 2026-11-25 15:00 | 2026-11-12 12:00 |
 | 한화 | [\[한화투자증권\] 오퍼레이션팀\_본사 텔러 직무 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20165) | 2026-11-25 15:00 | 2026-11-12 12:00 |
 | SK | [\[SK에어플러스\] 용인 BSGS Operator\(교대\)](https://www.skcareers.com/Recruit/Detail/R262487) | — | 2026-11-12 12:00 |
 | SK | [\[SK에어플러스\] 용인 기계 테크니션](https://www.skcareers.com/Recruit/Detail/R262488) | — | 2026-11-12 12:00 |

@@ -3076,15 +3076,25 @@
      "first_seen": "2026-12-29T09:00:45+00:00"
     }
    },
-   "last_check": "2026-12-30T07:00:43+00:00",
-   "last_success": "2026-12-30T05:00:40+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2026-12-30T09:00:44+00:00",
+   "last_success": "2026-12-30T09:00:44+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
-   "item_count": 38,
-   "fingerprint": "6610633bd2085d1b",
+   "item_count": 37,
+   "fingerprint": "b27d3da8fca806ee",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T09:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T07:00:43+00:00",
      "status": "error",
@@ -3397,26 +3407,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-27T23:00:50+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 1,
+   "consecutive_errors": 0,
    "sample_titles": [
-    "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
-    "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
     "[한화이센셜] 후공정(Laser) 경력사원 채용",
     "한화손보(주) 계약직 채용 - GA지점 총무 채용(서울)",
-    "한화손보(주) 계약직 채용 - GA지점 총무 채용(충북)"
+    "한화손보(주) 계약직 채용 - GA지점 총무 채용(충북)",
+    "[한화오션에코텍] 의장설계 신입/경력 채용",
+    "[경영지원] 정보보호 경력사원 채용"
    ],
    "health": {
     "issue": "",
@@ -7634,8 +7634,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T07:03:11+00:00",
-   "last_success": "2026-12-30T07:03:11+00:00",
+   "last_check": "2026-12-30T09:00:45+00:00",
+   "last_success": "2026-12-30T09:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7643,6 +7643,16 @@
    "fingerprint": "be2450dc45c6dc82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T09:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T07:03:11+00:00",
      "status": "ok",
@@ -7929,16 +7939,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T23:03:16+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 16,
      "error": "",
      "note": "",
      "new": []
@@ -13025,17 +13025,39 @@
      "url": "https://www.skcareers.com/Recruit/Detail/R262830",
      "date": "",
      "first_seen": "2026-12-30T03:01:08+00:00"
+    },
+    "4cd5366a2c6a4348": {
+     "title": "Voice AI Application 테스트 및 품질 관리 담당자",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262838",
+     "date": "",
+     "first_seen": "2026-12-30T09:00:47+00:00"
     }
    },
-   "last_check": "2026-12-30T07:03:17+00:00",
-   "last_success": "2026-12-30T07:03:17+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-30T09:00:47+00:00",
+   "last_success": "2026-12-30T09:00:47+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 131,
-   "fingerprint": "b45e9b7a7bf38215",
+   "item_count": 132,
+   "fingerprint": "3663db2baf9b85a8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T09:00:47+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 132,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "Voice AI Application 테스트 및 품질 관리 담당자",
+       "url": "https://www.skcareers.com/Recruit/Detail/R262838",
+       "date": ""
+      }
+     ]
+    },
     {
      "at": "2026-12-30T07:03:17+00:00",
      "status": "ok",
@@ -13375,16 +13397,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-27T23:03:18+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 153,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -13401,7 +13413,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-30T03:01:08+00:00"
+   "last_new_at": "2026-12-30T09:00:47+00:00"
   },
   "talent-hyundai-com-apply-applylist-hc-nf": {
    "seen": {
@@ -15830,15 +15842,25 @@
      "first_seen": "2026-12-30T01:00:55+00:00"
     }
    },
-   "last_check": "2026-12-30T07:03:19+00:00",
-   "last_success": "2026-12-30T07:03:19+00:00",
+   "last_check": "2026-12-30T09:00:48+00:00",
+   "last_success": "2026-12-30T09:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 48,
-   "fingerprint": "b70c799a232941c7",
+   "fingerprint": "0d01f8e8a97778ef",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T09:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T07:03:19+00:00",
      "status": "ok",
@@ -16127,16 +16149,6 @@
     },
     {
      "at": "2026-12-28T01:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 50,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-27T23:03:19+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16969,8 +16981,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-30T07:03:21+00:00",
-   "last_success": "2026-12-30T07:03:21+00:00",
+   "last_check": "2026-12-30T09:00:50+00:00",
+   "last_success": "2026-12-30T09:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16978,6 +16990,16 @@
    "fingerprint": "fb65e6c6948304cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T09:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T07:03:21+00:00",
      "status": "ok",
@@ -17279,16 +17301,6 @@
        "date": "2026.12.28 ~ 2027.01.15"
       }
      ]
-    },
-    {
-     "at": "2026-12-27T23:03:22+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17353,6 +17365,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262830",
     "date": "",
     "found_at": "2026-12-30T03:01:11+00:00"
+   },
+   {
+    "site_id": "sk-sk-careers",
+    "site_name": "SK",
+    "site_link": "https://www.skcareers.com/Recruit",
+    "title": "Voice AI Application 테스트 및 품질 관리 담당자",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262838",
+    "date": "",
+    "found_at": "2026-12-30T09:00:51+00:00"
    }
   ],
   "alerts": [],
@@ -17361,15 +17382,6 @@
   "last_digest": "2026-12-29T23:00:53+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] 오퍼레이션팀_법인결제 직무 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20166",
-   "date": "2026.11.25 15:00",
-   "found_at": "2026-11-12T03:00:51+00:00"
-  },
   {
    "site_id": "hanwhain",
    "site_name": "한화",
@@ -21860,6 +21872,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262830",
    "date": "",
    "found_at": "2026-12-30T03:01:11+00:00"
+  },
+  {
+   "site_id": "sk-sk-careers",
+   "site_name": "SK",
+   "site_link": "https://www.skcareers.com/Recruit",
+   "title": "Voice AI Application 테스트 및 품질 관리 담당자",
+   "url": "https://www.skcareers.com/Recruit/Detail/R262838",
+   "date": "",
+   "found_at": "2026-12-30T09:00:51+00:00"
   }
  ]
 }
