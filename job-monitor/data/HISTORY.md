@@ -2,7 +2,7 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-30 22:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-31 00:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
 SK 275 · 한화 121 · 현대자동차 80 · 삼성 20 · 한화오션 4
 
@@ -10,6 +10,9 @@ SK 275 · 한화 121 · 현대자동차 80 · 삼성 20 · 한화오션 4
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [\[엔솔브\] 태양광 발전사업 사업기획 및 운영관리\(O\&M\) 경력 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262794) | — | 2026-12-31 00:00 |
+| SK | [통합자산관리플랫폼 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262793) | — | 2026-12-31 00:00 |
+| SK | [SAP BC Module 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262802) | — | 2026-12-31 00:00 |
 | 한화 | [한화문화재단, 퐁피두센터 한화 아트상품 MD 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20337) | 2027-01-13 15:00 | 2026-12-30 20:00 |
 | SK | [Voice AI Application 테스트 및 품질 관리 담당자](https://www.skcareers.com/Recruit/Detail/R262838) | — | 2026-12-30 18:00 |
 | SK | [QA Manager](https://www.skcareers.com/Recruit/Detail/R262829) | — | 2026-12-30 12:01 |
@@ -506,7 +509,4 @@ SK 275 · 한화 121 · 현대자동차 80 · 삼성 20 · 한화오션 4
 | SK | [설비\(Utility\) 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262454) | — | 2026-11-12 14:00 |
 | SK | [반도체 Utility AX 시스템 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262455) | — | 2026-11-12 14:00 |
 | SK | [반도체 R\&D 시스템 어플리케이션 설계 및 리딩 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262477) | — | 2026-11-12 14:00 |
-| SK | [\[SK에어플러스\] 용인 BSGS Operator\(교대\)](https://www.skcareers.com/Recruit/Detail/R262487) | — | 2026-11-12 12:00 |
-| SK | [\[SK에어플러스\] 용인 기계 테크니션](https://www.skcareers.com/Recruit/Detail/R262488) | — | 2026-11-12 12:00 |
-| SK | [\[SK에어플러스\] 용인 전/계장 테크니션](https://www.skcareers.com/Recruit/Detail/R262489) | — | 2026-11-12 12:00 |
 | SK | [SK플라즈마 생산 계약직 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262491) | — | 2026-11-12 12:00 |

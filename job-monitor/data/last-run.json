@@ -1,20 +1,20 @@
 {
- "at": "2026-12-30T13:00:58+00:00",
+ "at": "2026-12-30T15:00:52+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 3,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 7건 · 점검 0건). 12-31 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 10건 · 점검 0건). 12-31 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 7,
+  "items": 10,
   "alerts": 0,
   "since": "2026-12-30T01:00:59+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52755180063",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52775797797",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +22,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 38,
+   "item_count": 37,
    "method": "json",
    "note": "",
    "error": "",
@@ -45,12 +45,28 @@
    "site_name": "SK",
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
-   "status": "ok",
-   "item_count": 132,
+   "status": "new",
+   "item_count": 133,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[엔솔브] 태양광 발전사업 사업기획 및 운영관리(O&M) 경력 구성원 채용",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262794",
+     "date": ""
+    },
+    {
+     "title": "통합자산관리플랫폼 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262793",
+     "date": ""
+    },
+    {
+     "title": "SAP BC Module 전문가 영입",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262802",
+     "date": ""
+    }
+   ]
   },
   {
    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
@@ -58,7 +74,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 48,
+   "item_count": 46,
    "method": "json",
    "note": "",
    "error": "",
