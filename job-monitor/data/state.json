@@ -3082,8 +3082,8 @@
      "first_seen": "2026-12-30T11:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T20:43:11+00:00",
-   "last_success": "2026-12-30T20:43:11+00:00",
+   "last_check": "2026-12-30T23:00:44+00:00",
+   "last_success": "2026-12-30T23:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3091,6 +3091,16 @@
    "fingerprint": "d42c0c9c3417c36c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T23:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T20:43:11+00:00",
      "status": "ok",
@@ -3396,16 +3406,6 @@
     },
     {
      "at": "2026-12-28T13:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 37,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T11:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -7640,8 +7640,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T20:43:12+00:00",
-   "last_success": "2026-12-30T20:43:12+00:00",
+   "last_check": "2026-12-30T23:00:45+00:00",
+   "last_success": "2026-12-30T23:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7649,6 +7649,16 @@
    "fingerprint": "4433b108a801ce63",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T23:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T20:43:12+00:00",
      "status": "ok",
@@ -7931,16 +7941,6 @@
     },
     {
      "at": "2026-12-28T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T11:00:44+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13057,8 +13057,8 @@
      "first_seen": "2026-12-30T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-30T20:43:17+00:00",
-   "last_success": "2026-12-30T20:43:17+00:00",
+   "last_check": "2026-12-30T23:00:50+00:00",
+   "last_success": "2026-12-30T23:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -13066,6 +13066,16 @@
    "fingerprint": "369663d24cea4934",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T23:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 133,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T20:43:17+00:00",
      "status": "ok",
@@ -13405,22 +13415,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-28T11:00:57+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 157,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "SK플라즈마 QC팀 계약직 신입 구성원 채용",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262784",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15866,8 +15860,8 @@
      "first_seen": "2026-12-30T01:00:55+00:00"
     }
    },
-   "last_check": "2026-12-30T20:43:18+00:00",
-   "last_success": "2026-12-30T20:43:18+00:00",
+   "last_check": "2026-12-30T23:00:51+00:00",
+   "last_success": "2026-12-30T23:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15875,6 +15869,16 @@
    "fingerprint": "1fd66783bbed73e9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T23:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 46,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T20:43:18+00:00",
      "status": "ok",
@@ -16163,16 +16167,6 @@
     },
     {
      "at": "2026-12-28T13:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 50,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T11:00:59+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -17005,8 +16999,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-30T20:43:20+00:00",
-   "last_success": "2026-12-30T20:43:20+00:00",
+   "last_check": "2026-12-30T23:00:53+00:00",
+   "last_success": "2026-12-30T23:00:53+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -17014,6 +17008,16 @@
    "fingerprint": "ebb3e6b1abe36b15",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T23:00:53+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T20:43:20+00:00",
      "status": "ok",
@@ -17309,16 +17313,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-28T11:01:01+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17338,102 +17332,11 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "급여 및 복리후생 담당자 채용 (계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262827",
-    "date": "",
-    "found_at": "2026-12-30T01:00:59+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "채용 및 인사운영 담당자 채용 (계약직)",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262828",
-    "date": "",
-    "found_at": "2026-12-30T01:00:59+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
-    "date": "20270107",
-    "found_at": "2026-12-30T01:00:59+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "QA Manager",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262829",
-    "date": "",
-    "found_at": "2026-12-30T03:01:11+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Automotive Cybersecurity Manager",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262830",
-    "date": "",
-    "found_at": "2026-12-30T03:01:11+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "Voice AI Application 테스트 및 품질 관리 담당자",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262838",
-    "date": "",
-    "found_at": "2026-12-30T09:00:51+00:00"
-   },
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "한화문화재단, 퐁피두센터 한화 아트상품 MD 채용",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20337",
-    "date": "2027.01.13 15:00",
-    "found_at": "2026-12-30T11:00:48+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "[엔솔브] 태양광 발전사업 사업기획 및 운영관리(O&M) 경력 구성원 채용",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262794",
-    "date": "",
-    "found_at": "2026-12-30T15:00:52+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "통합자산관리플랫폼 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262793",
-    "date": "",
-    "found_at": "2026-12-30T15:00:52+00:00"
-   },
-   {
-    "site_id": "sk-sk-careers",
-    "site_name": "SK",
-    "site_link": "https://www.skcareers.com/Recruit",
-    "title": "SAP BC Module 전문가 영입",
-    "url": "https://www.skcareers.com/Recruit/Detail/R262802",
-    "date": "",
-    "found_at": "2026-12-30T15:00:52+00:00"
-   }
-  ],
+  "items": [],
   "alerts": [],
-  "since": "2026-12-30T01:00:59+00:00",
-  "last_sent": "2026-12-29T23:00:53+00:00",
-  "last_digest": "2026-12-29T23:00:53+00:00"
+  "since": "",
+  "last_sent": "2026-12-30T23:00:56+00:00",
+  "last_digest": "2026-12-30T23:00:56+00:00"
  },
  "archive": [
   {
