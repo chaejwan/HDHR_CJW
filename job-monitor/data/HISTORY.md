@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-30 10:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-30 12:01** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 272 · 한화 122 · 현대자동차 82 · 삼성 20 · 한화오션 4
+SK 274 · 한화 122 · 현대자동차 80 · 삼성 20 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| SK | [QA Manager](https://www.skcareers.com/Recruit/Detail/R262829) | — | 2026-12-30 12:01 |
+| SK | [Automotive Cybersecurity Manager](https://www.skcareers.com/Recruit/Detail/R262830) | — | 2026-12-30 12:01 |
 | SK | [급여 및 복리후생 담당자 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262827) | — | 2026-12-30 10:00 |
 | SK | [채용 및 인사운영 담당자 채용 \(계약직\)](https://www.skcareers.com/Recruit/Detail/R262828) | — | 2026-12-30 10:00 |
 | 현대자동차 | [\[계약직\] 고양하이테크센터 고객응대 및 수납](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327) | 2027-01-07 | 2026-12-30 10:00 |
@@ -508,5 +510,3 @@ SK 272 · 한화 122 · 현대자동차 82 · 삼성 20 · 한화오션 4
 | SK | [\[SK에어플러스\] 용인 기계 테크니션](https://www.skcareers.com/Recruit/Detail/R262488) | — | 2026-11-12 12:00 |
 | SK | [\[SK에어플러스\] 용인 전/계장 테크니션](https://www.skcareers.com/Recruit/Detail/R262489) | — | 2026-11-12 12:00 |
 | SK | [SK플라즈마 생산 계약직 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262491) | — | 2026-11-12 12:00 |
-| 현대자동차 | [\[아르바이트\] 연말정산 및 퇴직자 정산 사무보조 \(양재본사\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=93) | 2026-11-25 | 2026-11-12 10:00 |
-| 현대자동차 | [\[아르바이트\] 연말정산 및 퇴직자 정산 사무보조 \(남양연구소\)](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N4&recuCls=94) | 2026-11-25 | 2026-11-12 10:00 |

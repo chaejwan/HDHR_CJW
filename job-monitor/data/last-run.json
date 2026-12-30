@@ -1,20 +1,20 @@
 {
- "at": "2026-12-30T01:00:59+00:00",
+ "at": "2026-12-30T03:01:11+00:00",
  "checked": 5,
- "new_total": 3,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 3건 · 점검 0건). 12-31 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 5건 · 점검 0건). 12-31 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 3,
+  "items": 5,
   "alerts": 0,
   "since": "2026-12-30T01:00:59+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52650745190",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52667374862",
  "results": [
   {
    "site_id": "hanwhain",
@@ -46,19 +46,19 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "new",
-   "item_count": 142,
+   "item_count": 144,
    "method": "json",
    "note": "",
    "error": "",
    "new_items": [
     {
-     "title": "급여 및 복리후생 담당자 채용 (계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262827",
+     "title": "QA Manager",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262829",
      "date": ""
     },
     {
-     "title": "채용 및 인사운영 담당자 채용 (계약직)",
-     "url": "https://www.skcareers.com/Recruit/Detail/R262828",
+     "title": "Automotive Cybersecurity Manager",
+     "url": "https://www.skcareers.com/Recruit/Detail/R262830",
      "date": ""
     }
    ]
@@ -68,18 +68,12 @@
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "new",
+   "status": "ok",
    "item_count": 48,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": [
-    {
-     "title": "[계약직] 고양하이테크센터 고객응대 및 수납",
-     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=327",
-     "date": "20270107"
-    }
-   ]
+   "new_items": []
   },
   {
    "site_id": "samsungcareers-com-hr",
