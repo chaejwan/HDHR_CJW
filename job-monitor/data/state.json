@@ -3082,15 +3082,25 @@
      "first_seen": "2026-12-30T11:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T11:00:41+00:00",
-   "last_success": "2026-12-30T11:00:41+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-30T13:00:45+00:00",
+   "last_success": "2026-12-30T13:00:45+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 38,
    "fingerprint": "0502107ae8d2289a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T13:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T11:00:41+00:00",
      "status": "new",
@@ -3403,22 +3413,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-28T02:57:00+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 39,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "2026 한화솔루션 인사이트부문 사업지원실 구매&DT팀 경력직 채용(정규직)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20324",
-       "date": "2027.01.22 15:00"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7646,8 +7640,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T11:00:42+00:00",
-   "last_success": "2026-12-30T11:00:42+00:00",
+   "last_check": "2026-12-30T13:00:46+00:00",
+   "last_success": "2026-12-30T13:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7655,6 +7649,16 @@
    "fingerprint": "be2450dc45c6dc82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T13:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T11:00:42+00:00",
      "status": "ok",
@@ -7937,16 +7941,6 @@
     },
     {
      "at": "2026-12-28T05:00:40+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T02:57:01+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13045,8 +13039,8 @@
      "first_seen": "2026-12-30T09:00:47+00:00"
     }
    },
-   "last_check": "2026-12-30T11:00:44+00:00",
-   "last_success": "2026-12-30T11:00:44+00:00",
+   "last_check": "2026-12-30T13:00:54+00:00",
+   "last_success": "2026-12-30T13:00:54+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -13054,6 +13048,16 @@
    "fingerprint": "3663db2baf9b85a8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T13:00:54+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 132,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T11:00:44+00:00",
      "status": "ok",
@@ -13376,16 +13380,6 @@
     },
     {
      "at": "2026-12-28T05:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 156,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T02:57:07+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -15838,15 +15832,25 @@
      "first_seen": "2026-12-30T01:00:55+00:00"
     }
    },
-   "last_check": "2026-12-30T11:00:45+00:00",
-   "last_success": "2026-12-30T11:00:45+00:00",
+   "last_check": "2026-12-30T13:00:55+00:00",
+   "last_success": "2026-12-30T13:00:55+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 48,
-   "fingerprint": "8d28bc60638104dc",
+   "fingerprint": "3e6d5330605f8702",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T13:00:55+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T11:00:45+00:00",
      "status": "ok",
@@ -16135,16 +16139,6 @@
     },
     {
      "at": "2026-12-28T05:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 50,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T02:57:08+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16977,8 +16971,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-30T11:00:46+00:00",
-   "last_success": "2026-12-30T11:00:46+00:00",
+   "last_check": "2026-12-30T13:00:57+00:00",
+   "last_success": "2026-12-30T13:00:57+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16986,6 +16980,16 @@
    "fingerprint": "fb65e6c6948304cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T13:00:57+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T11:00:46+00:00",
      "status": "ok",
@@ -17274,16 +17278,6 @@
     },
     {
      "at": "2026-12-28T05:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T02:57:10+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
