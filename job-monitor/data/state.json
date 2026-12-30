@@ -3074,17 +3074,39 @@
      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20330",
      "date": "2027.01.04 12:00",
      "first_seen": "2026-12-29T09:00:45+00:00"
+    },
+    "494f61119f3bce39": {
+     "title": "한화문화재단, 퐁피두센터 한화 아트상품 MD 채용",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20337",
+     "date": "2027.01.13 15:00",
+     "first_seen": "2026-12-30T11:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T09:00:44+00:00",
-   "last_success": "2026-12-30T09:00:44+00:00",
-   "last_status": "ok",
+   "last_check": "2026-12-30T11:00:41+00:00",
+   "last_success": "2026-12-30T11:00:41+00:00",
+   "last_status": "new",
    "last_error": "",
    "last_method": "json",
-   "item_count": 37,
-   "fingerprint": "b27d3da8fca806ee",
+   "item_count": 38,
+   "fingerprint": "0502107ae8d2289a",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T11:00:41+00:00",
+     "status": "new",
+     "reset": false,
+     "new_count": 1,
+     "item_count": 38,
+     "error": "",
+     "note": "",
+     "new": [
+      {
+       "title": "한화문화재단, 퐁피두센터 한화 아트상품 MD 채용",
+       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20337",
+       "date": "2027.01.13 15:00"
+      }
+     ]
+    },
     {
      "at": "2026-12-30T09:00:44+00:00",
      "status": "ok",
@@ -3397,16 +3419,6 @@
        "date": "2027.01.22 15:00"
       }
      ]
-    },
-    {
-     "at": "2026-12-28T01:00:41+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -3423,7 +3435,7 @@
     "detail": "",
     "since": ""
    },
-   "last_new_at": "2026-12-29T09:00:45+00:00"
+   "last_new_at": "2026-12-30T11:00:41+00:00"
   },
   "recruit-hanwhaocean-com-ko-intro-5089e10": {
    "seen": {
@@ -7634,8 +7646,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T09:00:45+00:00",
-   "last_success": "2026-12-30T09:00:45+00:00",
+   "last_check": "2026-12-30T11:00:42+00:00",
+   "last_success": "2026-12-30T11:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7643,6 +7655,16 @@
    "fingerprint": "be2450dc45c6dc82",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T11:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T09:00:45+00:00",
      "status": "ok",
@@ -7925,16 +7947,6 @@
     },
     {
      "at": "2026-12-28T02:57:01+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T01:00:43+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13033,15 +13045,25 @@
      "first_seen": "2026-12-30T09:00:47+00:00"
     }
    },
-   "last_check": "2026-12-30T09:00:47+00:00",
-   "last_success": "2026-12-30T09:00:47+00:00",
-   "last_status": "new",
+   "last_check": "2026-12-30T11:00:44+00:00",
+   "last_success": "2026-12-30T11:00:44+00:00",
+   "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 132,
    "fingerprint": "3663db2baf9b85a8",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T11:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 132,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T09:00:47+00:00",
      "status": "new",
@@ -13371,32 +13393,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-28T01:00:46+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 3,
-     "item_count": 156,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "2027년 발전소 기술공무 경력구성원 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262811",
-       "date": ""
-      },
-      {
-       "title": "2027년 안전보건직무 신입구성원 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262818",
-       "date": ""
-      },
-      {
-       "title": "2027년 안전보건직무 경력구성원 영입",
-       "url": "https://www.skcareers.com/Recruit/Detail/R262821",
-       "date": ""
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -15842,15 +15838,25 @@
      "first_seen": "2026-12-30T01:00:55+00:00"
     }
    },
-   "last_check": "2026-12-30T09:00:48+00:00",
-   "last_success": "2026-12-30T09:00:48+00:00",
+   "last_check": "2026-12-30T11:00:45+00:00",
+   "last_success": "2026-12-30T11:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 48,
-   "fingerprint": "0d01f8e8a97778ef",
+   "fingerprint": "8d28bc60638104dc",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T11:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 48,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T09:00:48+00:00",
      "status": "ok",
@@ -16139,16 +16145,6 @@
     },
     {
      "at": "2026-12-28T02:57:08+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 50,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T01:00:48+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16981,8 +16977,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-30T09:00:50+00:00",
-   "last_success": "2026-12-30T09:00:50+00:00",
+   "last_check": "2026-12-30T11:00:46+00:00",
+   "last_success": "2026-12-30T11:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16990,6 +16986,16 @@
    "fingerprint": "fb65e6c6948304cf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-30T11:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T09:00:50+00:00",
      "status": "ok",
@@ -17285,22 +17291,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-28T01:00:50+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "에스원 경력사원 채용(시설관리,부동산자산관리)",
-       "url": "https://www.samsungcareers.com/hr/?no=23628",
-       "date": "2026.12.28 ~ 2027.01.15"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -17374,6 +17364,15 @@
     "url": "https://www.skcareers.com/Recruit/Detail/R262838",
     "date": "",
     "found_at": "2026-12-30T09:00:51+00:00"
+   },
+   {
+    "site_id": "hanwhain",
+    "site_name": "한화",
+    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+    "title": "한화문화재단, 퐁피두센터 한화 아트상품 MD 채용",
+    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20337",
+    "date": "2027.01.13 15:00",
+    "found_at": "2026-12-30T11:00:48+00:00"
    }
   ],
   "alerts": [],
@@ -17382,15 +17381,6 @@
   "last_digest": "2026-12-29T23:00:53+00:00"
  },
  "archive": [
-  {
-   "site_id": "hanwhain",
-   "site_name": "한화",
-   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "title": "[한화투자증권] 오퍼레이션팀_본사 텔러 직무 경력 채용",
-   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20165",
-   "date": "2026.11.25 15:00",
-   "found_at": "2026-11-12T03:00:51+00:00"
-  },
   {
    "site_id": "sk-sk-careers",
    "site_name": "SK",
@@ -21881,6 +21871,15 @@
    "url": "https://www.skcareers.com/Recruit/Detail/R262838",
    "date": "",
    "found_at": "2026-12-30T09:00:51+00:00"
+  },
+  {
+   "site_id": "hanwhain",
+   "site_name": "한화",
+   "site_link": "https://www.hanwhain.com/portal/apply/recruit",
+   "title": "한화문화재단, 퐁피두센터 한화 아트상품 MD 채용",
+   "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20337",
+   "date": "2027.01.13 15:00",
+   "found_at": "2026-12-30T11:00:48+00:00"
   }
  ]
 }
