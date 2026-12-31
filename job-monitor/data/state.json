@@ -3088,8 +3088,8 @@
      "first_seen": "2026-12-31T09:00:40+00:00"
     }
    },
-   "last_check": "2026-12-31T21:00:38+00:00",
-   "last_success": "2026-12-31T21:00:38+00:00",
+   "last_check": "2026-12-31T23:00:56+00:00",
+   "last_success": "2026-12-31T23:00:56+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3097,6 +3097,16 @@
    "fingerprint": "fef19bcb44924ed7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T23:00:56+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 20,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T21:00:38+00:00",
      "status": "ok",
@@ -3398,22 +3408,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-29T09:00:45+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 1,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20330",
-       "date": "2027.01.04 12:00"
-      }
-     ]
     }
    ],
    "last_note": "",
@@ -7641,8 +7635,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-31T21:00:39+00:00",
-   "last_success": "2026-12-31T21:00:39+00:00",
+   "last_check": "2026-12-31T23:00:56+00:00",
+   "last_success": "2026-12-31T23:00:56+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7650,6 +7644,16 @@
    "fingerprint": "ceef1e4d054bb0d6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T23:00:56+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T21:00:39+00:00",
      "status": "ok",
@@ -7932,16 +7936,6 @@
     },
     {
      "at": "2026-12-29T11:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-29T09:00:46+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13054,8 +13048,8 @@
      "first_seen": "2026-12-30T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-31T21:00:44+00:00",
-   "last_success": "2026-12-31T21:00:44+00:00",
+   "last_check": "2026-12-31T23:00:58+00:00",
+   "last_success": "2026-12-31T23:00:58+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -13063,6 +13057,16 @@
    "fingerprint": "c77b51e04020c0b9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T23:00:58+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 113,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T21:00:44+00:00",
      "status": "ok",
@@ -13402,16 +13406,6 @@
        "date": ""
       }
      ]
-    },
-    {
-     "at": "2026-12-29T09:00:53+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 147,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -15863,8 +15857,8 @@
      "first_seen": "2026-12-31T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-31T21:00:45+00:00",
-   "last_success": "2026-12-31T21:00:45+00:00",
+   "last_check": "2026-12-31T23:00:58+00:00",
+   "last_success": "2026-12-31T23:00:58+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15872,6 +15866,16 @@
    "fingerprint": "b579344b82c54919",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T23:00:58+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T21:00:45+00:00",
      "status": "ok",
@@ -16166,16 +16170,6 @@
     },
     {
      "at": "2026-12-29T11:00:47+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 47,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-29T09:00:54+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -17008,8 +17002,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-31T21:00:47+00:00",
-   "last_success": "2026-12-31T21:00:47+00:00",
+   "last_check": "2026-12-31T23:01:00+00:00",
+   "last_success": "2026-12-31T23:01:00+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -17017,6 +17011,16 @@
    "fingerprint": "bd6567d8ca21dbaf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T23:01:00+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T21:00:47+00:00",
      "status": "ok",
@@ -17306,16 +17310,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-29T09:00:57+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17335,41 +17329,11 @@
   }
  },
  "outbox": {
-  "items": [
-   {
-    "site_id": "hanwhain",
-    "site_name": "한화",
-    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-    "title": "경력직 채용_인프라투자그룹",
-    "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20341",
-    "date": "2027.01.14 17:00",
-    "found_at": "2026-12-31T09:00:51+00:00"
-   },
-   {
-    "site_id": "talent-hyundai-com-apply-applylist-hc-nf",
-    "site_name": "현대자동차",
-    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-    "title": "[계약직] 글로벌 임원 비서",
-    "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=330",
-    "date": "20270111",
-    "found_at": "2026-12-31T09:00:51+00:00"
-   }
-  ],
-  "alerts": [
-   {
-    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
-    "site_name": "한화오션",
-    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
-    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
-    "kind": "drop",
-    "label": "항목 수가 갑자기 크게 줄었습니다",
-    "detail": "평소 14건에서 1건으로 줄었습니다.",
-    "recovered": false
-   }
-  ],
-  "since": "2026-12-31T09:00:51+00:00",
-  "last_sent": "2026-12-30T23:00:56+00:00",
-  "last_digest": "2026-12-30T23:00:56+00:00"
+  "items": [],
+  "alerts": [],
+  "since": "",
+  "last_sent": "2026-12-31T23:01:04+00:00",
+  "last_digest": "2026-12-31T23:01:04+00:00"
  },
  "archive": [
   {
