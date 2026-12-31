@@ -2,14 +2,16 @@
 
 # 채용 공고 이력
 
-마지막 갱신 **2026-12-31 16:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
+마지막 갱신 **2026-12-31 18:00** · 최근 발견한 공고 **500건** (최신 순, 최대 500건)
 
-SK 275 · 한화 121 · 현대자동차 80 · 삼성 20 · 한화오션 4
+SK 273 · 한화 122 · 현대자동차 81 · 삼성 20 · 한화오션 4
 
 > 회사 밖에서는 [채용공고 모니터](https://chaejwan.github.io/HDHR_CJW/monitor/) 에서 회사별 보기와 검색을 쓸 수 있습니다.
 
 | 회사 | 제목 | 마감 | 발견 |
 |:---:|:---|:---:|:---:|
+| 한화 | [경력직 채용\_인프라투자그룹](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20341) | 2027-01-14 17:00 | 2026-12-31 18:00 |
+| 현대자동차 | [\[계약직\] 글로벌 임원 비서](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=330) | 2027-01-11 | 2026-12-31 18:00 |
 | SK | [\[엔솔브\] 태양광 발전사업 사업기획 및 운영관리\(O\&M\) 경력 구성원 채용](https://www.skcareers.com/Recruit/Detail/R262794) | — | 2026-12-31 00:00 |
 | SK | [통합자산관리플랫폼 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262793) | — | 2026-12-31 00:00 |
 | SK | [SAP BC Module 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262802) | — | 2026-12-31 00:00 |
@@ -504,9 +506,7 @@ SK 275 · 한화 121 · 현대자동차 80 · 삼성 20 · 한화오션 4
 | SK | [이동전화 품질측정 및 업무지원 담당자](https://www.skcareers.com/Recruit/Detail/R262495) | — | 2026-11-12 16:00 |
 | SK | [\[SK케미칼\(GC\)\] 보훈 대상 내수/수출 영업지원 계약직 경력 채용](https://www.skcareers.com/Recruit/Detail/R262493) | — | 2026-11-12 16:00 |
 | 현대자동차 | [\[계약직\] 울산공장 홍보사원](https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=264) | 2026-11-19 | 2026-11-12 16:00 |
-| SK | [SK온 AI 인프라 구축 및 운영 담당자 채용](https://www.skcareers.com/Recruit/Detail/R262456) | — | 2026-11-12 14:00 |
 | SK | [\[SK케미칼\(GC\)\] 내수/수출 영업지원 계약직 경력 채용](https://www.skcareers.com/Recruit/Detail/R262490) | — | 2026-11-12 14:00 |
 | SK | [설비\(Utility\) 분야 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262454) | — | 2026-11-12 14:00 |
 | SK | [반도체 Utility AX 시스템 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262455) | — | 2026-11-12 14:00 |
 | SK | [반도체 R\&D 시스템 어플리케이션 설계 및 리딩 전문가 영입](https://www.skcareers.com/Recruit/Detail/R262477) | — | 2026-11-12 14:00 |
-| SK | [SK플라즈마 생산 계약직 구성원 모집](https://www.skcareers.com/Recruit/Detail/R262491) | — | 2026-11-12 12:00 |

@@ -1,32 +1,38 @@
 {
- "at": "2026-12-31T07:00:48+00:00",
+ "at": "2026-12-31T09:00:51+00:00",
  "checked": 5,
- "new_total": 0,
+ "new_total": 2,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": ""
+  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 01-01 08:00 에 보냅니다."
  },
  "alerts": [],
  "pending": {
-  "items": 0,
+  "items": 2,
   "alerts": 0,
-  "since": "",
+  "since": "2026-12-31T09:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52920014011",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52935794071",
  "results": [
   {
    "site_id": "hanwhain",
    "site_name": "한화",
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
-   "status": "ok",
-   "item_count": 35,
+   "status": "new",
+   "item_count": 36,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "경력직 채용_인프라투자그룹",
+     "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20341",
+     "date": "2027.01.14 17:00"
+    }
+   ]
   },
   {
    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
@@ -57,12 +63,18 @@
    "site_name": "현대자동차",
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
-   "status": "ok",
+   "status": "new",
    "item_count": 48,
    "method": "json",
    "note": "",
    "error": "",
-   "new_items": []
+   "new_items": [
+    {
+     "title": "[계약직] 글로벌 임원 비서",
+     "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=330",
+     "date": "20270111"
+    }
+   ]
   },
   {
    "site_id": "samsungcareers-com-hr",
