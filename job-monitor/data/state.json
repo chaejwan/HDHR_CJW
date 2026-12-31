@@ -3088,15 +3088,25 @@
      "first_seen": "2026-12-31T09:00:40+00:00"
     }
    },
-   "last_check": "2026-12-31T13:00:37+00:00",
-   "last_success": "2026-12-31T13:00:37+00:00",
+   "last_check": "2026-12-31T15:00:45+00:00",
+   "last_success": "2026-12-31T15:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 36,
-   "fingerprint": "ea614949f29435a6",
+   "item_count": 20,
+   "fingerprint": "fef19bcb44924ed7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T15:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 20,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T13:00:37+00:00",
      "status": "ok",
@@ -3404,37 +3414,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-29T03:00:41+00:00",
-     "status": "new",
-     "reset": false,
-     "new_count": 2,
-     "item_count": 38,
-     "error": "",
-     "note": "",
-     "new": [
-      {
-       "title": "[한화세미텍] 재무 담당 채용 (대리급)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
-       "date": "2027.01.11 23:59"
-      },
-      {
-       "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
-       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328",
-       "date": "2027.01.11 23:59"
-      }
-     ]
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[한화오션에코텍] 의장설계 신입/경력 채용",
-    "[경영지원] 정보보호 경력사원 채용",
-    "[경영지원] 전략기획 경력사원 채용",
-    "[경영지원] 국내법무팀장 채용",
-    "[경영지원] 법무(국제변호사) 경력사원 채용"
+    "(주)한화보은사업장 전문직(생산) 계약직 채용",
+    "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
+    "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
+    "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
+    "[한화투자증권] IT지원팀 클라우드 운영 경력 채용"
    ],
    "health": {
     "issue": "",
@@ -7652,15 +7641,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-31T13:00:38+00:00",
-   "last_success": "2026-12-31T13:00:38+00:00",
+   "last_check": "2026-12-31T15:00:46+00:00",
+   "last_success": "2026-12-31T15:00:46+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
-   "item_count": 14,
-   "fingerprint": "eeb218e84d14e296",
+   "item_count": 1,
+   "fingerprint": "ceef1e4d054bb0d6",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T15:00:46+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T13:00:38+00:00",
      "status": "ok",
@@ -7950,31 +7949,17 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-29T03:00:42+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "[인재풀 등록] NES사업부, AX사업부, 제품전략기술원, 제조총괄, 안전총괄 경력사원 채용",
-    "[인재풀 등록] Energy Plant Unit 경력사원 채용",
-    "[인재풀 등록] 상선사업부 경력사원 채용",
-    "[경영지원] 법무 경력사원(국제 변호사) 채용",
-    "[경영지원] 전략기획 경력사원 채용"
+    "[경영지원] 근무/근태관리 사무직 채용"
    ],
    "health": {
-    "issue": "",
-    "detail": "",
-    "since": ""
+    "issue": "drop",
+    "detail": "평소 14건에서 1건으로 줄었습니다.",
+    "since": "2026-12-31T15:00:46+00:00"
    },
    "last_new_at": "2026-12-09T07:00:41+00:00"
   },
@@ -13069,15 +13054,25 @@
      "first_seen": "2026-12-30T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-31T13:00:43+00:00",
-   "last_success": "2026-12-31T13:00:43+00:00",
+   "last_check": "2026-12-31T15:00:49+00:00",
+   "last_success": "2026-12-31T15:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 132,
-   "fingerprint": "a91e40e6cfdd52dd",
+   "item_count": 113,
+   "fingerprint": "c77b51e04020c0b9",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T15:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 113,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T13:00:43+00:00",
      "status": "ok",
@@ -13417,26 +13412,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-29T03:00:45+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 147,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "2026년 SK에코플랜트 보건관리자 경력직(촉탁직) 채용",
-    "2026년 SK에코플랜트 안전관리자 경력직(촉탁직) 채용",
-    "2026년 SK에코플랜트 안전관리자 경력직(계약직) 채용",
-    "2026년 SK에코플랜트 보건관리자 경력직(계약직) 채용",
-    "2026 SK오앤에스 Access 현장운용지원 구성원 채용"
+    "Recruiting Coordinator (6개월 계약)",
+    "채용 담당자 경력 구성원 영입",
+    "이동통신 코어망 장비 개발 및 검증 전문가",
+    "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
+    "유선 광통신 네트워크 설계 전문가"
    ],
    "health": {
     "issue": "",
@@ -15878,15 +15863,25 @@
      "first_seen": "2026-12-31T09:00:46+00:00"
     }
    },
-   "last_check": "2026-12-31T13:00:45+00:00",
-   "last_success": "2026-12-31T13:00:45+00:00",
+   "last_check": "2026-12-31T15:00:50+00:00",
+   "last_success": "2026-12-31T15:00:50+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 48,
-   "fingerprint": "25468f17b942477e",
+   "item_count": 45,
+   "fingerprint": "16845d0783663f23",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T15:00:50+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T13:00:45+00:00",
      "status": "ok",
@@ -16181,16 +16176,6 @@
     },
     {
      "at": "2026-12-29T04:43:22+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 48,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-29T03:00:47+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -17023,15 +17008,25 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-31T13:00:47+00:00",
-   "last_success": "2026-12-31T13:00:47+00:00",
+   "last_check": "2026-12-31T15:00:52+00:00",
+   "last_success": "2026-12-31T15:00:52+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 4,
-   "fingerprint": "ebb3e6b1abe36b15",
+   "fingerprint": "bd6567d8ca21dbaf",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T15:00:52+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-31T13:00:47+00:00",
      "status": "ok",
@@ -17321,16 +17316,6 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-29T03:00:48+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
@@ -17370,7 +17355,18 @@
     "found_at": "2026-12-31T09:00:51+00:00"
    }
   ],
-  "alerts": [],
+  "alerts": [
+   {
+    "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
+    "site_name": "한화오션",
+    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
+    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
+    "kind": "drop",
+    "label": "항목 수가 갑자기 크게 줄었습니다",
+    "detail": "평소 14건에서 1건으로 줄었습니다.",
+    "recovered": false
+   }
+  ],
   "since": "2026-12-31T09:00:51+00:00",
   "last_sent": "2026-12-30T23:00:56+00:00",
   "last_digest": "2026-12-30T23:00:56+00:00"

@@ -1,20 +1,31 @@
 {
- "at": "2026-12-31T13:00:48+00:00",
+ "at": "2026-12-31T15:00:53+00:00",
  "checked": 5,
  "new_total": 0,
  "email": {
   "sent": false,
   "error": "",
-  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 0건). 01-01 08:00 에 보냅니다."
+  "skipped": "모아 두는 중입니다 (새 공고 2건 · 점검 1건). 01-01 08:00 에 보냅니다."
  },
- "alerts": [],
+ "alerts": [
+  {
+   "site_id": "recruit-hanwhaocean-com-ko-intro-5089e10",
+   "site_name": "한화오션",
+   "site_url": "https://recruit-hanwhaocean.com/ko/intro",
+   "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
+   "kind": "drop",
+   "label": "항목 수가 갑자기 크게 줄었습니다",
+   "detail": "평소 14건에서 1건으로 줄었습니다.",
+   "recovered": false
+  }
+ ],
  "pending": {
   "items": 2,
-  "alerts": 0,
+  "alerts": 1,
   "since": "2026-12-31T09:00:51+00:00",
   "schedule": "월화수목금 08:00 (Asia/Seoul)"
  },
- "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52969121043",
+ "run_url": "https://github.com/chaejwan/HDHR_CJW/actions/runs/52986503803",
  "results": [
   {
    "site_id": "hanwhain",
@@ -22,7 +33,7 @@
    "site_url": "https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt",
    "site_link": "https://www.hanwhain.com/portal/apply/recruit",
    "status": "ok",
-   "item_count": 36,
+   "item_count": 20,
    "method": "json",
    "note": "",
    "error": "",
@@ -34,7 +45,7 @@
    "site_url": "https://recruit-hanwhaocean.com/ko/intro",
    "site_link": "https://recruit-hanwhaocean.com/ko/intro#5089e105-e7df-45e0-9802-5509c0db0b0c",
    "status": "ok",
-   "item_count": 14,
+   "item_count": 1,
    "method": "pattern",
    "note": "",
    "error": "",
@@ -46,7 +57,7 @@
    "site_url": "https://www.skcareers.com/Recruit/GetRecruitList",
    "site_link": "https://www.skcareers.com/Recruit",
    "status": "ok",
-   "item_count": 132,
+   "item_count": 113,
    "method": "json",
    "note": "",
    "error": "",
@@ -58,7 +69,7 @@
    "site_url": "https://talent.hyundai.com/api/rec/AP-HM-FO-02700?hgrCd=1&lang=ko&page={page}&pageblock=100&searchFieldList=&searchOccupList=&searchPlaceList=&searchSectorList=&searchText=&jdSec=&srcOrd=",
    "site_link": "https://talent.hyundai.com/apply/applyList.hc",
    "status": "ok",
-   "item_count": 48,
+   "item_count": 45,
    "method": "json",
    "note": "",
    "error": "",
