@@ -3082,8 +3082,8 @@
      "first_seen": "2026-12-30T11:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T23:00:44+00:00",
-   "last_success": "2026-12-30T23:00:44+00:00",
+   "last_check": "2026-12-31T01:00:42+00:00",
+   "last_success": "2026-12-31T01:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3091,6 +3091,16 @@
    "fingerprint": "d42c0c9c3417c36c",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T01:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 37,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T23:00:44+00:00",
      "status": "ok",
@@ -3400,16 +3410,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 36,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T13:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 37,
      "error": "",
      "note": "",
      "new": []
@@ -7640,8 +7640,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2026-12-30T23:00:45+00:00",
-   "last_success": "2026-12-30T23:00:45+00:00",
+   "last_check": "2026-12-31T01:00:43+00:00",
+   "last_success": "2026-12-31T01:00:43+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7649,6 +7649,16 @@
    "fingerprint": "4433b108a801ce63",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T01:00:43+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 14,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T23:00:45+00:00",
      "status": "ok",
@@ -7936,16 +7946,6 @@
      "new_count": 0,
      "item_count": 0,
      "error": "접속 실패: [Errno -3] Temporary failure in name resolution (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T13:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
      "note": "",
      "new": []
     }
@@ -13057,15 +13057,25 @@
      "first_seen": "2026-12-30T15:00:48+00:00"
     }
    },
-   "last_check": "2026-12-30T23:00:50+00:00",
-   "last_success": "2026-12-30T23:00:50+00:00",
+   "last_check": "2026-12-31T01:00:48+00:00",
+   "last_success": "2026-12-31T01:00:48+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 133,
-   "fingerprint": "369663d24cea4934",
+   "item_count": 132,
+   "fingerprint": "a91e40e6cfdd52dd",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T01:00:48+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 132,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T23:00:50+00:00",
      "status": "ok",
@@ -13402,16 +13412,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 151,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T13:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 157,
      "error": "",
      "note": "",
      "new": []
@@ -15860,15 +15860,25 @@
      "first_seen": "2026-12-30T01:00:55+00:00"
     }
    },
-   "last_check": "2026-12-30T23:00:51+00:00",
-   "last_success": "2026-12-30T23:00:51+00:00",
+   "last_check": "2026-12-31T01:00:49+00:00",
+   "last_success": "2026-12-31T01:00:49+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 46,
-   "fingerprint": "1fd66783bbed73e9",
+   "item_count": 47,
+   "fingerprint": "ffa1289a0ed5b129",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T01:00:49+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 47,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T23:00:51+00:00",
      "status": "ok",
@@ -16164,26 +16174,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-28T13:00:52+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 50,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
     "[아르바이트] 전기차 보조금 신청 사무보조",
+    "[계약직] 청주하이테크센터 고객응대 및 수납",
     "[계약직] 사내방송 PD",
     "[계약직] 주유시설 안전관리자 (야간)",
-    "[계약직] 인증 중고차 컨택센터 고객상담",
-    "[계약직] 남부하이테크센터 고객응대 및 수납"
+    "[계약직] 인증 중고차 컨택센터 고객상담"
    ],
    "health": {
     "issue": "",
@@ -16999,8 +16999,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2026-12-30T23:00:53+00:00",
-   "last_success": "2026-12-30T23:00:53+00:00",
+   "last_check": "2026-12-31T01:00:51+00:00",
+   "last_success": "2026-12-31T01:00:51+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -17008,6 +17008,16 @@
    "fingerprint": "ebb3e6b1abe36b15",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2026-12-31T01:00:51+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2026-12-30T23:00:53+00:00",
      "status": "ok",
@@ -17296,16 +17306,6 @@
     },
     {
      "at": "2026-12-28T15:01:12+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 3,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-28T13:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
