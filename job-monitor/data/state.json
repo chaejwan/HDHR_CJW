@@ -3088,8 +3088,8 @@
      "first_seen": "2026-12-31T09:00:40+00:00"
     }
    },
-   "last_check": "2027-01-02T13:00:36+00:00",
-   "last_success": "2027-01-02T13:00:36+00:00",
+   "last_check": "2027-01-02T15:00:37+00:00",
+   "last_success": "2027-01-02T15:00:37+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -3097,6 +3097,16 @@
    "fingerprint": "fef19bcb44924ed7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T15:00:37+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 20,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T13:00:36+00:00",
      "status": "ok",
@@ -3385,16 +3395,6 @@
     },
     {
      "at": "2026-12-31T05:00:54+00:00",
-     "status": "error",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 0,
-     "error": "응답 시간 초과 (45초) (3회 시도)",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-31T03:00:56+00:00",
      "status": "error",
      "reset": false,
      "new_count": 0,
@@ -7629,15 +7629,25 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2027-01-02T13:00:36+00:00",
-   "last_success": "2027-01-02T13:00:36+00:00",
+   "last_check": "2027-01-02T15:00:38+00:00",
+   "last_success": "2027-01-02T15:00:38+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 1,
-   "fingerprint": "d90f50490330a6b3",
+   "fingerprint": "9d903b97e4933662",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T15:00:38+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T13:00:36+00:00",
      "status": "ok",
@@ -7920,16 +7930,6 @@
     },
     {
      "at": "2026-12-31T05:03:20+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-31T03:03:22+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13042,15 +13042,25 @@
      "first_seen": "2026-12-30T15:00:48+00:00"
     }
    },
-   "last_check": "2027-01-02T13:00:42+00:00",
-   "last_success": "2027-01-02T13:00:42+00:00",
+   "last_check": "2027-01-02T15:00:40+00:00",
+   "last_success": "2027-01-02T15:00:40+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
-   "item_count": 113,
-   "fingerprint": "cdb2777ad4d9df07",
+   "item_count": 112,
+   "fingerprint": "33feb03a3c7d0096",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T15:00:40+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 112,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T13:00:42+00:00",
      "status": "ok",
@@ -13340,26 +13350,16 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-31T03:03:23+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 132,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
    "consecutive_errors": 0,
    "sample_titles": [
-    "Recruiting Coordinator (6개월 계약)",
     "채용 담당자 경력 구성원 영입",
     "이동통신 코어망 장비 개발 및 검증 전문가",
     "위치 기반 모바일 앱 및 DK(Android) 개발 전문가",
-    "유선 광통신 네트워크 설계 전문가"
+    "유선 광통신 네트워크 설계 전문가",
+    "대용량 위치 데이터 플랫폼(백엔드 및 데이터 인프라) 개발 전문가"
    ],
    "health": {
     "issue": "",
@@ -15801,15 +15801,25 @@
      "first_seen": "2026-12-31T09:00:46+00:00"
     }
    },
-   "last_check": "2027-01-02T13:00:43+00:00",
-   "last_success": "2027-01-02T13:00:43+00:00",
+   "last_check": "2027-01-02T15:00:41+00:00",
+   "last_success": "2027-01-02T15:00:41+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
    "item_count": 45,
-   "fingerprint": "c4106524de294a57",
+   "fingerprint": "6d5588e4acfcdc9e",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T15:00:41+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T13:00:43+00:00",
      "status": "ok",
@@ -16098,16 +16108,6 @@
     },
     {
      "at": "2026-12-31T05:03:23+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 47,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-31T03:03:24+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -16940,15 +16940,25 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2027-01-02T13:00:45+00:00",
-   "last_success": "2027-01-02T13:00:45+00:00",
+   "last_check": "2027-01-02T15:00:42+00:00",
+   "last_success": "2027-01-02T15:00:42+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
    "item_count": 4,
-   "fingerprint": "150c3ea0c9fd38e4",
+   "fingerprint": "03d5cf4ec2597f11",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T15:00:42+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T13:00:45+00:00",
      "status": "ok",
@@ -17231,16 +17241,6 @@
     },
     {
      "at": "2026-12-31T05:03:25+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-31T03:03:25+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
