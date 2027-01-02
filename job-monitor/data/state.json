@@ -3088,15 +3088,25 @@
      "first_seen": "2026-12-31T09:00:40+00:00"
     }
    },
-   "last_check": "2027-01-02T09:00:55+00:00",
-   "last_success": "2027-01-02T05:00:36+00:00",
-   "last_status": "error",
-   "last_error": "응답 시간 초과 (45초) (3회 시도)",
+   "last_check": "2027-01-02T11:00:36+00:00",
+   "last_success": "2027-01-02T11:00:36+00:00",
+   "last_status": "ok",
+   "last_error": "",
    "last_method": "json",
    "item_count": 20,
    "fingerprint": "fef19bcb44924ed7",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T11:00:36+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 20,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T09:00:55+00:00",
      "status": "error",
@@ -3392,20 +3402,10 @@
      "error": "",
      "note": "",
      "new": []
-    },
-    {
-     "at": "2026-12-30T23:00:44+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 37,
-     "error": "",
-     "note": "",
-     "new": []
     }
    ],
    "last_note": "",
-   "consecutive_errors": 2,
+   "consecutive_errors": 0,
    "sample_titles": [
     "(주)한화보은사업장 전문직(생산) 계약직 채용",
     "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
@@ -7629,8 +7629,8 @@
      "first_seen": "2026-12-09T07:00:41+00:00"
     }
    },
-   "last_check": "2027-01-02T09:03:21+00:00",
-   "last_success": "2027-01-02T09:03:21+00:00",
+   "last_check": "2027-01-02T11:00:37+00:00",
+   "last_success": "2027-01-02T11:00:37+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -7638,6 +7638,16 @@
    "fingerprint": "d90f50490330a6b3",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T11:00:37+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 1,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T09:03:21+00:00",
      "status": "ok",
@@ -7920,16 +7930,6 @@
     },
     {
      "at": "2026-12-31T01:00:43+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 14,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-30T23:00:45+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
@@ -13042,8 +13042,8 @@
      "first_seen": "2026-12-30T15:00:48+00:00"
     }
    },
-   "last_check": "2027-01-02T09:03:22+00:00",
-   "last_success": "2027-01-02T09:03:22+00:00",
+   "last_check": "2027-01-02T11:00:44+00:00",
+   "last_success": "2027-01-02T11:00:44+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -13051,6 +13051,16 @@
    "fingerprint": "cdb2777ad4d9df07",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T11:00:44+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 113,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T09:03:22+00:00",
      "status": "ok",
@@ -13337,16 +13347,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 132,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-30T23:00:50+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 133,
      "error": "",
      "note": "",
      "new": []
@@ -15801,8 +15801,8 @@
      "first_seen": "2026-12-31T09:00:46+00:00"
     }
    },
-   "last_check": "2027-01-02T09:03:23+00:00",
-   "last_success": "2027-01-02T09:03:23+00:00",
+   "last_check": "2027-01-02T11:00:45+00:00",
+   "last_success": "2027-01-02T11:00:45+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "json",
@@ -15810,6 +15810,16 @@
    "fingerprint": "0917e51dd869ca20",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T11:00:45+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 45,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T09:03:23+00:00",
      "status": "ok",
@@ -16102,16 +16112,6 @@
      "reset": false,
      "new_count": 0,
      "item_count": 47,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-30T23:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 46,
      "error": "",
      "note": "",
      "new": []
@@ -16940,8 +16940,8 @@
      "first_seen": "2026-12-29T01:03:25+00:00"
     }
    },
-   "last_check": "2027-01-02T09:03:24+00:00",
-   "last_success": "2027-01-02T09:03:24+00:00",
+   "last_check": "2027-01-02T11:00:47+00:00",
+   "last_success": "2027-01-02T11:00:47+00:00",
    "last_status": "ok",
    "last_error": "",
    "last_method": "pattern",
@@ -16949,6 +16949,16 @@
    "fingerprint": "150c3ea0c9fd38e4",
    "baseline_done": true,
    "history": [
+    {
+     "at": "2027-01-02T11:00:47+00:00",
+     "status": "ok",
+     "reset": false,
+     "new_count": 0,
+     "item_count": 4,
+     "error": "",
+     "note": "",
+     "new": []
+    },
     {
      "at": "2027-01-02T09:03:24+00:00",
      "status": "ok",
@@ -17231,16 +17241,6 @@
     },
     {
      "at": "2026-12-31T01:00:51+00:00",
-     "status": "ok",
-     "reset": false,
-     "new_count": 0,
-     "item_count": 4,
-     "error": "",
-     "note": "",
-     "new": []
-    },
-    {
-     "at": "2026-12-30T23:00:53+00:00",
      "status": "ok",
      "reset": false,
      "new_count": 0,
